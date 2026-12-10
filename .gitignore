@@ -1,0 +1,20 @@
+# secrets: never upload
+key.txt
+key.txt.txt
+*.key
+.env
+.env.*
+.dev.vars
+RESUME_BULLETS_private.md
+*_private.*
+
+# local tooling
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+.wrangler/
+.DS_Store
+Thumbs.db

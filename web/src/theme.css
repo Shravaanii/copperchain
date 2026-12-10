@@ -1,0 +1,56 @@
+/* ===== Theme variables: dark copper (default) + warm light ===== */
+:root{--cuwash:#1b120c;--bg:#000;--p1:#0b0b0d;--p2:#111114;--ink:#f5f5f7;--mut:#a1a1a6;--dim:#6e6e73;--card:#0a0a0c;--inset:#060607;--mapnull:#141418;--mapline:#050506;--tbg:rgba(5,5,6,.82);--hdr:rgba(0,0,0,.72);
+ --fill1:rgba(255,255,255,.035);--fill2:rgba(255,255,255,.06);--fill3:rgba(255,255,255,.1);--onink:#000;--glass:rgba(12,12,14,.9);--shadow:none;--track:#26262b}
+html[data-theme=light]{--cuwash:#f6e9de;--bg:#f4f1ec;--p1:#fbfaf7;--p2:#f0ece5;--card:#fbfaf7;--inset:#eeeae3;--mapnull:#e6e0d6;--mapline:#f4f1ec;--tbg:rgba(244,241,236,.86);--hdr:rgba(244,241,236,.82);
+ --line:rgba(60,40,20,.11);--line2:rgba(60,40,20,.19);--ink:#1f1b17;--mut:#5f5850;--dim:#8b8379;
+ --fill1:rgba(60,40,20,.035);--fill2:rgba(60,40,20,.06);--fill3:rgba(60,40,20,.1);--onink:#fbfaf7;--glass:rgba(251,250,247,.92);--track:#e3ddd3;
+ --cu:#b85a28;--cu2:#a8481a;--org:#c8561a;--red:#d23a2c;--amb:#a86d00;--grn:#1d8a52;--blue:#2667c9;--vio:#6a55e0;
+ --cug:linear-gradient(135deg,#c9692f 0%,#a8481a 45%,#d07a3e 75%,#8e3a12 100%);
+ --shadow:0 1px 2px rgba(60,40,20,.05),0 6px 20px rgba(60,40,20,.05);color-scheme:light}
+html.thx *,html.thx *::before{transition:background-color .35s,border-color .35s,color .35s!important}
+/* light: surfaces & leftovers that were hard-coded for dark */
+html[data-theme=light] body{background:var(--bg)}
+html[data-theme=light] .card,html[data-theme=light] .hbox,html[data-theme=light] .hpanel,html[data-theme=light] .hcard,html[data-theme=light] .hsig,html[data-theme=light] .hmod,html[data-theme=light] .pager a{box-shadow:var(--shadow)}
+html[data-theme=light] .btn.on{background:var(--ink);color:var(--onink);border-color:var(--ink)}
+html[data-theme=light] .btn:hover{border-color:rgba(60,40,20,.35)}
+html[data-theme=light] .top,html[data-theme=light] header,html[data-theme=light] .shdr{background:var(--hdr)!important}
+html[data-theme=light] .tape{background:var(--inset)}
+html[data-theme=light] .tape .lb{color:#fff}
+html[data-theme=light] #toTop,html[data-theme=light] .khint{background:var(--glass)}
+html[data-theme=light] input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--cu) var(--p,50%),var(--track) var(--p,50%))}
+html[data-theme=light] input[type=range]::-moz-range-track{background:var(--track)}
+html[data-theme=light] .bar2,html[data-theme=light] .trk{background:var(--track)}
+html[data-theme=light] .tk,html[data-theme=light] .trk b{background:var(--ink)!important}
+html[data-theme=light] ::selection{background:rgba(184,90,40,.25)}
+/* theme switch button */
+.thbtn{width:34px;height:34px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--mut);display:grid;place-items:center;cursor:pointer;flex:none;transition:.15s}
+.thbtn:hover{color:var(--cu2);border-color:var(--cu)}
+.thbtn .sun{display:none}html[data-theme=light] .thbtn .sun{display:block}html[data-theme=light] .thbtn .moon{display:none}
+/* always-dark bands (3D hero + crystal) keep the dark palette in light mode too */
+.dband{--bg:#000;--p1:#0b0b0d;--card:#0a0a0c;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--ink:#f5f5f7;--mut:#a1a1a6;--dim:#6e6e73;--cu:#e88a4f;--cu2:#ffb27a;--red:#ff5b4f;--amb:#ffb547;--grn:#4cd49a;
+ --cug:linear-gradient(135deg,#ffd7b0 0%,#f09a5a 30%,#c4602a 55%,#ffcfa0 75%,#a24a1c 100%);background:#000;color:var(--ink)}
+/* glossary terms */
+.gl{border-bottom:1px dotted var(--cu);cursor:help}
+#gltip{position:fixed;z-index:90;max-width:280px;padding:10px 12px;border-radius:10px;background:var(--glass);border:1px solid var(--line2);backdrop-filter:blur(10px);font-size:12.5px;line-height:1.5;color:var(--ink);pointer-events:none;opacity:0;transition:opacity .15s;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+#gltip b{color:var(--cu2);display:block;margin-bottom:2px}
+html[data-theme=light] .hcta{background:var(--ink)!important;color:var(--onink)!important}
+html[data-theme=light] .hask{color:var(--cu)}
+/* language switcher */
+.lgw{position:relative;flex:none}
+.lgbtn{height:34px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--mut);display:flex;align-items:center;gap:6px;padding:0 11px;cursor:pointer;font:600 11.5px 'JetBrains Mono';letter-spacing:.06em;transition:.15s}
+.lgbtn:hover{color:var(--cu2);border-color:var(--cu)}.lgbtn b{font-weight:600}
+.lgmenu{position:absolute;right:0;top:44px;width:260px;max-height:70vh;overflow:auto;padding:6px;border-radius:14px;background:var(--glass);border:1px solid var(--line2);backdrop-filter:blur(16px);box-shadow:0 18px 50px rgba(0,0,0,.35);display:none;z-index:60}
+.lgmenu.on{display:block}
+.lgmenu a{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 10px;border-radius:9px;cursor:pointer;color:var(--ink);font-size:14px}
+.lgmenu a small{font-size:11px;color:var(--dim)}.lgmenu a:hover{background:var(--fill2)}.lgmenu a.on{background:rgba(232,138,79,.14);color:var(--cu2)}
+.lgnote{font-size:11px;color:var(--dim);line-height:1.45;padding:8px 10px 4px;border-top:1px solid var(--line);margin-top:4px}
+html[lang=hi] body{font-family:'Inter','Noto Sans Devanagari',system-ui,sans-serif}html[lang=zh] body{font-family:'Inter','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif}
+html[lang=ja] body{font-family:'Inter','Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif}html[lang=ko] body{font-family:'Inter','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+html[lang=ar] body{font-family:'Inter','Noto Sans Arabic','Segoe UI',sans-serif}
+html.rtl p,html.rtl h1,html.rtl h2,html.rtl h3,html.rtl .note,html.rtl .xd,html.rtl .hlead,html.rtl .xp,html.rtl li{unicode-bidi:plaintext}
+html.rtl .sh p,html.rtl .xp,html.rtl .hlead{text-align:start}
+@media(max-width:820px){.lgbtn b{display:none}.lgbtn{padding:0 9px}}
+/* logo: copper tile + clean wordmark */
+.logo{gap:11px}.logo .lgm{filter:drop-shadow(0 2px 6px rgba(200,102,44,.35))}
+.logo .wm b{font:700 17px/1.1 'Inter',system-ui,sans-serif;letter-spacing:-.025em;color:var(--ink)}
+.logo .wm small{font:500 11.5px/1.2 'Inter',system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none;color:var(--mut);margin-top:2px}

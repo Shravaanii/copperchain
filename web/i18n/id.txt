@@ -1,0 +1,517 @@
+1	Setiap atom dalam kristal ini adalah sinyal.|Lima di antaranya menyala.
+2	Pasar tembaga dunia, dalam satu tempat.
+3	Berita utama terbaru
+4	Dibangun mengikuti cara kerja rantai nilai tembaga
+5	Siapa yang memproduksi tembaga dunia
+6	Analisis yang tidak ada di layar harga
+7	Yang penting minggu ini
+8	Enam modul, satu gambaran pasar
+9	India: pasar yang tumbuh cepat dan bergantung pada impor
+10	Setiap angka bisa dilacak ke sumbernya
+11	Butuh analisis ini untuk bisnis Anda?
+12	Intelijen tembaga global · dengan fokus India
+13	Pasar tembaga dunia. Dalam satu layar.
+14	01 · Lima hal yang perlu dipantau
+15	Beginilah atom tembaga benar-benar tersusun. Kami menghubungkan setiap atom dengan pemeriksaan pasar langsung, di seluruh dunia dan di India. Atom merah perlu perhatian sekarang. Arahkan ke kartu untuk menemukan atomnya, atau arahkan ke atom mana pun untuk membacanya.
+16	02 · Pasar hari ini
+17	Harga di empat bursa, pasokan tambang, arus perdagangan, stok, prakiraan, dan eksposur perusahaan. Berdasarkan data publik dari bursa, pemerintah, dan perusahaan, setiap angka bersumber, ditambah analisis mendalam tentang India.
+18	Tembaga hari ini · diperbarui 7 Des 2026, 16:30 IST
+19	Untuk siapa
+20	Pasokan global · 2025
+21	Apa yang membuatnya berbeda
+22	Sinyal utama · pekan 1 Des 2026
+23	Platform
+24	Fokus negara · India
+25	Metodologi
+26	Laporan khusus untuk perusahaan Anda: pemasok, biaya input, dan sensitivitas margin Anda.
+27	LME tunai
+28	LME 3 bulan
+29	Stok LME
+30	Jelajahi platform
+31	Coba skenario ›
+32	· Tambang
+33	Tambang Grasberg
+34	Tambang tembaga terbesar kedua di dunia (Indonesia) memproduksi 44% lebih sedikit pada 2025 setelah longsor lumpur yang mematikan.
+35	· Stok
+36	Tembaga menumpuk di gudang AS
+37	Rekor 1.006.114 t tembaga tersimpan di gudang bursa AS (1 Des) karena pedagang bersiap menghadapi tarif. Logam yang tersisa untuk dunia lain jadi lebih sedikit.
+38	· Pasokan
+39	Chile memangkas prakiraannya
+40	Chile menambang 23% tembaga dunia. Kini memperkirakan 4,94 Mt pada 2026, turun dari 5,27 Mt.
+41	Batang tembaga dari UEA
+42	Impor batang tembaga India dari UEA anjlok setelah Selat Hormuz ditutup pada 28 Feb 2026.
+43	Satu pemasok untuk tembaga murni
+44	Jepang memasok 76,9% tembaga olahan yang diimpor India. Satu masalah di pelabuhan atau smelter akan sangat terasa.
+45	Peta perdagangan dunia
+46	Produksi tambang dunia 2026
+47	Neraca tembaga olahan 2026
+48	Porsi China dalam konsumsi
+49	Semua berita →
+50	Penambang dan smelter
+51	Produksi per negara dan tambang, gangguan, neraca tembaga olahan, dan peringkat produsen.
+52	Pedagang dan pengadaan
+53	Paritas LME, COMEX, SHFE, dan MCX, selisih harga, stok gudang, dan efek kurs.
+54	Pengolah dan produsen
+55	Siapa memasok apa, konsentrasi pemasok, porsi tembaga dalam biaya, dan sensitivitas margin.
+56	Analis dan investor
+57	Neraca global, prakiraan teruji, model peringatan dini, dan skenario guncangan.
+58	Industri tembaga India
+59	Ketergantungan impor, sinyal risiko, dan dampak margin untuk 11 perusahaan India yang tercatat.
+60	Pertambangan dan produksi →
+61	Produksi tambang per negara · kt
+62	Produsen terbesar · produksi 2025, kt
+63	AI · teks ke SQL
+64	✦ Tanya CopperChain
+65	Tanyakan dengan bahasa sehari-hari. Agen AI menulis SQL di basis data asli dan menjawab dengan angka, tabel, dan kueri yang dipakai.
+66	Model skenario
+67	Simulator guncangan
+68	Pilih satu peristiwa (produksi Chile −10%, Hormuz ditutup, rupee −5%) dan lacak jalurnya melalui pasokan dan harga dunia hingga ke margin perusahaan (model India aktif).
+69	Pembelajaran mesin
+70	ML peringatan dini
+71	Sebuah model memantau 34 deret data pemasok dan otomatis menangkap anjloknya batang tembaga UEA. Ditambah model arah bulan depan yang jujur.
+72	Regresi
+73	Skor eksposur
+74	Satu skor risiko tembaga per perusahaan, dari hasil kuartalan, intensitas tembaga, dan konsentrasi pemasoknya.
+75	Semua peristiwa →
+76	Stok
+77	Stok AS melampaui 1 Mt
+78	dan tembaga di gudang LME di AS mencapai rekor 1.006.114 t pada 1 Des, karena pedagang bersiap menghadapi kemungkinan tarif tembaga olahan.
+79	Pasokan
+80	Chile memangkas prakiraan 2026
+81	Cochilco kini memperkirakan 4,94 Mt dari Chile pada 2026, turun dari 5,27 Mt. Chile menyumbang 23% produksi tambang dunia.
+82	Neraca
+83	Surplus melebar
+84	ICSG memperkirakan surplus tembaga olahan 104 kt pada 2026 dan 368 kt pada 2027, padahal setahun lalu memperkirakan defisit.
+85	Rupee menyumbang seperlima
+86	Sekitar 21% dari kenaikan 46% harga tembaga dalam rupee di India berasal dari melemahnya rupee, bukan dari logamnya.
+87	Pemantau pasar
+88	Papan bursa, harga harian LME, selisih harga, konverter, volatilitas, dan riwayat harga 66 tahun.
+89	Buka modul →
+90	Harga dan bursa
+91	Intelijen perdagangan
+92	Peta perdagangan dunia untuk bijih,
+93	, skrap, dan anoda, dengan profil negara dan konsentrasi.
+94	Pertambangan dan produksi
+95	Pasokan dan permintaan
+96	Fokus negara: India
+97	Konsentrasi pemasok per tahap, 15 sinyal risiko otomatis, dan bola dunia 3D pemasok.
+98	Pemantau risiko
+99	Bola dunia pasokan
+100	Perencana margin dan skenario
+101	Hitung bagaimana harga tembaga, rupee, dan
+102	mengubah margin tiap perusahaan.
+103	Perusahaan India
+104	Perusahaan tembaga
+105	Prakiraan dan ML
+106	Prakiraan teruji,
+107	rentang, simulator pasokan-permintaan, dan pembelajaran mesin peringatan dini.
+108	Model peringatan dini
+109	Data dan metodologi
+110	Pipeline SQL, 18 tabel, 9 pemeriksaan kualitas, kesegaran data, dan analis AI di atas basis data.
+111	Kesehatan data
+112	Tanya CopperChain
+113	Meja India →
+114	Ketergantungan impor per tahap · FY26
+115	Tahap
+116	Impor
+117	Pemasok utama
+118	Dampak margin · kuartal terakhir
+119	Data dan SQL →
+120	Hanya sumber publik
+121	Bank Dunia, UN Comtrade, USGS, ICSG, Bank Sentral India, Cochilco, data bursa, dan laporan perusahaan.
+122	Diberi label menurut jenis
+123	Setiap angka ditandai resmi, tertunda, rata-rata bulanan, indikatif, atau hasil model.
+124	Diperiksa otomatis
+125	9 pemeriksaan kualitas data setiap pembaruan: total, celah, pemetaan, dan pencilan.
+126	Metode terbuka
+127	SQL di balik setiap tabel dipublikasikan, jadi hasilnya bisa diulang.
+128	Minta laporan
+129	Pasar tembaga dunia · 4 Des 2026
+130	harga penyelesaian tunai tembaga · US$/t
+131	Hari
+132	Minggu
+133	Bulan
+134	Kuartal
+135	Tahun*
+136	Pasar dalam satu paragraf
+137	Tembaga LME, harian · Sep–Des 2026
+138	Harga dan bursa →
+139	Proyeksi pasokan-permintaan (ICSG)
+140	Pasokan dan permintaan →
+141	Produsen tambang terbesar · 2025e
+142	Pertambangan →
+143	Importir tembaga olahan terbesar · 2024
+144	Perdagangan →
+145	Gangguan tambang · produksi 2025 vs 2024
+146	Pelacak dampak →
+147	Perkembangan terbaru
+148	Arus perdagangan terbesar · 2024
+149	Harga |tembaga
+150	Harga global dan pasar keuangan
+151	Tembaga diperdagangkan di empat bursa utama. Setiap harga diberi label: resmi, tertunda, rata-rata bulanan, atau indikatif. Tidak ada yang langsung di halaman ini.
+152	Papan bursa
+153	Kontrak
+154	Bursa
+155	Mata uang
+156	Kuotasi
+157	Setara US$/t
+158	Status
+159	Catatan
+160	LME tunai − 3 bulan
+161	Premi COMEX atas LME
+162	SHFE (tanpa PPN) vs LME
+163	LME harian · tunai vs 3 bulan
+164	Selisih, tunai − 3 bulan (US$/t)
+165	Konverter
+166	INDIKATIF
+167	per ton
+168	per kg
+169	per pon
+170	Volatilitas
+171	Harga historis · rata-rata bulanan, 1960 → Nov 2026
+172	RATA-RATA BULANAN
+173	Unduh CSV ↓
+174	Awal
+175	Akhir
+176	Perubahan
+177	Pertumbuhan tahunan (CAGR)
+178	Tertinggi / terendah
+179	Kurva berjangka dan jatuh tempo
+180	BERLISENSI · TIDAK DITAMPILKAN
+181	Premi fisik
+182	Unduh data
+183	LME harian, Sep–Des 2026 (CSV)
+184	Tembaga bulanan, 1960–2026 (CSV)
+185	Cuplikan papan bursa (CSV)
+186	Di mana |logamnya berada
+187	Intelijen stok dan gudang tembaga
+188	Gudang bursa menyimpan tembaga yang bisa diserahkan untuk kontrak berjangka. Stok yang turun biasanya berarti pasokan ketat; stok naik berarti melimpah. Saat ini gambarannya terbelah menurut wilayah.
+189	Ke mana tembaga |bisa bergerak
+190	Prakiraan dan analisis lanjutan
+191	Sinyal harga sederhana, uji jujur model prakiraan, rentang harga yang mungkin, dan simulator pasokan-permintaan. Semua di sini adalah model, bukan janji.
+192	Pembelajaran mesin yang |membunyikan alarm
+193	Pasar · model peringatan dini
+194	Dua model. Satu memantau impor bulanan India dan memberi tahu saat pemasok tiba-tiba turun atau melonjak. Yang lain mencoba menebak arah tembaga bulan depan, dan dibandingkan secara jujur dengan aturan sederhana.
+195	1 · Detektor anomali pasokan · peringatan langsung
+196	▼ PASOKAN TURUN
+197	Semua yang ditandai sejak 2020 (uji historis)
+198	Pemasok
+199	Sinyal
+200	Bulan itu
+201	Tingkat normal
+202	2 · Model arah bulan depan
+203	Pandangan model untuk Desember 2026
+204	Uji walk-forward · 203 bulan, 2010-01 → 2026-11
+205	Metode
+206	Akurasi
+207	Yang paling diperhatikan model
+208	Akurasi bergulir 3 tahun (gradient boosting)
+209	Bagaimana tembaga |bergerak
+210	Intelijen perdagangan global
+211	Setiap negara melaporkan impor dan ekspornya ke PBB. Pilih produk dan arah, lalu klik negara mana pun untuk membuka profilnya.
+212	Ekspor
+213	Eksportir terbesar · US$
+214	Profil negara · China
+215	Produk
+216	Produksi tambang 2025e
+217	Cadangan
+218	Porsi pertambangan dunia
+219	Berkantor pusat di sini
+220	Kebijakan dan perkembangan
+221	Konsentrasi dan nilai satuan
+222	Negara yang ditampilkan
+223	Porsi 3 teratas
+224	Nilai rata-rata per ton · US$/t
+225	Produk dan riwayat lainnya
+226	Di mana tembaga |ditambang
+227	Intelijen pertambangan dan produksi
+228	Dunia menambang sekitar 23 juta ton tembaga pada 2025. Dua negara, Chile dan RD Kongo, memproduksi lebih dari sepertiganya. Klik tambang di peta.
+229	Tambang besar · gelembung = produksi 2025
+230	Profil tambang
+231	Beroperasi
+232	Produksi 2025
+233	Produksi 2024
+234	Porsi dunia
+235	Kepemilikan
+236	Apa yang terjadi
+237	Tabel tambang
+238	Tambang
+239	Negara
+240	Pemilik
+241	Jenis
+242	Produksi per negara · 2024 vs 2025e (kt)
+243	Cadangan dan sisa tahun
+244	Tahun*
+245	Proyek dan operasi ulang yang perlu dipantau
+246	Operasi ulang
+247	Perluasan
+248	Peningkatan produksi
+249	Pemulihan
+250	Tambang baru
+251	Apakah tembaganya |cukup?
+252	Pasokan dan permintaan global
+253	Pasokan berasal dari tambang dan skrap daur ulang. Permintaan berasal dari segala sesuatu yang listrik. Keseimbangan keduanya menggerakkan harga.
+254	Prakiraan neraca tembaga olahan · bagaimana
+255	berubah pikiran
+256	Pertumbuhan pasokan vs permintaan · ICSG Okt 2026
+257	Sisi pasokan
+258	Sisi permintaan
+259	Porsi China dalam konsumsi tembaga olahan
+260	Pertumbuhan konsumsi tembaga olahan 2026p
+261	Pertumbuhan konsumsi tembaga olahan 2027p
+262	Penggunaan listrik
+263	Permintaan per industri
+264	Siapa yang menambang |tembaga
+265	Perusahaan tembaga dan intelijen industri
+266	11 penambang terbesar melaporkan sekitar 10 Mt tembaga secara gabungan, bagian besar dari 23 Mt yang ditambang di dunia (dengan sedikit tumpang tindih di tambang bersama). Klik perusahaan untuk melihat tambang dan angka yang bisa kami verifikasi.
+267	Meja |India
+268	India · meja tembaga
+269	Berapa biaya tembaga bagi India, dari mana asalnya, dan seberapa terkonsentrasi tiap tahap. Disusun dari catatan perdagangan India sendiri (UN Comtrade, 36.909 baris) dan kurs bank sentral.
+270	Tembaga dalam rupee · ₹ lakh per ton
+271	Mengapa harga rupee naik 46% dalam setahun
+272	Tembaga dalam US$
+273	Rupee vs US$
+274	Lima tahap impor tembaga India · FY 2025-26
+275	Kode HS
+276	Nilai juta US$
+277	Volume kt
+278	Porsi 3 teratas
+279	Negara pemasok
+280	Guncangan Hormuz · impor batang tembaga
+281	India makin banyak memurnikan di dalam negeri
+282	Cek realitas permintaan
+283	India bergantung |pada siapa
+284	Fokus India · konsentrasi pemasok
+285	Untuk tiap tahap rantai tembaga: dari berapa negara India membeli, dan seberapa bergantung pada yang terbesar. Makin sedikit pemasok = makin besar risiko jika satu terganggu.
+286	Sedang
+287	Rendah
+288	Tinggi
+289	Katoda olahan · HS 7403
+290	Lihat di bola dunia →
+291	Pemantau risiko →
+292	Impor FY26
+293	Volume
+294	Porsi impor India per pemasok
+295	Semua tahap · FY26
+296	Cara membaca HHI
+297	India vs pasar dunia
+298	HHI impor India
+299	HHI ekspor dunia
+300	Pasokan dan |perdagangan
+301	Tembaga · pasokan dan perdagangan
+302	Rute impor tembaga India di bola dunia langsung. Seret untuk memutar, klik negara, saring per tahap, atau tekan Ctrl K lalu ketik nama negara. Arus perdagangan dunia aktif setelah unduhan perdagangan global.
+303	Impor India
+304	Arus dunia · segera
+305	Ringkasan eksekutif
+306	Daftar risiko · 15
+307	Pilihan
+308	Per tahap · klik untuk fokus
+309	▶ Putar
+310	Tembaga dalam rupee · ₹ lakh per ton · seret atau arahkan
+311	Arus tembaga dunia
+312	Importir dan eksportir terbesar
+313	Peringkat India di dunia
+314	India · pemantau risiko
+315	Lima belas sinyal yang diperiksa dengan aturan tetap setiap kali data diperbarui. Klik sinyal untuk melihat riwayat dan alasan pentingnya.
+316	Semua
+317	Merah
+318	Kuning
+319	Hijau
+320	Sekarang
+321	Aturan
+322	MERAH · BERTINDAK SEKARANG
+323	Aturan · HHI > 2.500 merah · > 1.500 kuning
+324	Produsen |India
+325	India · perusahaan
+326	Sebelas perusahaan tercatat yang menambang, melebur, atau memakai tembaga. Hasil kuartalan dari laporan perusahaan. Klik perusahaan untuk melihat trennya.
+327	Pendapatan ₹ crore
+328	Margin
+329	vs tahun lalu
+330	Porsi tembaga*
+331	Pendapatan
+332	Pendapatan tahunan
+333	Pendapatan, ₹ crore · per kuartal
+334	Margin EBITDA %
+335	Uji perusahaan ini di perencana skenario →
+336	Seberapa terdampak |tiap perusahaan?
+337	Fokus India · skor eksposur perusahaan
+338	Satu skor per perusahaan India tentang seberapa besar kenaikan harga tembaga merugikannya, dari tiga bagian: berapa banyak tembaga yang dipakai, bagaimana marginnya benar-benar bergerak saat tembaga bergerak, dan seberapa terkonsentrasi pemasoknya.
+339	Peringkat eksposur
+340	Skor
+341	Pemakaian tembaga
+342	Sensitivitas terukur
+343	Risiko pemasok
+344	Jalankan guncangan →
+345	Intensitas tembaga
+346	Perubahan margin vs perubahan harga tembaga dalam rupee, per kuartal
+347	Metode dan uji kejujuran
+348	Satu peristiwa, |di sepanjang rantai
+349	Fokus India · simulator guncangan
+350	Pilih satu guncangan. Lihat tahap pasokan mana yang terkena, seberapa besar tagihan impor tembaga India berubah, dan perusahaan India mana yang marginnya naik atau turun.
+351	1 · Pilih guncangan
+352	2 · Bagaimana menjalar
+353	3 · Tahap pasokan yang terkena
+354	Pasokan hilang
+355	Perubahan biaya
+356	Perubahan tagihan, ₹ crore/tahun
+357	4 · Dampak pada perusahaan · kuartal terakhir
+358	Skor eksposur →
+359	Apa artinya
+360	Perencana |skenario
+361	India · perencana skenario
+362	Geser penggeser: harga tembaga, rupee, dan seberapa banyak biaya tambahan yang bisa dibebankan perusahaan ke pelanggan. Pabrik 3D dan margin laba tiap perusahaan langsung berubah.
+363	Tembaga, US$/t
+364	Rupee per US$
+365	Biaya yang dibebankan
+366	Hari ini
+367	Tembaga +20%
+368	Tembaga −20%
+369	Rupee ₹100
+370	Tanpa pembebanan
+371	Kasus terburuk
+372	Tembaga dalam rupee
+373	Rantai nilai langsung
+374	Pabrik 3D
+375	Diagram alir
+376	Margin · hari ini → skenario
+377	Tertekan
+378	Diuntungkan
+379	Wawasan · analis AI
+380	Tanyakan dengan bahasa sehari-hari. Agen AI menulis SQL, menjalankannya di basis data CopperChain asli di dalam browser Anda, lalu menjawab dengan angka, kueri yang dipakai, tabel, dan grafik.
+381	Tanya →
+382	Negara mana saja yang memasok tembaga olahan ke India pada FY2026, dan berapa porsi masing-masing?
+383	Bagaimana impor bulanan batang tembaga India dari UEA berubah setelah Februari 2026?
+384	Urutkan perusahaan India menurut margin EBITDA di kuartal terakhir.
+385	Bagaimana tagihan impor tembaga India per tahap berubah dari FY2019 ke FY2026?
+386	Pada bulan apa harga tembaga dalam rupee paling naik dibanding tahun sebelumnya?
+387	Tahap impor tembaga India mana yang paling terkonsentrasi, dan bagaimana perubahannya sejak FY2020?
+388	Konsol SQL · jalankan kueri Anda sendiri
+389	Jalankan kueri
+390	Tampilkan skema
+391	Cara kerjanya
+392	mis. Negara mana yang memasok tembaga olahan ke India pada FY2026?
+393	Apa yang menggerakkan |tembaga
+394	Berita tembaga dan intelijen geopolitik
+395	Setiap peristiwa dipisahkan menjadi fakta (dengan sumber), klaim yang diberitakan, dan analisis kami sendiri. Kami tidak pernah bilang suatu peristiwa menggerakkan harga tanpa bukti.
+396	Belajar |tembaga
+397	Pusat pengetahuan tembaga
+398	Penjelasan sederhana untuk semua yang ada di platform ini: apa itu tembaga, bagaimana dibuat, bagaimana diperdagangkan, dan arti istilah-istilahnya.
+399	Bagaimana ini |dibangun
+400	Data dan SQL
+401	Pipeline di balik setiap angka: unduh, simpan data mentah, bersihkan ke basis data skema bintang, uji, analisis dengan SQL, terbitkan. Diperbarui otomatis oleh GitHub Actions.
+402	Apakah datanya terbaru |dan benar?
+403	Data · kesehatan data dan pipeline
+404	Setiap sumber, seberapa sering diperbarui, kapan terakhir diperbarui, dan apakah lolos pemeriksaan kualitas. Platform hanya sebaik datanya.
+405	Logam |lainnya
+406	Global · logam lainnya
+407	Papan logam yang lebih luas: logam dasar, logam mulia, bijih besi, dan minyak, dari 1960 hingga November 2026. Klik baris untuk melihat grafiknya.
+408	Pasar
+409	Dasbor pasar
+410	Seluruh pasar dalam satu layar
+411	Harga di 4 bursa, konverter, riwayat
+412	Stok gudang dan sinyalnya
+413	Prakiraan dan model
+414	Ke mana harga bisa bergerak, dengan uji jujur
+415	Pembelajaran mesin yang mendeteksi guncangan pasokan
+416	Rantai pasok
+417	Peta perdagangan dunia dan profil negara
+418	Tambang terbesar, produksi, dan gangguan
+419	Penambang tembaga terbesar
+420	Harga rupee, pemasok, guncangan UEA
+421	Konsentrasi pemasok
+422	Seberapa bergantung India pada tiap pemasok
+423	Bola dunia 3D pemasok India
+424	15 lampu peringatan otomatis
+425	Perusahaan India tercatat dan marginnya
+426	Seberapa keras kenaikan tembaga memukul tiap perusahaan
+427	Lacak satu peristiwa di sepanjang rantai
+428	Perencana margin
+429	Bagaimana jika tembaga atau rupee bergerak?
+430	Wawasan
+431	Tanya CopperChain (AI)
+432	Ajukan pertanyaan, dapatkan jawaban dengan angka
+433	Berita dan dampak
+434	Berita harian dan pelacak dampak
+435	Tinjauan pasar 2026
+436	Setahun dalam enam grafik, plus kalkulator tembaga
+437	Pusat pengetahuan
+438	Tembaga dijelaskan dengan kata sederhana
+439	Data
+440	Bagaimana data dikumpulkan dan diperiksa
+441	Kesehatan data dan pipeline
+442	Tembaga di samping 10 logam lain
+443	Cari
+445	Menu, judul, dan penjelasan sudah diterjemahkan. Sebagian catatan data, berita, dan nama sumber tetap dalam bahasa Inggris.
+446	✦ Tanya AI
+447	Intelijen tembaga global, dengan analisis mendalam tentang India. Dibangun dari data publik Bank Dunia, LME (melalui Westmetall), USGS, ICSG, UN Comtrade, Cochilco, bank sentral India, dan laporan perusahaan.
+448	Beranda
+449	Tips:
+450	pindah halaman ·
+451	cari ·
+452	beranda ·
+453	terang/gelap
+454	Bahasa
+455	Ganti mode terang atau gelap
+456	Mode terang / gelap
+457	Menu
+458	Aktif setelah unduhan perdagangan dunia
+459	Ketik bagian, negara, logam, perusahaan, atau perintah…
+460	Kembali ke atas
+461	Skor konsentrasi dari 0 sampai 10.000. Di atas 2.500 berarti segelintir pemasok menguasai sebagian besar pasokan, dan itu berisiko.
+462	Laba dari bisnis sehari-hari, sebelum bunga, pajak, dan penyusutan akuntansi.
+463	Saat harga untuk pengiriman nanti lebih tinggi dari harga hari ini. Biasanya berarti logam sedang cukup.
+464	Saat harga hari ini lebih tinggi dari harga pengiriman nanti. Biasanya berarti logam sedang langka.
+465	Menjalankan ribuan jalur acak "bagaimana jika" untuk melihat rentang hasil yang mungkin.
+466	Skor model: 0,5 seperti lempar koin, 1,0 sempurna.
+467	London Metal Exchange: harga tembaga utama dunia.
+468	Bursa berjangka tembaga AS di New York.
+469	Shanghai Futures Exchange: harga tembaga di China.
+470	Multi Commodity Exchange: harga tembaga di India, dalam rupee.
+471	International Copper Study Group: menerbitkan neraca resmi pasokan dan permintaan dunia.
+472	Survei Geologi AS: menerbitkan produksi tambang dan cadangan setiap negara.
+473	Lempengan tembaga olahan, kemurnian 99,99%. Bentuk yang diperdagangkan di bursa.
+474	Bijih yang dihancurkan dengan kadar tembaga sekitar 25–30%, dikirim ke smelter.
+475	Tembaga setengah murni (sekitar 98–99%) buatan smelter, sebelum pemurnian akhir.
+476	Tembaga setengah jadi: batang, kawat, pipa, dan lembaran, siap untuk pabrik.
+477	Seberapa banyak kenaikan biaya yang bisa dibebankan perusahaan ke pelanggan lewat harga yang lebih tinggi.
+478	Biaya pengolahan dan pemurnian: yang dibayar penambang ke smelter. Biaya rendah berarti konsentrat langka.
+479	Seberapa tidak biasa sebuah angka dibanding rentang normalnya. Di luar ±3 jarang terjadi.
+480	Dibanding periode yang sama tahun lalu.
+481	Dibanding hari perdagangan sebelumnya.
+482	Ribu ton.
+483	Juta ton.
+484	Poin persentase: selisih langsung antara dua persentase (10% ke 12% = +2pp).
+485	Basis data Perserikatan Bangsa-Bangsa berisi impor dan ekspor setiap negara.
+486	Seret untuk memutar · klik menara atau batang · arahkan ke batang untuk melihat namanya
+487	Tahap impor · tinggi = nilai FY26
+488	Margin perusahaan · kotak abu-abu = hari ini
+489	memuat basis data…
+490	Dijawab offline · kueri bawaan
+491	Tidak tersedia offline
+492	Mencari…
+493	Berpikir…
+494	Hasil kueri terakhir
+495	Hanya baca · SQLite · berjalan di browser Anda
+496	Lihat rute di bola dunia ›
+497	Buka halaman perusahaan ›
+498	Margin hari ini
+499	Dalam skenario ini
+500	Klik untuk membuka ›
+501	sedikit pemasok
+502	agak terkonsentrasi
+503	banyak pemasok
+504	Pasar tembaga dunia.
+505	Dalam satu layar.
+506	Bijih dan konsentrat
+507	Batang, kawat, dan setengah jadi
+508	Skrap
+509	Katoda olahan
+510	Anoda dan blister
+511	Model sederhana; porsi tembaga dalam biaya tiap perusahaan adalah perkiraan.
+512	Harga hingga penutupan 4 Des 2026 · tidak langsung
+513	Penutupan 4 Des 2026 · tidak langsung
+514	Data hingga 4 Des 2026 · LME · Bank Dunia · USGS · ICSG · UN Comtrade · laporan perusahaan
+515	Gulir
+516	Global
+517	India
+518	Intelijen pasar tembaga

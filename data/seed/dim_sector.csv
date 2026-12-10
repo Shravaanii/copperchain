@@ -1,0 +1,9 @@
+sector_id,sector_name,in_scope,notes
+1,Building & Construction,1,ICA category. Proxied via wires & cables companies
+2,Infrastructure,1,ICA category (includes power T&D and renewables). Proxied via cable makers; CEA transmission plan as context
+3,Consumer Goods,1,"ICA category ('Consumer Goods' on chart, 'Consumer Durables' in text): ACs, fans, appliances"
+4,Transportation,1,ICA category (automotive incl. EVs). Vahan registrations as activity metric
+5,Renewable Energy,1,NOT a separate ICA demand category (sits inside Infrastructure). Used only for fact_sector_metric (MNRE capacity)
+6,Industrial,0,ICA category; out of scope for company analysis
+7,Diverse,0,"ICA category: agri pumps, coins, utensils, other"
+8,Total,0,ICA total demand row

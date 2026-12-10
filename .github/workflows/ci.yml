@@ -1,0 +1,57 @@
+# Tests everything, builds the one-file website and publishes it on GitHub Pages.
+# Runs on every push, by hand (Actions tab → Run workflow), and after the data/news jobs finish
+# (commits made by those jobs do not trigger "push" workflows, so this listens for them instead).
+name: Test and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Monthly data refresh", "Copper news"]
+    types: [completed]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Data quality and model tests (Python)
+        run: pytest -q
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Ask AI server function tests (JavaScript)
+        run: node worker/test-worker.mjs
+      - name: Build the website
+        env:
+          CC_AI_URL: ${{ vars.CC_AI_URL }}
+        run: python web/build.py
+      - name: Check the page parses and every placeholder is filled
+        run: python tests/check_site.py
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

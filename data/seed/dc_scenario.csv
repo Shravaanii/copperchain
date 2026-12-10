@@ -1,0 +1,4 @@
+scenario_id,scenario_name,capacity_added_mw,intensity_t_per_mw,horizon_years,assumption_id
+1,low,1500,12,5,A04
+2,base,2500,27,5,A04
+3,high,5000,40,5,A04

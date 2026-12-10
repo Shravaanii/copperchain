@@ -1,0 +1,517 @@
+1	Cada átomo deste cristal é um sinal.|Cinco estão em chamas.
+2	O mercado mundial de cobre, em um só lugar.
+3	Últimas manchetes
+4	Feito de acordo com o funcionamento da cadeia de valor do cobre
+5	Quem produz o cobre do mundo
+6	Análises que você não encontra numa tela de preços
+7	O que importa nesta semana
+8	Seis módulos, uma visão do mercado
+9	Índia: um mercado em rápido crescimento e dependente de importações
+10	Cada número tem sua fonte
+11	Precisa desta análise para sua empresa?
+12	Inteligência global do cobre · com foco na Índia
+13	O mercado mundial de cobre. Em uma tela.
+14	01 · Cinco coisas para acompanhar
+15	É assim que os átomos de cobre realmente se organizam. Ligamos cada um a uma checagem ao vivo do mercado, no mundo e na Índia. Átomos vermelhos precisam de atenção agora. Aponte para um cartão para achar seu átomo, ou aponte para qualquer átomo para lê-lo.
+16	02 · O mercado hoje
+17	Preços em quatro bolsas, oferta das minas, fluxos de comércio, estoques, previsões e exposição das empresas. Baseado em dados públicos de bolsas, governos e empresas, com a fonte de cada número, e uma análise aprofundada da Índia.
+18	Hoje no cobre · atualizado em 7 dez 2026, 16:30 IST
+19	Para quem é
+20	Oferta mundial · 2025
+21	O que o torna diferente
+22	Sinais principais · semana de 1 dez 2026
+23	A plataforma
+24	País em foco · Índia
+25	Metodologia
+26	Um relatório sob medida para sua empresa: seus fornecedores, seus custos e a sensibilidade da sua margem.
+27	LME à vista
+28	LME 3 meses
+29	Estoques LME
+30	Explorar a plataforma
+31	Testar um cenário ›
+32	· Minas
+33	Mina de Grasberg
+34	A segunda maior mina de cobre do mundo (Indonésia) produziu 44% menos em 2025 após um deslizamento de lama fatal.
+35	· Estoques
+36	Acúmulo nos armazéns dos EUA
+37	Um recorde de 1.006.114 t de cobre está em armazéns de bolsas dos EUA (1 dez), pois os operadores se preparam para tarifas. Sobra menos metal para o resto.
+38	· Oferta
+39	Chile corta sua previsão
+40	O Chile extrai 23% do cobre do mundo. Agora espera 4,94 Mt em 2026, contra 5,27 Mt antes.
+41	Vergalhão de cobre dos EAU
+42	As importações indianas de vergalhão dos EAU desabaram após o fechamento do Estreito de Ormuz em 28 fev 2026.
+43	Um único fornecedor de cobre refinado
+44	O Japão fornece 76,9% do cobre refinado que a Índia importa. Um problema num porto ou numa fundição doeria muito.
+45	Mapa do comércio mundial
+46	Produção mundial das minas 2026
+47	Balanço do refinado 2026
+48	Participação da China no consumo
+49	Todas as notícias →
+50	Mineradoras e fundições
+51	Produção por país e mina, interrupções, balanço do refinado e ranking de produtores.
+52	Operadores e compras
+53	Paridade entre LME, COMEX, SHFE e MCX, spreads, estoques e efeito do câmbio.
+54	Fabricantes e transformadores
+55	Quem fornece o quê, concentração de fornecedores, peso do cobre nos custos e sensibilidade da margem.
+56	Analistas e investidores
+57	Balanço mundial, previsões testadas, modelos de alerta antecipado e cenários de choque.
+58	Indústria do cobre na Índia
+59	Dependência de importações, sinais de risco e impacto nas margens de 11 empresas indianas listadas.
+60	Mineração e produção →
+61	Produção das minas por país · kt
+62	Maiores produtores · produção 2025, kt
+63	IA · de texto para SQL
+64	✦ Pergunte ao CopperChain
+65	Pergunte com suas palavras. Um agente de IA escreve SQL no banco de dados real e responde com números, uma tabela e a consulta usada.
+66	Modelo de cenários
+67	Simulador de choques
+68	Escolha um evento (produção do Chile −10%, Ormuz fechado, rúpia −5%) e acompanhe seu caminho pela oferta mundial e pelo preço até as margens das empresas (modelo da Índia ativo).
+69	Aprendizado de máquina
+70	ML de alerta antecipado
+71	Um modelo observa 34 séries de fornecedores e detectou sozinho o colapso do vergalhão dos EAU. Além disso, um modelo honesto de direção para o próximo mês.
+72	Regressão
+73	Pontuações de exposição
+74	Uma pontuação de risco do cobre para cada empresa, com base em resultados trimestrais, intensidade de cobre e concentração de fornecedores.
+75	Todos os eventos →
+76	Estoques
+77	Estoques dos EUA passam de 1 Mt
+78	e o cobre nos armazéns da LME nos EUA chegou ao recorde de 1.006.114 t em 1 dez, com operadores se posicionando para possíveis tarifas sobre o cobre refinado.
+79	Oferta
+80	Chile corta previsão para 2026
+81	A Cochilco agora espera 4,94 Mt do Chile em 2026, contra 5,27 Mt. O Chile responde por 23% da produção mundial das minas.
+82	Balanço
+83	Superávit aumentando
+84	O ICSG prevê superávit de refinado de 104 kt em 2026 e 368 kt em 2027, quando há um ano previa déficit.
+85	A rúpia responde por um quinto
+86	Cerca de 21% da alta de 46% do cobre em rúpias na Índia veio da rúpia mais fraca, não do metal em si.
+87	Monitor de mercado
+88	Painel das bolsas, preços diários da LME, spreads, conversor, volatilidade e 66 anos de histórico de preços.
+89	Abrir módulo →
+90	Preços e bolsas
+91	Inteligência comercial
+92	Mapa do comércio mundial de minério,
+93	, sucata e anodo, com perfis de países e concentração.
+94	Mineração e produção
+95	Oferta e demanda
+96	País em foco: Índia
+97	Concentração de fornecedores por etapa, 15 sinais de risco automáticos e o globo 3D de fornecedores.
+98	Monitor de riscos
+99	Globo de abastecimento
+100	Planejador de margens e cenários
+101	Simule como o preço do cobre, a rúpia e
+102	mudam a margem de cada empresa.
+103	Empresas indianas
+104	Empresas do cobre
+105	Previsões e ML
+106	Previsões testadas,
+107	faixas, um simulador de oferta e demanda e aprendizado de máquina de alerta antecipado.
+108	Modelos de alerta antecipado
+109	Dados e metodologia
+110	Pipeline SQL, 18 tabelas, 9 verificações de qualidade, atualidade dos dados e um analista de IA sobre o banco de dados.
+111	Saúde dos dados
+112	Pergunte ao CopperChain
+113	Painel da Índia →
+114	Dependência de importações por etapa · FY26
+115	Etapa
+116	Importações
+117	Maior fornecedor
+118	Impacto nas margens · último trimestre
+119	Dados e SQL →
+120	Somente fontes públicas
+121	Banco Mundial, UN Comtrade, USGS, ICSG, Banco Central da Índia, Cochilco, dados de bolsas e relatórios de empresas.
+122	Rotulado por tipo
+123	Cada número indica se é oficial, atrasado, média mensal, indicativo ou resultado de modelo.
+124	Verificado automaticamente
+125	9 verificações de qualidade a cada atualização: totais, lacunas, correspondências e valores fora do padrão.
+126	Método aberto
+127	O SQL por trás de cada tabela é publicado, então os resultados podem ser reproduzidos.
+128	Solicitar um relatório
+129	Mercado mundial de cobre · 4 dez 2026
+130	cobre, liquidação à vista · US$/t
+131	Dia
+132	Semana
+133	Mês
+134	Trimestre
+135	Ano*
+136	O mercado em um parágrafo
+137	Cobre LME, diário · set–dez 2026
+138	Preços e bolsas →
+139	Perspectiva de oferta e demanda (ICSG)
+140	Oferta e demanda →
+141	Maiores produtores das minas · 2025e
+142	Mineração →
+143	Maiores importadores de cobre refinado · 2024
+144	Comércio →
+145	Interrupções nas minas · produção 2025 vs 2024
+146	Rastreador de impacto →
+147	Últimos acontecimentos
+148	Maiores fluxos de comércio · 2024
+149	Preços do |cobre
+150	Preços mundiais e mercados financeiros
+151	O cobre é negociado em quatro bolsas principais. Cada preço tem um rótulo: oficial, atrasado, média mensal ou indicativo. Nada nesta página é ao vivo.
+152	Painel das bolsas
+153	Contrato
+154	Bolsa
+155	Moeda
+156	Cotação
+157	Equiv. US$/t
+158	Status
+159	Nota
+160	LME à vista − 3 meses
+161	Prêmio da COMEX sobre a LME
+162	SHFE (sem IVA) vs LME
+163	LME diário · à vista vs 3 meses
+164	Spread, à vista − 3 meses (US$/t)
+165	Conversor
+166	INDICATIVO
+167	por tonelada
+168	por kg
+169	por libra
+170	Volatilidade
+171	Preços históricos · média mensal, 1960 → nov 2026
+172	MÉDIA MENSAL
+173	Baixar CSV ↓
+174	Início
+175	Fim
+176	Variação
+177	Crescimento anual (CAGR)
+178	Máxima / mínima
+179	Curva de futuros e vencimentos
+180	LICENCIADO · NÃO EXIBIDO
+181	Prêmios físicos
+182	Baixar dados
+183	LME diário, set–dez 2026 (CSV)
+184	Cobre mensal, 1960–2026 (CSV)
+185	Retrato do painel das bolsas (CSV)
+186	Onde está |o metal
+187	Inteligência de estoques e armazéns de cobre
+188	Os armazéns das bolsas guardam cobre que pode ser entregue contra contratos futuros. Estoques em queda costumam indicar oferta apertada; em alta, abundância. No momento, o quadro varia por região.
+189	Para onde |o cobre pode ir
+190	Previsões e análises avançadas
+191	Sinais de preço simples, testes honestos de modelos de previsão, uma faixa de preços prováveis e um simulador de oferta e demanda. Tudo aqui é um modelo, não uma promessa.
+192	Aprendizado de máquina que |dá o alarme
+193	Mercados · modelos de alerta antecipado
+194	Dois modelos. Um observa as importações mensais da Índia e avisa quando um fornecedor cai ou dispara de repente. O outro tenta prever a direção do cobre no próximo mês e é comparado honestamente com regras simples.
+195	1 · Detector de anomalias de oferta · alertas ao vivo
+196	▼ QUEDA NA OFERTA
+197	Tudo o que detectou desde 2020 (teste histórico)
+198	Fornecedor
+199	Sinal
+200	Naquele mês
+201	Nível normal
+202	2 · Modelo de direção do próximo mês
+203	Visão do modelo para dezembro de 2026
+204	Teste progressivo · 203 meses, 2010-01 → 2026-11
+205	Método
+206	Acerto
+207	O que o modelo mais observa
+208	Acerto móvel de 3 anos (gradient boosting)
+209	Como o cobre |circula
+210	Inteligência do comércio mundial
+211	Cada país informa à ONU o que importa e exporta. Escolha um produto e uma direção, depois clique em um país para abrir seu perfil.
+212	Exportações
+213	Maiores exportadores · US$
+214	Perfil do país · China
+215	Produto
+216	Produção das minas 2025e
+217	Reservas
+218	Parte da mineração mundial
+219	Sede aqui
+220	Política e acontecimentos
+221	Concentração e valor unitário
+222	Países exibidos
+223	Parte dos 3 maiores
+224	Valor médio por tonelada · US$/t
+225	Mais produtos e histórico
+226	Onde o cobre |é extraído
+227	Inteligência de mineração e produção
+228	O mundo extraiu cerca de 23 milhões de toneladas de cobre em 2025. Dois países, Chile e RD do Congo, produziram mais de um terço. Clique numa mina no mapa.
+229	Grandes minas · bolha = produção 2025
+230	Perfil da mina
+231	Em operação
+232	Produção 2025
+233	Produção 2024
+234	Parte do mundo
+235	Controle acionário
+236	O que aconteceu
+237	Tabela de minas
+238	Mina
+239	País
+240	Donos
+241	Tipo
+242	Produção por país · 2024 vs 2025e (kt)
+243	Reservas e anos restantes
+244	Anos*
+245	Projetos e retomadas para acompanhar
+246	Retomada
+247	Expansão
+248	Aumento de produção
+249	Recuperação
+250	Mina nova
+251	Há cobre |suficiente?
+252	Oferta e demanda mundiais
+253	A oferta vem das minas e da sucata reciclada. A demanda vem de tudo o que é elétrico. O equilíbrio entre as duas move o preço.
+254	Previsões do balanço do refinado · como
+255	mudou de opinião
+256	Crescimento da oferta vs demanda · ICSG out 2026
+257	Lado da oferta
+258	Lado da demanda
+259	Participação da China no consumo de refinado
+260	Crescimento do consumo de refinado 2026p
+261	Crescimento do consumo de refinado 2027p
+262	Usos elétricos
+263	Demanda por setor
+264	Quem extrai |o cobre
+265	Empresas do cobre e inteligência do setor
+266	As 11 maiores mineradoras informam juntas cerca de 10 Mt de cobre, grande parte dos 23 Mt extraídos no mundo (com alguma sobreposição em minas compartilhadas). Clique numa empresa para ver suas minas e os números que conseguimos verificar.
+267	Painel da |Índia
+268	Índia · painel do cobre
+269	Quanto o cobre custa para a Índia, de onde vem e o quanto cada etapa é concentrada. Baseado nos registros de comércio da própria Índia (UN Comtrade, 36.909 linhas) e nas taxas de câmbio do banco central.
+270	Cobre em rúpias · ₹ lakh por tonelada
+271	Por que o preço em rúpias subiu 46% em um ano
+272	Cobre em US$
+273	Rúpia vs US$
+274	As cinco etapas de importação de cobre da Índia · FY 2025-26
+275	Código SH
+276	Valor US$ mi
+277	Volume kt
+278	Parte dos 3 maiores
+279	Países fornecedores
+280	O choque de Ormuz · importações de vergalhão
+281	A Índia está refinando mais em casa
+282	A demanda na real
+283	De quem a Índia |depende
+284	Foco na Índia · concentração de fornecedores
+285	Para cada etapa da cadeia do cobre: de quantos países a Índia compra e quanto depende do maior. Menos fornecedores = mais risco se um falhar.
+286	Moderada
+287	Baixa
+288	Alta
+289	Catodo refinado · SH 7403
+290	Ver no globo →
+291	Monitor de riscos →
+292	Importações FY26
+293	Volume
+294	Parte das importações da Índia por fornecedor
+295	Todas as etapas · FY26
+296	Como ler o HHI
+297	Índia vs mercado mundial
+298	HHI das importações da Índia
+299	HHI das exportações mundiais
+300	Oferta e |comércio
+301	Cobre · oferta e comércio
+302	As rotas de importação de cobre da Índia num globo ao vivo. Arraste para girar, clique num país, filtre por etapa ou aperte Ctrl K e digite um país. Os fluxos mundiais são ativados com o download do comércio global.
+303	Importações da Índia
+304	Fluxos mundiais · em breve
+305	Resumo executivo
+306	Registro de riscos · 15
+307	Seleção
+308	Por etapa · clique para focar
+309	▶ Reproduzir
+310	Cobre em rúpias · ₹ lakh por tonelada · arraste ou passe o mouse
+311	Fluxos mundiais de cobre
+312	Maiores importadores e exportadores
+313	Posição da Índia no mundo
+314	Índia · monitor de riscos
+315	Quinze sinais checados com regras fixas a cada atualização dos dados. Clique num sinal para ver o histórico e por que ele importa.
+316	Todos
+317	Vermelho
+318	Âmbar
+319	Verde
+320	Agora
+321	Regra
+322	VERMELHO · AGIR JÁ
+323	Regra · HHI > 2.500 vermelho · > 1.500 âmbar
+324	Fabricantes |indianos
+325	Índia · empresas
+326	Onze empresas listadas que extraem, fundem ou usam cobre. Resultados trimestrais dos relatórios das empresas. Clique numa empresa para ver a tendência.
+327	Receita ₹ cr
+328	Margem
+329	vs ano anterior
+330	Peso do cobre*
+331	Receita
+332	Receita em 12 meses
+333	Receita, ₹ crore · por trimestre
+334	Margem EBITDA %
+335	Teste esta empresa no planejador de cenários →
+336	Quão exposta está |cada empresa?
+337	Foco na Índia · pontuações de exposição das empresas
+338	Uma pontuação por empresa indiana que mede o quanto uma alta do cobre a prejudica, com três partes: quanto cobre ela usa, como sua margem realmente se moveu quando o cobre se moveu e o quanto seus fornecedores são concentrados.
+339	Ranking de exposição
+340	Pontuação
+341	Uso de cobre
+342	Sensibilidade medida
+343	Risco de fornecedores
+344	Rodar um choque →
+345	Intensidade de cobre
+346	Variação da margem vs variação do preço do cobre em rúpias, por trimestre
+347	Método e teste de honestidade
+348	Um evento, |por toda a cadeia
+349	Foco na Índia · simulador de choques
+350	Escolha um choque. Veja quais etapas da oferta ele atinge, quanto muda a conta de importação de cobre da Índia e quais empresas indianas ganham ou perdem margem.
+351	1 · Escolha um choque
+352	2 · Como ele se espalha
+353	3 · Etapas de oferta atingidas
+354	Oferta perdida
+355	Variação de custo
+356	Variação da conta, ₹ cr/ano
+357	4 · Impacto nas empresas · último trimestre
+358	Pontuações de exposição →
+359	O que isso significa
+360	Planejador |de cenários
+361	Índia · planejador de cenários
+362	Mova os controles: o preço do cobre, a rúpia e quanto do custo extra as empresas conseguem repassar aos clientes. A fábrica 3D e a margem de cada empresa se atualizam na hora.
+363	Cobre, US$/t
+364	Rúpias por US$
+365	Custo repassado
+366	Hoje
+367	Cobre +20%
+368	Cobre −20%
+369	Rúpia ₹100
+370	Sem repasse
+371	Pior cenário
+372	Cobre em rúpias
+373	Cadeia de valor ao vivo
+374	Fábrica 3D
+375	Diagrama de fluxo
+376	Margens · hoje → cenário
+377	Pressionadas
+378	Ganhando
+379	Insights · analista de IA
+380	Pergunte com suas palavras. Um agente de IA escreve SQL, roda no banco de dados real do CopperChain dentro do seu navegador e responde com os números, a consulta usada, uma tabela e um gráfico.
+381	Perguntar →
+382	Quais países forneceram cobre refinado à Índia no FY2026 e qual foi a parte de cada um?
+383	Como mudaram as importações mensais de vergalhão de cobre da Índia vindas dos EAU depois de fevereiro de 2026?
+384	Classifique as empresas indianas pela margem EBITDA no último trimestre.
+385	Como mudou a conta de importação de cobre da Índia por etapa do FY2019 ao FY2026?
+386	Em quais meses o preço do cobre em rúpias mais subiu em relação ao ano anterior?
+387	Qual etapa das importações de cobre da Índia é a mais concentrada e como isso mudou desde o FY2020?
+388	Console SQL · rode sua própria consulta
+389	Rodar consulta
+390	Ver esquema
+391	Como funciona
+392	ex.: Quais países forneceram cobre refinado à Índia no FY2026?
+393	O que move |o cobre
+394	Notícias do cobre e inteligência geopolítica
+395	Cada evento é dividido em fatos (com fonte), alegações publicadas e nossa própria análise. Nunca dizemos que um evento moveu o preço sem provas.
+396	Aprenda sobre |o cobre
+397	Centro de conhecimento do cobre
+398	Explicações simples de tudo nesta plataforma: o que é o cobre, como é produzido, como é negociado e o que significa o jargão.
+399	Como foi |construído
+400	Dados e SQL
+401	O pipeline por trás de cada número: baixar, guardar o bruto, limpar num banco em esquema estrela, testar, analisar com SQL e publicar. Atualizado automaticamente pelo GitHub Actions.
+402	Os dados estão atualizados |e corretos?
+403	Dados · saúde dos dados e pipeline
+404	Cada fonte, com que frequência é atualizada, quando foi a última vez e se passou nas verificações de qualidade. Uma plataforma vale o que valem seus dados.
+405	Outros |metais
+406	Global · outros metais
+407	O painel amplo de metais: metais básicos, preciosos, minério de ferro e petróleo, de 1960 a novembro de 2026. Clique numa linha para ver o gráfico.
+408	Mercados
+409	Painel do mercado
+410	O mercado inteiro em uma tela
+411	Preços em 4 bolsas, conversor, histórico
+412	Estoques nos armazéns e o que sinalizam
+413	Previsões e modelos
+414	Para onde os preços podem ir, com testes honestos
+415	Aprendizado de máquina que detecta choques de oferta
+416	Cadeia de suprimentos
+417	Mapa do comércio mundial e perfis de países
+418	Maiores minas, produção e interrupções
+419	As maiores mineradoras de cobre
+420	Preço em rúpias, fornecedores, o choque dos EAU
+421	Concentração de fornecedores
+422	O quanto a Índia depende de cada fornecedor
+423	Globo 3D dos fornecedores da Índia
+424	15 luzes de alerta automáticas
+425	Empresas indianas listadas e margens
+426	Quanto uma alta do cobre afeta cada empresa
+427	Siga um evento por toda a cadeia
+428	Planejador de margens
+429	E se o cobre ou a rúpia mudar?
+430	Insights
+431	Pergunte ao CopperChain (IA)
+432	Faça uma pergunta e receba uma resposta com números
+433	Notícias e impacto
+434	Manchetes diárias e rastreador de impacto
+435	Revisão do mercado 2026
+436	O ano em seis gráficos, com uma calculadora de cobre
+437	Centro de conhecimento
+438	O cobre explicado em palavras simples
+439	Dados
+440	Como os dados são coletados e verificados
+441	Saúde dos dados e pipeline
+442	O cobre ao lado de 10 outros metais
+443	Buscar
+445	Menus, títulos e explicações estão traduzidos. Algumas notas de dados, notícias e nomes de fontes continuam em inglês.
+446	✦ Pergunte à IA
+447	Inteligência global do cobre, com uma análise aprofundada da Índia. Feita com dados públicos do Banco Mundial, LME (via Westmetall), USGS, ICSG, UN Comtrade, Cochilco, banco central da Índia e relatórios de empresas.
+448	Início
+449	Dica:
+450	mudar de página ·
+451	buscar ·
+452	início ·
+453	claro/escuro
+454	Idioma
+455	Alternar modo claro ou escuro
+456	Modo claro / escuro
+457	Menu
+458	Liberado com o download do comércio mundial
+459	Digite uma seção, país, metal, empresa ou comando…
+460	Voltar ao topo
+461	Pontuação de concentração de 0 a 10.000. Acima de 2.500, poucos fornecedores controlam a maior parte da oferta, o que é arriscado.
+462	Lucro das operações do dia a dia, antes de juros, impostos e baixas contábeis.
+463	Quando o preço para entrega futura é maior que o de hoje. Geralmente significa que há metal suficiente agora.
+464	Quando o preço de hoje é maior que o de entrega futura. Geralmente significa que o metal está escasso agora.
+465	Rodar milhares de caminhos aleatórios de "e se" para ver a faixa provável de resultados.
+466	Nota do modelo: 0,5 é como cara ou coroa, 1,0 é perfeito.
+467	London Metal Exchange: o principal preço mundial do cobre.
+468	A bolsa americana de futuros de cobre, em Nova York.
+469	Bolsa de Futuros de Xangai: o preço do cobre na China.
+470	Multi Commodity Exchange: o preço do cobre na Índia, em rúpias.
+471	Grupo Internacional de Estudos do Cobre: publica o balanço oficial de oferta e demanda mundial.
+472	Serviço Geológico dos EUA: publica a produção das minas e as reservas de cada país.
+473	Placas de cobre refinado, 99,99% puro. É a forma negociada nas bolsas.
+474	Minério triturado com cerca de 25–30% de cobre, enviado às fundições.
+475	Cobre parcialmente refinado (cerca de 98–99%) feito por uma fundição, antes do refino final.
+476	Cobre semiacabado: vergalhão, fio, tubo e chapa, pronto para as fábricas.
+477	Quanto de um aumento de custo uma empresa consegue repassar aos clientes com preços mais altos.
+478	Taxas de tratamento e refino: o que as mineradoras pagam às fundições. Taxas baixas indicam escassez de concentrado.
+479	O quanto um número foge da sua faixa normal. Além de ±3 é raro.
+480	Comparado ao mesmo período do ano passado.
+481	Comparado ao pregão anterior.
+482	Mil toneladas.
+483	Milhões de toneladas.
+484	Pontos percentuais: a diferença simples entre duas porcentagens (de 10% para 12% é +2pp).
+485	O banco de dados das Nações Unidas com as importações e exportações de cada país.
+486	Arraste para girar · clique numa torre ou barra · passe o mouse numa barra para ver o nome
+487	Etapa de importação · altura = valor FY26
+488	Margem da empresa · caixa cinza = hoje
+489	carregando banco de dados…
+490	Respondido offline · consulta embutida
+491	Indisponível offline
+492	Procurando…
+493	Pensando…
+494	Resultado da consulta final
+495	Somente leitura · SQLite · roda no seu navegador
+496	Ver as rotas no globo ›
+497	Abrir página da empresa ›
+498	Margem hoje
+499	Neste cenário
+500	Clique para abrir ›
+501	poucos fornecedores
+502	alguma concentração
+503	muitos fornecedores
+504	O mercado mundial de cobre.
+505	Em uma tela.
+506	Minério e concentrado
+507	Vergalhão, fio e semiacabados
+508	Sucata
+509	Catodo refinado
+510	Anodo e blister
+511	Modelo simplificado; o peso do cobre nos custos de cada empresa é estimado.
+512	Preços até o fechamento de 4 dez 2026 · não ao vivo
+513	Fechamento 4 dez 2026 · não ao vivo
+514	Dados até 4 dez 2026 · LME · Banco Mundial · USGS · ICSG · UN Comtrade · relatórios de empresas
+515	Role
+516	Global
+517	Índia
+518	Inteligência do mercado de cobre

@@ -1,0 +1,24 @@
+fiscal_year,sector_name,demand_kt,is_estimated,assumption_id,source_id
+2021,Total,978,0,,10
+2022,Total,1311,0,,10
+2023,Total,1522,0,,10
+2024,Total,1718,0,,10
+2025,Total,1878,0,,11
+2023,Building & Construction,361,0,A07,10
+2023,Infrastructure,278,0,A07,10
+2023,Industrial,262,0,A07,10
+2023,Transportation,158,0,A07,10
+2023,Consumer Goods,188,0,A07,10
+2023,Diverse,276,0,A07,10
+2024,Building & Construction,416,0,A07,10
+2024,Infrastructure,318,0,A07,10
+2024,Industrial,287,0,A07,10
+2024,Transportation,183,0,A07,10
+2024,Consumer Goods,214,0,A07,10
+2024,Diverse,299,0,A07,10
+2025,Building & Construction,461.8,1,A06,11
+2025,Infrastructure,372.1,1,A06,11
+2025,Consumer Goods,254.7,1,A06,11
+2025,Transportation,192.2,1,A06,11
+2025,Industrial,292.6,1,A06,11
+2025,Diverse,304.8,1,A06,11

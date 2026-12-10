@@ -1,0 +1,7 @@
+Trade data is downloaded automatically by src/fetch_comtrade.py into data/raw/trade/comtrade/.
+File names: <flow>_<hs4>_<firstYYYYMM>-<lastYYYYMM>.json   e.g. import_7403_202401-202403.json
+Never edit these files. To refresh recent months: python src/fetch_comtrade.py --refresh-recent 6
+
+Optional TradeStat cross-check downloads go in data/raw/trade/tradestat/ named
+<flow>_<hscode>_<period>.<ext>  (e.g. import_7403_FY2025.xlsx). They are not loaded into the
+database; they are used for the reconciliation note in docs/CLEANING_LOG.md.

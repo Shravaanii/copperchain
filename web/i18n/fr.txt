@@ -1,0 +1,517 @@
+1	Chaque atome de ce cristal est un signal.|Cinq sont en feu.
+2	Le marché mondial du cuivre, en un seul endroit.
+3	Derniers titres
+4	Conçu selon le fonctionnement de la chaîne de valeur du cuivre
+5	Qui produit le cuivre du monde
+6	Des analyses introuvables sur un écran de prix
+7	Ce qui compte cette semaine
+8	Six modules, une seule vue du marché
+9	Inde : un marché en forte croissance, dépendant des importations
+10	Chaque chiffre renvoie à sa source
+11	Besoin de cette analyse pour votre entreprise ?
+12	Veille mondiale sur le cuivre · focus sur l'Inde
+13	Le marché mondial du cuivre. Sur un seul écran.
+14	01 · Cinq points à surveiller
+15	Voici comment les atomes de cuivre s'empilent vraiment. Nous avons relié chacun à un contrôle en direct du marché, dans le monde et en Inde. Les atomes rouges demandent une attention immédiate. Pointez une carte pour trouver son atome, ou pointez un atome pour le lire.
+16	02 · Le marché aujourd'hui
+17	Prix sur quatre bourses, offre minière, flux commerciaux, stocks, prévisions et exposition des entreprises. Basé sur des données publiques de bourses, d'États et d'entreprises, chaque chiffre sourcé, avec une analyse approfondie de l'Inde.
+18	Le cuivre aujourd'hui · mis à jour le 7 déc. 2026, 16:30 IST
+19	Pour qui
+20	Offre mondiale · 2025
+21	Ce qui le distingue
+22	Signaux clés · semaine du 1er déc. 2026
+23	La plateforme
+24	Pays à la loupe · Inde
+25	Méthodologie
+26	Une note sur mesure pour votre entreprise : vos fournisseurs, vos coûts, la sensibilité de votre marge.
+27	LME comptant
+28	LME 3 mois
+29	Stocks LME
+30	Explorer la plateforme
+31	Tester un scénario ›
+32	· Mines
+33	Mine de Grasberg
+34	La deuxième plus grande mine de cuivre au monde (Indonésie) a produit 44 % de moins en 2025 après une coulée de boue meurtrière.
+35	· Stocks
+36	Accumulation dans les entrepôts américains
+37	Un record de 1 006 114 t de cuivre dort dans les entrepôts des bourses américaines (1er déc.), les négociants se préparant à des droits de douane. Il reste moins de métal pour les autres.
+38	· Offre
+39	Le Chili réduit sa prévision
+40	Le Chili extrait 23 % du cuivre mondial. Il prévoit désormais 4,94 Mt en 2026, contre 5,27 Mt auparavant.
+41	Fil machine de cuivre des EAU
+42	Les importations indiennes de fil machine en provenance des EAU se sont effondrées après la fermeture du détroit d'Ormuz le 28 févr. 2026.
+43	Un seul fournisseur de cuivre raffiné
+44	Le Japon fournit 76,9 % du cuivre raffiné importé par l'Inde. Un problème dans un port ou une fonderie ferait très mal.
+45	Carte du commerce mondial
+46	Production minière mondiale 2026
+47	Bilan du raffiné 2026
+48	Part de la Chine dans la consommation
+49	Toutes les actualités →
+50	Mines et fonderies
+51	Production par pays et par mine, interruptions, bilan du raffiné et classement des producteurs.
+52	Négociants et achats
+53	Parité LME, COMEX, SHFE et MCX, écarts, stocks en entrepôt et effets de change.
+54	Transformateurs et industriels
+55	Qui fournit quoi, concentration des fournisseurs, part du cuivre dans les coûts et sensibilité des marges.
+56	Analystes et investisseurs
+57	Bilan mondial, prévisions testées, modèles d'alerte précoce et scénarios de choc.
+58	Industrie indienne du cuivre
+59	Dépendance aux importations, signaux de risque et impact sur les marges de 11 sociétés indiennes cotées.
+60	Mines et production →
+61	Production minière par pays · kt
+62	Plus grands producteurs · production 2025, kt
+63	IA · du texte au SQL
+64	✦ Demandez à CopperChain
+65	Posez votre question simplement. Un agent IA écrit du SQL sur la vraie base de données et répond avec des chiffres, un tableau et la requête utilisée.
+66	Modèle de scénarios
+67	Simulateur de chocs
+68	Choisissez un événement (production chilienne −10 %, fermeture d'Ormuz, roupie −5 %) et suivez-le à travers l'offre mondiale et les prix jusqu'aux marges des entreprises (modèle Inde actif).
+69	Apprentissage automatique
+70	ML d'alerte précoce
+71	Un modèle surveille 34 séries de fournisseurs et a repéré seul l'effondrement du fil machine des EAU. Plus un modèle honnête de direction pour le mois suivant.
+72	Régression
+73	Scores d'exposition
+74	Un score de risque cuivre par entreprise, construit à partir de ses résultats trimestriels, de son intensité en cuivre et de la concentration de ses fournisseurs.
+75	Tous les événements →
+76	Stocks
+77	Les stocks américains dépassent 1 Mt
+78	et le cuivre dans les entrepôts LME aux États-Unis a atteint un record de 1 006 114 t le 1er déc., en prévision de possibles droits sur le cuivre raffiné.
+79	Offre
+80	Le Chili réduit sa prévision 2026
+81	Cochilco prévoit désormais 4,94 Mt pour le Chili en 2026, contre 5,27 Mt. Le Chili représente 23 % de la production minière mondiale.
+82	Bilan
+83	L'excédent se creuse
+84	L'ICSG prévoit un excédent de raffiné de 104 kt en 2026 et 368 kt en 2027, alors qu'il prévoyait un déficit il y a un an.
+85	La roupie compte pour un cinquième
+86	Environ 21 % de la hausse de 46 % du cuivre en roupies en Inde vient de la faiblesse de la roupie, pas du métal lui-même.
+87	Suivi du marché
+88	Tableau des bourses, prix LME quotidiens, écarts, convertisseur, volatilité et 66 ans d'historique.
+89	Ouvrir le module →
+90	Prix et bourses
+91	Veille commerciale
+92	Carte du commerce mondial du minerai,
+93	, de la ferraille et des anodes, avec profils de pays et concentration.
+94	Mines et production
+95	Offre et demande
+96	Pays à la loupe : Inde
+97	Concentration des fournisseurs par étape, 15 signaux de risque automatiques et le globe 3D des fournisseurs.
+98	Suivi des risques
+99	Globe des approvisionnements
+100	Planificateur de marges et de scénarios
+101	Modélisez comment le prix du cuivre, la roupie et
+102	modifient la marge de chaque entreprise.
+103	Entreprises indiennes
+104	Entreprises du cuivre
+105	Prévisions et ML
+106	Prévisions testées,
+107	fourchettes, un simulateur offre-demande et de l'apprentissage automatique d'alerte précoce.
+108	Modèles d'alerte précoce
+109	Données et méthode
+110	Chaîne de données SQL, 18 tables, 9 contrôles qualité, fraîcheur des données et un analyste IA sur la base.
+111	Santé des données
+112	Demandez à CopperChain
+113	Bureau Inde →
+114	Dépendance aux importations par étape · FY26
+115	Étape
+116	Importations
+117	Premier fournisseur
+118	Impact sur les marges · dernier trimestre
+119	Données et SQL →
+120	Sources publiques uniquement
+121	Banque mondiale, UN Comtrade, USGS, ICSG, Banque de réserve de l'Inde, Cochilco, données des bourses et rapports d'entreprises.
+122	Étiqueté par type
+123	Chaque chiffre est marqué officiel, différé, moyenne mensuelle, indicatif ou résultat de modèle.
+124	Vérifié automatiquement
+125	9 contrôles qualité à chaque mise à jour : totaux, trous, correspondances et valeurs aberrantes.
+126	Méthode ouverte
+127	Le SQL derrière chaque tableau est publié, les résultats sont donc reproductibles.
+128	Demander une note
+129	Marché mondial du cuivre · 4 déc. 2026
+130	cuivre, règlement comptant · US$/t
+131	Jour
+132	Semaine
+133	Mois
+134	Trimestre
+135	Année*
+136	Le marché en un paragraphe
+137	Cuivre LME, quotidien · sept.–déc. 2026
+138	Prix et bourses →
+139	Perspectives offre-demande (ICSG)
+140	Offre et demande →
+141	Premiers producteurs miniers · 2025e
+142	Mines →
+143	Premiers importateurs de cuivre raffiné · 2024
+144	Commerce →
+145	Interruptions minières · production 2025 vs 2024
+146	Suivi des impacts →
+147	Derniers développements
+148	Plus grands flux commerciaux · 2024
+149	Prix du |cuivre
+150	Prix mondiaux et marchés financiers
+151	Le cuivre se négocie sur quatre grandes bourses. Chaque prix est étiqueté : officiel, différé, moyenne mensuelle ou indicatif. Rien sur cette page n'est en direct.
+152	Tableau des bourses
+153	Contrat
+154	Bourse
+155	Devise
+156	Cours
+157	Équiv. US$/t
+158	Statut
+159	Note
+160	LME comptant − 3 mois
+161	Prime COMEX sur le LME
+162	SHFE (hors TVA) vs LME
+163	LME quotidien · comptant vs 3 mois
+164	Écart, comptant − 3 mois (US$/t)
+165	Convertisseur
+166	INDICATIF
+167	par tonne
+168	par kg
+169	par livre
+170	Volatilité
+171	Prix historiques · moyenne mensuelle, 1960 → nov. 2026
+172	MOYENNE MENSUELLE
+173	Télécharger le CSV ↓
+174	Début
+175	Fin
+176	Variation
+177	Croissance annuelle (TCAM)
+178	Haut / bas
+179	Courbe des contrats à terme et échéances
+180	SOUS LICENCE · NON AFFICHÉ
+181	Primes physiques
+182	Télécharger les données
+183	LME quotidien, sept.–déc. 2026 (CSV)
+184	Cuivre mensuel, 1960–2026 (CSV)
+185	Instantané du tableau des bourses (CSV)
+186	Où se trouve |le métal
+187	Veille sur les stocks et entrepôts de cuivre
+188	Les entrepôts des bourses stockent du cuivre livrable contre les contrats à terme. Des stocks en baisse signalent souvent une offre tendue ; en hausse, l'abondance. En ce moment, la situation diffère selon les régions.
+189	Où pourrait |aller le cuivre
+190	Prévisions et analyses avancées
+191	Signaux de prix simples, tests honnêtes de modèles de prévision, une fourchette de prix probables et un simulateur offre-demande. Tout ici est un modèle, pas une promesse.
+192	L'apprentissage automatique qui |donne l'alerte
+193	Marchés · modèles d'alerte précoce
+194	Deux modèles. L'un surveille les importations mensuelles de l'Inde et signale quand un fournisseur chute ou bondit soudainement. L'autre tente de prédire la direction du cuivre le mois suivant et est comparé honnêtement à des règles simples.
+195	1 · Détecteur d'anomalies d'offre · alertes en direct
+196	▼ BAISSE D'OFFRE
+197	Tout ce qu'il a signalé depuis 2020 (test historique)
+198	Fournisseur
+199	Signal
+200	Ce mois-là
+201	Niveau normal
+202	2 · Modèle de direction du mois suivant
+203	Avis du modèle pour décembre 2026
+204	Test glissant · 203 mois, 2010-01 → 2026-11
+205	Méthode
+206	Précision
+207	Ce que le modèle regarde le plus
+208	Précision glissante sur 3 ans (gradient boosting)
+209	Comment circule |le cuivre
+210	Veille sur le commerce mondial
+211	Chaque pays déclare ses importations et exportations à l'ONU. Choisissez un produit et un sens, puis cliquez sur un pays pour ouvrir son profil.
+212	Exportations
+213	Premiers exportateurs · US$
+214	Profil pays · Chine
+215	Produit
+216	Production minière 2025e
+217	Réserves
+218	Part de l'extraction mondiale
+219	Siège ici
+220	Politique et actualités
+221	Concentration et valeur unitaire
+222	Pays affichés
+223	Part des 3 premiers
+224	Valeur moyenne par tonne · US$/t
+225	Plus de produits et d'historique
+226	Où l'on extrait |le cuivre
+227	Veille sur les mines et la production
+228	Le monde a extrait environ 23 millions de tonnes de cuivre en 2025. Deux pays, le Chili et la RD Congo, en ont produit plus d'un tiers. Cliquez sur une mine de la carte.
+229	Grandes mines · bulle = production 2025
+230	Profil de la mine
+231	En activité
+232	Production 2025
+233	Production 2024
+234	Part mondiale
+235	Propriété
+236	Ce qui s'est passé
+237	Tableau des mines
+238	Mine
+239	Pays
+240	Propriétaires
+241	Type
+242	Production par pays · 2024 vs 2025e (kt)
+243	Réserves et années restantes
+244	Années*
+245	Projets et redémarrages à suivre
+246	Redémarrage
+247	Extension
+248	Montée en cadence
+249	Reprise
+250	Nouvelle mine
+251	Y a-t-il assez |de cuivre ?
+252	Offre et demande mondiales
+253	L'offre vient des mines et de la ferraille recyclée. La demande vient de tout ce qui est électrique. L'équilibre entre les deux fait le prix.
+254	Prévisions du bilan raffiné · comment
+255	a changé d'avis
+256	Croissance de l'offre vs de la demande · ICSG oct. 2026
+257	Côté offre
+258	Côté demande
+259	Part de la Chine dans la consommation de raffiné
+260	Croissance de la consommation de raffiné 2026p
+261	Croissance de la consommation de raffiné 2027p
+262	Usages électriques
+263	Demande par secteur
+264	Qui extrait |le cuivre
+265	Entreprises du cuivre et veille sectorielle
+266	Les 11 plus grands miniers déclarent ensemble environ 10 Mt de cuivre, une large part des 23 Mt extraits dans le monde (avec un peu de double compte pour les mines partagées). Cliquez sur une entreprise pour voir ses mines et les chiffres vérifiés.
+267	Bureau |Inde
+268	Inde · bureau du cuivre
+269	Ce que le cuivre coûte à l'Inde, d'où il vient et à quel point chaque étape est concentrée. Construit à partir des données commerciales de l'Inde (UN Comtrade, 36 909 lignes) et des taux de change de la banque centrale.
+270	Cuivre en roupies · ₹ lakh par tonne
+271	Pourquoi le prix en roupies a bondi de 46 % en un an
+272	Cuivre en US$
+273	Roupie vs US$
+274	Les cinq étapes d'importation de cuivre de l'Inde · FY 2025-26
+275	Code SH
+276	Valeur M US$
+277	Volume kt
+278	Part des 3 premiers
+279	Pays fournisseurs
+280	Le choc d'Ormuz · importations de fil machine
+281	L'Inde raffine davantage chez elle
+282	La demande sans fard
+283	De qui dépend |l'Inde
+284	Focus Inde · concentration des fournisseurs
+285	Pour chaque étape de la chaîne du cuivre : auprès de combien de pays l'Inde achète, et combien elle dépend du premier. Moins de fournisseurs = plus de risque si l'un d'eux flanche.
+286	Modérée
+287	Faible
+288	Élevée
+289	Cathode raffinée · SH 7403
+290	Voir sur le globe →
+291	Suivi des risques →
+292	Importations FY26
+293	Volume
+294	Part des importations de l'Inde par fournisseur
+295	Toutes les étapes · FY26
+296	Comment lire le HHI
+297	L'Inde face au marché mondial
+298	HHI des importations de l'Inde
+299	HHI des exportations mondiales
+300	Offre et |commerce
+301	Cuivre · offre et commerce
+302	Les routes d'importation du cuivre de l'Inde sur un globe en direct. Faites glisser pour tourner, cliquez sur un pays, filtrez par étape ou tapez Ctrl K puis un pays. Les flux mondiaux s'activent avec le téléchargement du commerce mondial.
+303	Importations de l'Inde
+304	Flux mondiaux · bientôt
+305	Synthèse
+306	Registre des risques · 15
+307	Sélection
+308	Par étape · cliquez pour zoomer
+309	▶ Lecture
+310	Cuivre en roupies · ₹ lakh par tonne · glissez ou survolez
+311	Flux mondiaux de cuivre
+312	Premiers importateurs et exportateurs
+313	Rang de l'Inde dans le monde
+314	Inde · suivi des risques
+315	Quinze signaux vérifiés selon des règles fixes à chaque mise à jour des données. Cliquez sur un signal pour voir son historique et son importance.
+316	Tous
+317	Rouge
+318	Orange
+319	Vert
+320	Maintenant
+321	Règle
+322	ROUGE · AGIR MAINTENANT
+323	Règle · HHI > 2 500 rouge · > 1 500 orange
+324	Fabricants |indiens
+325	Inde · entreprises
+326	Onze sociétés cotées qui extraient, fondent ou utilisent du cuivre. Résultats trimestriels tirés de leurs rapports. Cliquez sur une entreprise pour voir son évolution.
+327	Chiffre d'affaires ₹ cr
+328	Marge
+329	vs il y a un an
+330	Part du cuivre*
+331	Chiffre d'affaires
+332	CA sur un an
+333	Chiffre d'affaires, ₹ crore · par trimestre
+334	Marge d'EBITDA %
+335	Tester cette entreprise dans le planificateur →
+336	Quelle est l'exposition |de chaque entreprise ?
+337	Focus Inde · scores d'exposition des entreprises
+338	Un score par entreprise indienne mesurant à quel point une hausse du cuivre la pénalise, en trois parties : combien de cuivre elle utilise, comment sa marge a réellement bougé quand le cuivre a bougé, et la concentration de ses fournisseurs.
+339	Classement de l'exposition
+340	Score
+341	Usage du cuivre
+342	Sensibilité mesurée
+343	Risque fournisseurs
+344	Lancer un choc →
+345	Intensité en cuivre
+346	Variation de marge vs variation du prix du cuivre en roupies, par trimestre
+347	Méthode et test d'honnêteté
+348	Un événement, |toute la chaîne
+349	Focus Inde · simulateur de chocs
+350	Choisissez un choc. Voyez quelles étapes de l'offre il touche, combien la facture d'importation de cuivre de l'Inde change et quelles entreprises indiennes voient leur marge monter ou baisser.
+351	1 · Choisir un choc
+352	2 · Comment il se propage
+353	3 · Étapes de l'offre touchées
+354	Offre perdue
+355	Variation du coût
+356	Variation de la facture, ₹ cr/an
+357	4 · Impact sur les entreprises · dernier trimestre
+358	Scores d'exposition →
+359	Ce que cela signifie
+360	Planificateur |de scénarios
+361	Inde · planificateur de scénarios
+362	Déplacez les curseurs : le prix du cuivre, la roupie, et la part du surcoût que les entreprises peuvent répercuter sur leurs clients. L'usine 3D et la marge de chaque entreprise se mettent à jour instantanément.
+363	Cuivre, US$/t
+364	Roupies par US$
+365	Coût répercuté
+366	Aujourd'hui
+367	Cuivre +20 %
+368	Cuivre −20 %
+369	Roupie ₹100
+370	Aucune répercussion
+371	Pire scénario
+372	Cuivre en roupies
+373	Chaîne de valeur en direct
+374	Usine 3D
+375	Diagramme de flux
+376	Marges · aujourd'hui → scénario
+377	Sous pression
+378	Gagnantes
+379	Analyses · analyste IA
+380	Posez votre question simplement. Un agent IA écrit du SQL, l'exécute sur la vraie base CopperChain dans votre navigateur, et répond avec les chiffres, la requête utilisée, un tableau et un graphique.
+381	Demander →
+382	Quels pays ont fourni du cuivre raffiné à l'Inde en FY2026, et quelle part pour chacun ?
+383	Comment les importations mensuelles de fil machine de l'Inde depuis les EAU ont-elles évolué après février 2026 ?
+384	Classe les entreprises indiennes par marge d'EBITDA au dernier trimestre.
+385	Comment la facture d'importation de cuivre de l'Inde par étape a-t-elle évolué de FY2019 à FY2026 ?
+386	Quels mois le prix du cuivre en roupies a-t-il le plus augmenté sur un an ?
+387	Quelle étape des importations de cuivre de l'Inde est la plus concentrée, et comment cela a-t-il évolué depuis FY2020 ?
+388	Console SQL · lancez votre propre requête
+389	Lancer la requête
+390	Voir le schéma
+391	Comment ça marche
+392	ex. Quels pays ont fourni du cuivre raffiné à l'Inde en FY2026 ?
+393	Ce qui fait bouger |le cuivre
+394	Actualités du cuivre et veille géopolitique
+395	Chaque événement est séparé en faits (avec source), affirmations rapportées et notre propre analyse. Nous ne disons jamais qu'un événement a fait bouger le prix sans preuve.
+396	Comprendre |le cuivre
+397	Centre de connaissances sur le cuivre
+398	Des explications simples de tout ce qui figure sur la plateforme : ce qu'est le cuivre, comment on le produit, comment il s'échange et ce que veut dire le jargon.
+399	Comment c'est |construit
+400	Données et SQL
+401	La chaîne derrière chaque chiffre : télécharger, stocker le brut, nettoyer dans une base en étoile, tester, analyser en SQL, publier. Mise à jour automatique par GitHub Actions.
+402	Les données sont-elles fraîches |et justes ?
+403	Données · santé des données et chaîne de traitement
+404	Chaque source, sa fréquence de mise à jour, sa dernière mise à jour et le résultat des contrôles qualité. Une plateforme ne vaut que par ses données.
+405	Autres |métaux
+406	Mondial · autres métaux
+407	Le tableau élargi des métaux : métaux de base, précieux, minerai de fer et pétrole, de 1960 à novembre 2026. Cliquez sur une ligne pour afficher son graphique.
+408	Marchés
+409	Tableau de bord du marché
+410	Tout le marché sur un écran
+411	Prix sur 4 bourses, convertisseur, historique
+412	Stocks en entrepôt et ce qu'ils signalent
+413	Prévisions et modèles
+414	Où pourraient aller les prix, tests honnêtes à l'appui
+415	L'apprentissage automatique qui repère les chocs d'offre
+416	Chaîne d'approvisionnement
+417	Carte du commerce mondial et profils de pays
+418	Plus grandes mines, production et interruptions
+419	Les plus grands miniers de cuivre
+420	Prix en roupies, fournisseurs, le choc des EAU
+421	Concentration des fournisseurs
+422	À quel point l'Inde dépend de chaque fournisseur
+423	Globe 3D des fournisseurs de l'Inde
+424	15 voyants d'alerte automatiques
+425	Sociétés indiennes cotées et marges
+426	Combien une hausse du cuivre pèse sur chaque entreprise
+427	Suivre un événement tout au long de la chaîne
+428	Planificateur de marges
+429	Et si le cuivre ou la roupie bougeait ?
+430	Analyses
+431	Demandez à CopperChain (IA)
+432	Posez une question, obtenez une réponse chiffrée
+433	Actualités et impact
+434	Titres du jour et suivi des impacts
+435	Bilan du marché 2026
+436	L'année en six graphiques, avec un calculateur de cuivre
+437	Centre de connaissances
+438	Le cuivre expliqué simplement
+439	Données
+440	Comment les données sont collectées et vérifiées
+441	Santé des données et chaîne de traitement
+442	Le cuivre face à 10 autres métaux
+443	Rechercher
+445	Les menus, titres et explications sont traduits. Certaines notes de données, actualités et noms de sources restent en anglais.
+446	✦ Demander à l'IA
+447	Veille mondiale sur le cuivre, avec une analyse approfondie de l'Inde. Construite à partir de données publiques de la Banque mondiale, du LME (via Westmetall), de l'USGS, de l'ICSG, d'UN Comtrade, de Cochilco, de la banque centrale indienne et des rapports d'entreprises.
+448	Accueil
+449	Astuce :
+450	changer de page ·
+451	rechercher ·
+452	accueil ·
+453	clair/sombre
+454	Langue
+455	Passer en mode clair ou sombre
+456	Mode clair / sombre
+457	Menu
+458	Disponible avec le téléchargement du commerce mondial
+459	Tapez une section, un pays, un métal, une entreprise ou une commande…
+460	Retour en haut
+461	Score de concentration de 0 à 10 000. Au-delà de 2 500, quelques fournisseurs contrôlent l'essentiel de l'offre, ce qui est risqué.
+462	Bénéfice de l'activité courante, avant intérêts, impôts et dépréciations comptables.
+463	Quand le prix pour une livraison future dépasse celui d'aujourd'hui. Signe en général qu'il y a assez de métal en ce moment.
+464	Quand le prix d'aujourd'hui dépasse celui d'une livraison future. Signe en général que le métal manque en ce moment.
+465	Simuler des milliers de trajectoires « et si » au hasard pour voir la fourchette probable des résultats.
+466	Score du modèle : 0,5 équivaut à pile ou face, 1,0 est parfait.
+467	London Metal Exchange : le principal prix mondial du cuivre.
+468	La bourse américaine des contrats à terme sur le cuivre, à New York.
+469	Bourse à terme de Shanghai : le prix du cuivre en Chine.
+470	Multi Commodity Exchange : le prix du cuivre en Inde, en roupies.
+471	Groupe d'étude international du cuivre : publie le bilan officiel mondial de l'offre et de la demande.
+472	Service géologique des États-Unis : publie la production minière et les réserves de chaque pays.
+473	Plaques de cuivre raffiné, pures à 99,99 %. La forme échangée sur les bourses.
+474	Minerai broyé contenant environ 25 à 30 % de cuivre, envoyé aux fonderies.
+475	Cuivre partiellement raffiné (environ 98–99 %) produit par une fonderie, avant le raffinage final.
+476	Cuivre semi-fini : fil machine, fil, tube et tôle, prêt pour les usines.
+477	La part d'une hausse des coûts qu'une entreprise peut répercuter sur ses clients par des prix plus élevés.
+478	Frais de traitement et d'affinage : ce que les miniers paient aux fonderies. Des frais bas signalent une pénurie de concentré.
+479	À quel point un chiffre s'écarte de sa plage normale. Au-delà de ±3, c'est rare.
+480	Par rapport à la même période l'an dernier.
+481	Par rapport au jour de bourse précédent.
+482	Milliers de tonnes.
+483	Millions de tonnes.
+484	Points de pourcentage : l'écart simple entre deux pourcentages (de 10 % à 12 % = +2pp).
+485	La base de données des Nations unies sur les importations et exportations de chaque pays.
+486	Faites glisser pour tourner · cliquez sur une tour ou une barre · survolez une barre pour voir son nom
+487	Étape d'importation · hauteur = valeur FY26
+488	Marge de l'entreprise · boîte grise = aujourd'hui
+489	chargement de la base…
+490	Réponse hors ligne · requête intégrée
+491	Indisponible hors ligne
+492	Recherche…
+493	Réflexion…
+494	Résultat de la requête finale
+495	Lecture seule · SQLite · fonctionne dans votre navigateur
+496	Voir les routes sur le globe ›
+497	Ouvrir la page de l'entreprise ›
+498	Marge aujourd'hui
+499	Dans ce scénario
+500	Cliquez pour ouvrir ›
+501	peu de fournisseurs
+502	une certaine concentration
+503	nombreux fournisseurs
+504	Le marché mondial du cuivre.
+505	Sur un seul écran.
+506	Minerai et concentré
+507	Fil machine, fil et semi-produits
+508	Ferraille
+509	Cathode raffinée
+510	Anode et blister
+511	Modèle simplifié ; la part du cuivre dans les coûts de chaque entreprise est estimée.
+512	Prix à la clôture du 4 déc. 2026 · pas en direct
+513	Clôture 4 déc. 2026 · pas en direct
+514	Données au 4 déc. 2026 · LME · Banque mondiale · USGS · ICSG · UN Comtrade · rapports d'entreprises
+515	Défiler
+516	Monde
+517	Inde
+518	Veille sur le marché du cuivre

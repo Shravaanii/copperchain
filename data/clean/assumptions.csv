@@ -1,0 +1,9 @@
+assumption_id,description,value_low,value_base,value_high,unit,source_id,confidence,affects
+A01,"HS code to sector weights. Upstream codes (2603, 7402, 7403, 7404) use ICA FY24 sector shares; semi-fabricated codes use judgment weights (see bridge_hs_sector.rationale)",,,,weight,10,Low,Import-by-sector views
+A02,Sector values not published in source are filled by estimate,-5.0,0.0,5.0,percentage points,1,Low,"Sector demand map, sensitivity check"
+A03,Price pass-through lag from copper price to margins,0.0,1.0,3.0,months,6,Medium,Margin exposure module
+A04,"Data centre capacity added over a 5-year horizon (low ~300 MW/yr; base ~500 MW/yr, CBRE 2026 supply estimate; high ~1,000 MW/yr, a fraction of the >8 GW Knight Frank pipeline)",1500.0,2500.0,5000.0,MW,16,Low,Data centre scenario
+A05,"Copper intensity of data centres. Low = facility-only (WEF ~12 t/MW); base = Microsoft Chicago study (27 t/MW, BHP); high = AI sites (20-40 t/MW, SMM). Definitions differ",12.0,27.0,40.0,tonnes per MW,17,Low,Data centre scenario
+A06,"FY25 sector demand derived by applying ICA-published FY25 growth rates (B&C +11%, Infra +17%, Consumer +19%, Automotive +5%) to FY24 values; Industrial and Diverse take the remainder of the 1,878 kt total split in FY24 proportion",,,,kt,11,Low,Sector demand map FY25 rows
+A07,"FY23 and FY24 sector kt read from the ICA FY24 infographic chart. Number-to-sector mapping confirmed two ways: each FY23->FY24 pair matches the % growth printed next to that sector, and B&C + Infrastructure = 42.7% matches ICA's 43% statement. Check against the full PDF",,,,kt,10,Medium,Sector demand map FY23-FY24
+A08,Trade months within 12 months of the latest loaded month are treated as provisional (is_final = 0),,12.0,,months,8,Medium,All trade queries (latest-month comparisons)

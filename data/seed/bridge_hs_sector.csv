@@ -1,0 +1,41 @@
+hs_code,sector_id,weight,is_shared_use,rationale,assumption_id
+2603,1,0.242,1,Upstream concentrate feeds every end use; weight = Building & Construction share of ICA FY24 demand,A01
+2603,2,0.185,1,Upstream concentrate feeds every end use; weight = Infrastructure share of ICA FY24 demand,A01
+2603,6,0.167,1,Upstream concentrate feeds every end use; weight = Industrial share of ICA FY24 demand,A01
+2603,4,0.107,1,Upstream concentrate feeds every end use; weight = Transportation share of ICA FY24 demand,A01
+2603,3,0.125,1,Upstream concentrate feeds every end use; weight = Consumer Goods share of ICA FY24 demand,A01
+2603,7,0.174,1,Upstream concentrate feeds every end use; weight = Diverse share of ICA FY24 demand,A01
+7402,1,0.242,1,Upstream anodes feeds every end use; weight = Building & Construction share of ICA FY24 demand,A01
+7402,2,0.185,1,Upstream anodes feeds every end use; weight = Infrastructure share of ICA FY24 demand,A01
+7402,6,0.167,1,Upstream anodes feeds every end use; weight = Industrial share of ICA FY24 demand,A01
+7402,4,0.107,1,Upstream anodes feeds every end use; weight = Transportation share of ICA FY24 demand,A01
+7402,3,0.125,1,Upstream anodes feeds every end use; weight = Consumer Goods share of ICA FY24 demand,A01
+7402,7,0.174,1,Upstream anodes feeds every end use; weight = Diverse share of ICA FY24 demand,A01
+7403,1,0.242,1,Upstream refined copper feeds every end use; weight = Building & Construction share of ICA FY24 demand,A01
+7403,2,0.185,1,Upstream refined copper feeds every end use; weight = Infrastructure share of ICA FY24 demand,A01
+7403,6,0.167,1,Upstream refined copper feeds every end use; weight = Industrial share of ICA FY24 demand,A01
+7403,4,0.107,1,Upstream refined copper feeds every end use; weight = Transportation share of ICA FY24 demand,A01
+7403,3,0.125,1,Upstream refined copper feeds every end use; weight = Consumer Goods share of ICA FY24 demand,A01
+7403,7,0.174,1,Upstream refined copper feeds every end use; weight = Diverse share of ICA FY24 demand,A01
+7404,1,0.242,1,Upstream scrap feeds every end use; weight = Building & Construction share of ICA FY24 demand,A01
+7404,2,0.185,1,Upstream scrap feeds every end use; weight = Infrastructure share of ICA FY24 demand,A01
+7404,6,0.167,1,Upstream scrap feeds every end use; weight = Industrial share of ICA FY24 demand,A01
+7404,4,0.107,1,Upstream scrap feeds every end use; weight = Transportation share of ICA FY24 demand,A01
+7404,3,0.125,1,Upstream scrap feeds every end use; weight = Consumer Goods share of ICA FY24 demand,A01
+7404,7,0.174,1,Upstream scrap feeds every end use; weight = Diverse share of ICA FY24 demand,A01
+7407,6,0.5,1,Bars/rods/profiles mainly used for busbars and industrial electrical gear,A01
+7407,2,0.3,1,Busbars and earthing in substations and T&D,A01
+7407,1,0.2,1,Earthing and distribution boards in buildings,A01
+7408,1,0.45,1,Copper wire is drawn into building wires (largest use),A01
+7408,2,0.3,1,Power and control cables for T&D and projects,A01
+7408,6,0.15,1,Winding wire for industrial motors and transformers,A01
+7408,4,0.1,1,Automotive wiring harnesses,A01
+7409,6,0.4,1,Strip for electrical and industrial components,A01
+7409,4,0.3,1,"Radiator strip, connectors and terminals",A01
+7409,3,0.2,1,Appliance components,A01
+7409,7,0.1,1,"Coins, utensils and other uses",A01
+7411,3,0.6,1,Tubes for AC and refrigeration heat exchangers,A01
+7411,1,0.3,1,"Plumbing, medical gas and HVAC piping in buildings",A01
+7411,6,0.1,1,Industrial heat exchangers,A01
+7413,2,0.7,1,Uninsulated stranded conductors used in overhead lines and earthing,A01
+7413,1,0.3,1,Earthing conductors in buildings,A01

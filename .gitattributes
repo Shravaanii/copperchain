@@ -1,0 +1,11 @@
+# Keep GitHub's language bar honest: count the code that was written for this project,
+# not the generated one-file website, the data snapshots or the bundled sql.js engine.
+site/index.html          linguist-generated=true
+web/data/**              linguist-generated=true
+web/i18n/*.txt           linguist-documentation=true
+web/vendor/**            linguist-vendored=true
+data/**                  linguist-generated=true
+*.db                     binary
+*.zip                    binary
+*.xlsx                   binary
+*.wasm                   binary

@@ -1,0 +1,12 @@
+company_id,company_name,ticker,chain_stage,is_listed
+1,Hindustan Copper,HINDCOPPER,mining,1
+2,Hindalco Industries,HINDALCO,smelting_refining,1
+3,Polycab India,POLYCAB,fabrication,1
+4,KEI Industries,KEI,fabrication,1
+5,Havells India,HAVELLS,fabrication,1
+6,RR Kabel,RRKABEL,fabrication,1
+7,Finolex Cables,FINCABLES,fabrication,1
+8,Precision Wires India,PRECWIRE,fabrication,1
+9,Voltas,VOLTAS,end_user,1
+10,Blue Star,BLUESTARCO,end_user,1
+11,Amber Enterprises India,AMBER,end_user,1

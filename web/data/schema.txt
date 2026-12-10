@@ -1,0 +1,36 @@
+view v_cathode_check (101 rows): month_date:TEXT, india_paid_usd_t:ANY, world_usd_t:REAL
+view v_company_margin_quarterly (260 rows): sector_name:TEXT, company_name:TEXT, fiscal_year:INTEGER, fiscal_quarter:INTEGER, segment:TEXT, revenue_cr:REAL, ebitda_margin_pct:ANY, rm_share_pct:ANY
+view v_company_quarter (143 rows): company_name:TEXT, ticker:TEXT, chain_stage:TEXT, fiscal_year:INTEGER, fiscal_quarter:INTEGER, revenue_cr:REAL, ebitda_cr:REAL, pat_cr:REAL, ebitda_margin_pct:ANY, copper_lakh_inr_t:ANY, revenue_yoy_pct:ANY, copper_yoy_pct:ANY
+view v_dc_scenario (3 rows): scenario_name:TEXT, capacity_added_mw:REAL, intensity_t_per_mw:REAL, implied_total_tonnes:ANY, implied_tonnes_per_year:ANY, pct_of_annual_demand:ANY
+view v_import_by_sector_fy (54 rows): fiscal_year:INTEGER, sector_name:TEXT, allocated_import_usd_mn:ANY
+view v_import_mix_monthly (505 rows): month_date:TEXT, chain_stage:TEXT, value_usd_mn:ANY, share_pct:ANY
+view v_import_stage_fy (45 rows): fiscal_year:INTEGER, chain_stage:TEXT, value_usd_mn:ANY, kilotonnes:ANY, months_loaded:ANY
+view v_import_unit_value (505 rows): month_date:TEXT, chain_stage:TEXT, value_usd_mn:ANY, tonnes:ANY, usd_per_tonne:ANY, lme_proxy_usd_t:REAL
+view v_net_trade_fy (81 rows): fiscal_year:INTEGER, hs_code:TEXT, import_usd_mn:ANY, export_usd_mn:ANY, net_import_usd_mn:ANY
+view v_price_monthly (104 rows): month_date:TEXT, copper_usd_t:REAL, usd_inr:REAL, copper_lakh_inr_t:ANY, usd_yoy_pct:ANY, inr_yoy_pct:ANY
+view v_price_quarterly (35 rows): fiscal_year:INTEGER, fiscal_quarter:INTEGER, avg_inr_t:ANY, avg_usd_t:ANY, prev_q_avg_inr_t:ANY
+view v_rod_uae_monthly (101 rows): month_date:TEXT, uae_kt:ANY, others_kt:ANY
+view v_scrap_fy (9 rows): fiscal_year:INTEGER, import_kt:ANY, import_usd_mn:ANY, export_kt:ANY, months_loaded:ANY
+view v_supplier_hhi (81 rows): fiscal_year:INTEGER, hs_group:TEXT, hhi:ANY
+view v_supplier_hhi_fy (45 rows): fiscal_year:INTEGER, chain_stage:TEXT, hhi:ANY, top_supplier:ANY, top_share_pct:ANY, top3_share_pct:ANY, supplier_countries:ANY
+view v_supplier_share_fy (2249 rows): fiscal_year:INTEGER, chain_stage:TEXT, country_name:TEXT, value_usd_mn:ANY, share_pct:ANY, supplier_rank:ANY
+view v_trade_inr (36909 rows): month_date:TEXT, hs_code:TEXT, country_id:INTEGER, flow:TEXT, value_usd_mn:REAL, usd_inr:REAL, value_inr_cr:ANY, is_final:INTEGER
+view v_trade_months_fy (9 rows): fiscal_year:INTEGER, months_loaded:ANY
+table assumptions (8 rows): assumption_id:TEXT, description:TEXT, value_low:REAL, value_base:REAL, value_high:REAL, unit:TEXT, source_id:INTEGER, confidence:TEXT, affects:TEXT
+table bridge_hs_sector (40 rows): hs_code:TEXT, sector_id:INTEGER, weight:REAL, is_shared_use:INTEGER, rationale:TEXT, assumption_id:TEXT
+table bridge_sector_company (20 rows): sector_id:INTEGER, company_id:INTEGER, weight:REAL, rationale:TEXT
+table dc_scenario (3 rows): scenario_id:INTEGER, scenario_name:TEXT, capacity_added_mw:REAL, intensity_t_per_mw:REAL, horizon_years:REAL, assumption_id:TEXT
+table dim_company (11 rows): company_id:INTEGER, company_name:TEXT, ticker:TEXT, chain_stage:TEXT, is_listed:INTEGER
+table dim_country (188 rows): country_id:INTEGER, country_name:TEXT, region:TEXT
+table dim_date (108 rows): month_date:TEXT, cal_year:INTEGER, cal_month:INTEGER, fiscal_year:INTEGER, fiscal_quarter:INTEGER
+table dim_product (9 rows): hs_code:TEXT, hs_group:TEXT, description:TEXT, chain_stage:TEXT
+table dim_sector (8 rows): sector_id:INTEGER, sector_name:TEXT, in_scope:INTEGER, notes:TEXT
+table dim_source (19 rows): source_id:INTEGER, name:TEXT, publisher:TEXT, url:TEXT, accessed_date:TEXT, notes:TEXT
+table fact_company_quarterly (143 rows): company_id:INTEGER, fiscal_year:INTEGER, fiscal_quarter:INTEGER, segment:TEXT, revenue_cr:REAL, raw_material_cr:REAL, ebitda_cr:REAL, pat_cr:REAL, volume:REAL, volume_unit:TEXT, source_id:INTEGER
+table fact_dc_capacity (5 rows): as_of_date:TEXT, source_id:INTEGER, operational_mw:REAL, under_construction_mw:REAL, planned_mw:REAL, capacity_basis:TEXT
+table fact_price_monthly (104 rows): month_date:TEXT, copper_usd_t:REAL, aluminium_usd_t:REAL, usd_inr:REAL, source_id:INTEGER
+table fact_sector_demand_annual (23 rows): fiscal_year:INTEGER, sector_id:INTEGER, demand_kt:REAL, share_pct:REAL, yoy_growth_pct:REAL, is_estimated:INTEGER, assumption_id:TEXT, source_id:INTEGER
+table fact_sector_metric (0 rows): sector_id:INTEGER, month_date:TEXT, metric:TEXT, value:REAL, unit:TEXT, source_id:INTEGER
+table fact_trade_monthly (36909 rows): month_date:TEXT, hs_code:TEXT, country_id:INTEGER, flow:TEXT, quantity:REAL, quantity_unit:TEXT, value_usd_mn:REAL, value_inr_cr:REAL, is_final:INTEGER, source_id:INTEGER
+table finding_register (0 rows): finding_id:INTEGER, module:TEXT, statement:TEXT, tier:TEXT, confidence:TEXT, depends_on:TEXT
+table ref_trade_world_total (1528 rows): month_date:TEXT, hs_code:TEXT, flow:TEXT, world_value_usd_mn:REAL

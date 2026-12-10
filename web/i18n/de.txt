@@ -1,0 +1,517 @@
+1	Jedes Atom in diesem Kristall ist ein Signal.|Fünf brennen.
+2	Der weltweite Kupfermarkt an einem Ort.
+3	Neueste Schlagzeilen
+4	Aufgebaut entlang der Kupfer-Wertschöpfungskette
+5	Wer das Kupfer der Welt produziert
+6	Analysen, die kein Kursbildschirm zeigt
+7	Was diese Woche zählt
+8	Sechs Module, ein Blick auf den Markt
+9	Indien: ein schnell wachsender, importabhängiger Markt
+10	Jede Zahl mit nachvollziehbarer Quelle
+11	Brauchen Sie diese Analyse für Ihr Unternehmen?
+12	Globale Kupfer-Intelligence · mit Fokus auf Indien
+13	Der weltweite Kupfermarkt. Auf einem Bildschirm.
+14	01 · Fünf Dinge im Blick
+15	So sind Kupferatome tatsächlich angeordnet. Wir haben jedes Atom mit einer Live-Prüfung des Marktes verknüpft, weltweit und in Indien. Rote Atome brauchen jetzt Aufmerksamkeit. Zeigen Sie auf eine Karte, um ihr Atom zu finden, oder auf ein Atom, um es zu lesen.
+16	02 · Der Markt heute
+17	Preise an vier Börsen, Minenangebot, Handelsströme, Lagerbestände, Prognosen und Unternehmensrisiken. Auf Basis öffentlicher Daten von Börsen, Regierungen und Unternehmen, jede Zahl mit Quelle, dazu eine Tiefenanalyse zu Indien.
+18	Kupfer heute · aktualisiert 7. Dez. 2026, 16:30 IST
+19	Für wen
+20	Weltangebot · 2025
+21	Was es besonders macht
+22	Wichtige Signale · Woche ab 1. Dez. 2026
+23	Die Plattform
+24	Länder-Tiefenblick · Indien
+25	Methodik
+26	Ein maßgeschneidertes Briefing für Ihr Unternehmen: Ihre Lieferanten, Ihre Einkaufskosten, Ihre Margen-Sensitivität.
+27	LME Kasse
+28	LME 3 Monate
+29	LME-Bestände
+30	Plattform entdecken
+31	Szenario testen ›
+32	· Minen
+33	Grasberg-Mine
+34	Die zweitgrößte Kupfermine der Welt (Indonesien) förderte 2025 nach einer tödlichen Schlammlawine 44 % weniger.
+35	· Bestände
+36	Kupferstau in US-Lagern
+37	Rekordmengen von 1.006.114 t Kupfer liegen in US-Börsenlagern (1. Dez.), weil Händler sich auf Zölle vorbereiten. Für den Rest der Welt bleibt weniger Metall.
+38	· Angebot
+39	Chile senkt seine Prognose
+40	Chile fördert 23 % des weltweiten Kupfers. Für 2026 erwartet es nun 4,94 Mt statt 5,27 Mt.
+41	Kupferdraht aus den VAE
+42	Indiens Walzdraht-Importe aus den VAE brachen ein, nachdem die Straße von Hormus am 28. Feb. 2026 geschlossen wurde.
+43	Ein einziger Lieferant für Raffinadekupfer
+44	Japan liefert 76,9 % des raffinierten Kupfers, das Indien importiert. Ein Problem in einem Hafen oder einer Hütte würde stark treffen.
+45	Welthandelskarte
+46	Weltweite Minenproduktion 2026
+47	Raffinade-Bilanz 2026
+48	Chinas Anteil am Verbrauch
+49	Alle Nachrichten →
+50	Minen und Hütten
+51	Produktion nach Land und Mine, Ausfälle, Raffinade-Bilanz und Produzenten-Ranking.
+52	Händler und Einkauf
+53	Parität von LME, COMEX, SHFE und MCX, Spreads, Lagerbestände und Währungseffekte.
+54	Verarbeiter und Hersteller
+55	Wer was liefert, Lieferantenkonzentration, Kupferanteil an den Kosten und Margen-Sensitivität.
+56	Analysten und Investoren
+57	Weltbilanz, geprüfte Prognosen, Frühwarnmodelle und Schock-Szenarien.
+58	Indiens Kupferindustrie
+59	Importabhängigkeit, Risikosignale und Margeneffekte für 11 börsennotierte indische Unternehmen.
+60	Bergbau und Produktion →
+61	Minenproduktion nach Land · kt
+62	Größte Produzenten · Produktion 2025, kt
+63	KI · Text zu SQL
+64	✦ CopperChain fragen
+65	Fragen Sie in Alltagssprache. Ein KI-Agent schreibt SQL auf der echten Datenbank und antwortet mit Zahlen, einer Tabelle und der verwendeten Abfrage.
+66	Szenariomodell
+67	Schock-Simulator
+68	Wählen Sie ein Ereignis (Chile-Produktion −10 %, Hormus geschlossen, Rupie −5 %) und verfolgen Sie es über Weltangebot und Preis bis zu den Unternehmensmargen (Indien-Modell aktiv).
+69	Maschinelles Lernen
+70	Frühwarn-ML
+71	Ein Modell überwacht 34 Lieferanten-Datenreihen und erkannte den Einbruch beim VAE-Draht automatisch. Dazu ein ehrliches Modell für die Richtung im nächsten Monat.
+72	Regression
+73	Risiko-Scores
+74	Ein Kupferrisiko-Score pro Unternehmen, berechnet aus Quartalszahlen, Kupferintensität und Lieferantenkonzentration.
+75	Alle Ereignisse →
+76	Bestände
+77	US-Bestände über 1 Mt
+78	und Kupfer in LME-Lagern in den USA erreichte am 1. Dez. einen Rekord von 1.006.114 t, da Händler sich auf mögliche Zölle auf Raffinadekupfer einstellen.
+79	Angebot
+80	Chile senkt Prognose für 2026
+81	Cochilco erwartet für Chile 2026 nun 4,94 Mt statt 5,27 Mt. Chile stellt 23 % der weltweiten Minenproduktion.
+82	Bilanz
+83	Überschuss wächst
+84	Die ICSG erwartet einen Raffinade-Überschuss von 104 kt in 2026 und 368 kt in 2027 – vor einem Jahr wurde noch ein Defizit prognostiziert.
+85	Die Rupie macht ein Fünftel aus
+86	Etwa 21 % des 46-prozentigen Anstiegs des Kupferpreises in Rupien gehen auf die schwächere Rupie zurück, nicht auf das Metall selbst.
+87	Marktmonitor
+88	Börsentafel, tägliche LME-Preise, Spreads, Umrechner, Volatilität und 66 Jahre Preisgeschichte.
+89	Modul öffnen →
+90	Preise und Börsen
+91	Handels-Intelligence
+92	Welthandelskarte für Erz,
+93	, Schrott und Anoden, mit Länderprofilen und Konzentration.
+94	Bergbau und Produktion
+95	Angebot und Nachfrage
+96	Länder-Tiefenblick: Indien
+97	Lieferantenkonzentration je Stufe, 15 automatische Risikosignale und der 3D-Lieferantenglobus.
+98	Risikomonitor
+99	Lieferglobus
+100	Margen- und Szenarioplaner
+101	Modellieren Sie, wie Kupferpreis, Rupie und
+102	die Marge jedes Unternehmens verändern.
+103	Indische Unternehmen
+104	Kupferunternehmen
+105	Prognosen und ML
+106	Geprüfte Prognosen,
+107	Bandbreiten, ein Angebots-Nachfrage-Simulator und Frühwarn-Maschinenlernen.
+108	Frühwarnmodelle
+109	Daten und Methodik
+110	SQL-Pipeline, 18 Tabellen, 9 Qualitätsprüfungen, Datenaktualität und ein KI-Analyst für die Datenbank.
+111	Datenqualität
+112	CopperChain fragen
+113	Indien-Desk →
+114	Importabhängigkeit nach Stufe · FY26
+115	Stufe
+116	Importe
+117	Größter Lieferant
+118	Margeneffekt · letztes Quartal
+119	Daten und SQL →
+120	Nur öffentliche Quellen
+121	Weltbank, UN Comtrade, USGS, ICSG, Reserve Bank of India, Cochilco, Börsendaten und Unternehmensberichte.
+122	Nach Art gekennzeichnet
+123	Jede Zahl ist markiert als offiziell, verzögert, Monatsdurchschnitt, Richtwert oder Modellergebnis.
+124	Automatisch geprüft
+125	9 Datenqualitätsprüfungen bei jeder Aktualisierung: Summen, Lücken, Zuordnungen und Ausreißer.
+126	Offene Methode
+127	Das SQL hinter jeder Tabelle ist veröffentlicht, sodass die Ergebnisse reproduzierbar sind.
+128	Briefing anfragen
+129	Weltweiter Kupfermarkt · 4. Dez. 2026
+130	Kupfer Kassa-Abrechnung · US$/t
+131	Tag
+132	Woche
+133	Monat
+134	Quartal
+135	Jahr*
+136	Der Markt in einem Absatz
+137	LME-Kupfer, täglich · Sep.–Dez. 2026
+138	Preise und Börsen →
+139	Angebots-Nachfrage-Ausblick (ICSG)
+140	Angebot und Nachfrage →
+141	Größte Minenproduzenten · 2025e
+142	Bergbau →
+143	Größte Importeure von Raffinadekupfer · 2024
+144	Handel →
+145	Minenausfälle · Produktion 2025 vs. 2024
+146	Auswirkungs-Tracker →
+147	Neueste Entwicklungen
+148	Größte Handelsströme · 2024
+149	Kupfer|preise
+150	Weltpreise und Finanzmärkte
+151	Kupfer wird an vier großen Börsen gehandelt. Jeder Preis ist gekennzeichnet: offiziell, verzögert, Monatsdurchschnitt oder Richtwert. Nichts auf dieser Seite ist live.
+152	Börsentafel
+153	Kontrakt
+154	Börse
+155	Währung
+156	Kurs
+157	US$/t-Äquivalent
+158	Status
+159	Hinweis
+160	LME Kasse − 3 Monate
+161	COMEX-Aufschlag gegenüber LME
+162	SHFE (ohne MwSt.) vs. LME
+163	LME täglich · Kasse vs. 3 Monate
+164	Spread, Kasse − 3 Monate (US$/t)
+165	Umrechner
+166	RICHTWERT
+167	pro Tonne
+168	pro kg
+169	pro Pfund
+170	Volatilität
+171	Historische Preise · Monatsdurchschnitt, 1960 → Nov. 2026
+172	MONATSDURCHSCHNITT
+173	CSV herunterladen ↓
+174	Beginn
+175	Ende
+176	Veränderung
+177	Jährliches Wachstum (CAGR)
+178	Hoch / Tief
+179	Terminkurve und Fälligkeiten
+180	LIZENZPFLICHTIG · NICHT ANGEZEIGT
+181	Physische Prämien
+182	Daten herunterladen
+183	LME täglich, Sep.–Dez. 2026 (CSV)
+184	Kupfer monatlich, 1960–2026 (CSV)
+185	Momentaufnahme der Börsentafel (CSV)
+186	Wo das Metall |lagert
+187	Kupferbestände und Lager-Intelligence
+188	Börsenlager halten Kupfer, das gegen Terminkontrakte geliefert werden kann. Sinkende Bestände bedeuten meist knappes Angebot, steigende reichlich Metall. Derzeit ist das Bild je nach Region gespalten.
+189	Wohin Kupfer |gehen könnte
+190	Prognosen und erweiterte Analysen
+191	Einfache Preissignale, ehrliche Tests von Prognosemodellen, eine Spanne wahrscheinlicher Preise und ein Angebots-Nachfrage-Simulator. Alles hier ist ein Modell, kein Versprechen.
+192	Maschinelles Lernen, das |Alarm schlägt
+193	Märkte · Frühwarnmodelle
+194	Zwei Modelle. Eines überwacht Indiens monatliche Importe und meldet, wenn ein Lieferant plötzlich einbricht oder stark zulegt. Das andere versucht, die Kupferrichtung im nächsten Monat vorherzusagen, und wird ehrlich mit einfachen Regeln verglichen.
+195	1 · Detektor für Angebotsanomalien · Live-Warnungen
+196	▼ ANGEBOTSRÜCKGANG
+197	Alles, was es seit 2020 erkannt hat (Backtest)
+198	Lieferant
+199	Signal
+200	In dem Monat
+201	Normales Niveau
+202	2 · Modell für die Richtung im nächsten Monat
+203	Modellsicht für Dezember 2026
+204	Walk-forward-Backtest · 203 Monate, 2010-01 → 2026-11
+205	Methode
+206	Trefferquote
+207	Worauf das Modell am meisten achtet
+208	Gleitende 3-Jahres-Trefferquote (Gradient Boosting)
+209	Wie Kupfer |fließt
+210	Welthandels-Intelligence
+211	Jedes Land meldet der UN, was es importiert und exportiert. Wählen Sie ein Produkt und eine Richtung, dann klicken Sie auf ein Land für sein Profil.
+212	Exporte
+213	Größte Exporteure · US$
+214	Länderprofil · China
+215	Produkt
+216	Minenproduktion 2025e
+217	Reserven
+218	Anteil am Weltbergbau
+219	Hauptsitz hier
+220	Politik und Entwicklungen
+221	Konzentration und Stückwert
+222	Angezeigte Länder
+223	Anteil der Top 3
+224	Durchschnittswert pro Tonne · US$/t
+225	Weitere Produkte und Verlauf
+226	Wo Kupfer |abgebaut wird
+227	Bergbau- und Produktions-Intelligence
+228	2025 wurden weltweit rund 23 Millionen Tonnen Kupfer gefördert. Zwei Länder, Chile und die DR Kongo, lieferten über ein Drittel davon. Klicken Sie auf eine Mine auf der Karte.
+229	Große Minen · Blase = Produktion 2025
+230	Minenprofil
+231	In Betrieb
+232	Produktion 2025
+233	Produktion 2024
+234	Weltanteil
+235	Eigentümer
+236	Was passiert ist
+237	Minentabelle
+238	Mine
+239	Land
+240	Eigentümer
+241	Typ
+242	Produktion nach Land · 2024 vs. 2025e (kt)
+243	Reserven und verbleibende Jahre
+244	Jahre*
+245	Projekte und Wiederanläufe im Blick
+246	Wiederanlauf
+247	Erweiterung
+248	Hochfahren
+249	Erholung
+250	Neue Mine
+251	Gibt es genug |Kupfer?
+252	Weltweites Angebot und Nachfrage
+253	Das Angebot stammt aus Minen und recyceltem Schrott. Die Nachfrage kommt von allem, was elektrisch ist. Das Gleichgewicht zwischen beiden bestimmt den Preis.
+254	Prognosen der Raffinade-Bilanz · wie
+255	seine Meinung änderte
+256	Angebots- vs. Nachfragewachstum · ICSG Okt. 2026
+257	Angebotsseite
+258	Nachfrageseite
+259	Chinas Anteil am Raffinadeverbrauch
+260	Wachstum des Raffinadeverbrauchs 2026p
+261	Wachstum des Raffinadeverbrauchs 2027p
+262	Elektrische Anwendungen
+263	Nachfrage nach Branche
+264	Wer das Kupfer |abbaut
+265	Kupferunternehmen und Branchen-Intelligence
+266	Die 11 größten Bergbaukonzerne melden zusammen rund 10 Mt Kupfer, ein großer Teil der weltweit geförderten 23 Mt (mit etwas Überschneidung bei gemeinsamen Minen). Klicken Sie auf ein Unternehmen für seine Minen und die geprüften Zahlen.
+267	Indien-|Desk
+268	Indien · Kupfer-Desk
+269	Was Kupfer Indien kostet, woher es kommt und wie konzentriert jede Stufe ist. Basierend auf Indiens eigenen Handelsdaten (UN Comtrade, 36.909 Zeilen) und den Wechselkursen der Zentralbank.
+270	Kupfer in Rupien · ₹ Lakh pro Tonne
+271	Warum der Rupienpreis in einem Jahr um 46 % stieg
+272	Kupfer in US$
+273	Rupie vs. US$
+274	Indiens fünf Kupfer-Importstufen · FY 2025-26
+275	HS-Code
+276	Wert Mio. US$
+277	Menge kt
+278	Anteil der Top 3
+279	Lieferländer
+280	Der Hormus-Schock · Kupferdraht-Importe
+281	Indien raffiniert mehr im eigenen Land
+282	Nachfrage im Realitätscheck
+283	Von wem Indien |abhängt
+284	Fokus Indien · Lieferantenkonzentration
+285	Für jede Stufe der Kupferkette: bei wie vielen Ländern Indien einkauft und wie stark es vom größten abhängt. Weniger Lieferanten = mehr Risiko, wenn einer ausfällt.
+286	Mittel
+287	Niedrig
+288	Hoch
+289	Raffinierte Kathode · HS 7403
+290	Auf dem Globus ansehen →
+291	Risikomonitor →
+292	Importe FY26
+293	Menge
+294	Anteil an Indiens Importen nach Lieferant
+295	Alle Stufen · FY26
+296	So liest man den HHI
+297	Indien vs. Weltmarkt
+298	HHI der Importe Indiens
+299	HHI der Weltexporte
+300	Angebot und |Handel
+301	Kupfer · Angebot und Handel
+302	Indiens Kupfer-Importrouten auf einem Live-Globus. Ziehen zum Drehen, ein Land anklicken, nach Stufe filtern oder Strg K drücken und ein Land eingeben. Weltweite Ströme werden mit dem globalen Handelsdownload freigeschaltet.
+303	Indiens Importe
+304	Weltströme · bald
+305	Lagebild
+306	Risikoregister · 15
+307	Auswahl
+308	Nach Stufe · zum Fokussieren klicken
+309	▶ Abspielen
+310	Kupfer in Rupien · ₹ Lakh pro Tonne · ziehen oder darüberfahren
+311	Weltweite Kupferströme
+312	Größte Importeure und Exporteure
+313	Indiens Rang in der Welt
+314	Indien · Risikomonitor
+315	Fünfzehn Signale, die bei jeder Datenaktualisierung nach festen Regeln geprüft werden. Klicken Sie auf ein Signal für seinen Verlauf und seine Bedeutung.
+316	Alle
+317	Rot
+318	Gelb
+319	Grün
+320	Jetzt
+321	Regel
+322	ROT · JETZT HANDELN
+323	Regel · HHI > 2.500 rot · > 1.500 gelb
+324	Indische |Hersteller
+325	Indien · Unternehmen
+326	Elf börsennotierte Unternehmen, die Kupfer abbauen, verhütten oder verarbeiten. Quartalszahlen aus Unternehmensberichten. Klicken Sie auf ein Unternehmen für seinen Trend.
+327	Umsatz ₹ Crore
+328	Marge
+329	ggü. Vorjahr
+330	Kupferanteil*
+331	Umsatz
+332	Umsatz ggü. Vorjahr
+333	Umsatz, ₹ Crore · nach Quartal
+334	EBITDA-Marge %
+335	Dieses Unternehmen im Szenarioplaner testen →
+336	Wie stark ist |jedes Unternehmen betroffen?
+337	Fokus Indien · Risiko-Scores der Unternehmen
+338	Ein Score pro indischem Unternehmen, der zeigt, wie stark ein steigender Kupferpreis schadet. Er besteht aus drei Teilen: wie viel Kupfer es verbraucht, wie sich seine Marge tatsächlich bewegt hat, wenn Kupfer sich bewegte, und wie konzentriert seine Lieferanten sind.
+339	Risiko-Ranking
+340	Score
+341	Kupferverbrauch
+342	Gemessene Sensitivität
+343	Lieferantenrisiko
+344	Schock durchspielen →
+345	Kupferintensität
+346	Margenänderung vs. Änderung des Rupien-Kupferpreises, nach Quartal
+347	Methode und Ehrlichkeitstest
+348	Ein Ereignis, |durch die ganze Kette
+349	Fokus Indien · Schock-Simulator
+350	Wählen Sie einen Schock. Sehen Sie, welche Lieferstufen er trifft, wie stark sich Indiens Kupfer-Importrechnung ändert und welche indischen Unternehmen an Marge gewinnen oder verlieren.
+351	1 · Schock wählen
+352	2 · Wie er sich ausbreitet
+353	3 · Betroffene Lieferstufen
+354	Verlorenes Angebot
+355	Kostenänderung
+356	Änderung der Rechnung, ₹ Crore/Jahr
+357	4 · Auswirkung auf Unternehmen · letztes Quartal
+358	Risiko-Scores →
+359	Was das bedeutet
+360	Szenario|planer
+361	Indien · Szenarioplaner
+362	Bewegen Sie die Regler: den Kupferpreis, die Rupie und wie viel der Mehrkosten Unternehmen an Kunden weitergeben können. Die 3D-Fabrik und die Gewinnmarge jedes Unternehmens aktualisieren sich sofort.
+363	Kupfer, US$/t
+364	Rupien pro US$
+365	Weitergegebene Kosten
+366	Heute
+367	Kupfer +20 %
+368	Kupfer −20 %
+369	Rupie ₹100
+370	Keine Weitergabe
+371	Schlimmster Fall
+372	Kupfer in Rupien
+373	Live-Wertschöpfungskette
+374	3D-Fabrik
+375	Flussdiagramm
+376	Margen · heute → Szenario
+377	Unter Druck
+378	Gewinner
+379	Einblicke · KI-Analyst
+380	Fragen Sie in Alltagssprache. Ein KI-Agent schreibt SQL, führt es auf der echten CopperChain-Datenbank in Ihrem Browser aus und antwortet mit Zahlen, der verwendeten Abfrage, einer Tabelle und einem Diagramm.
+381	Fragen →
+382	Welche Länder lieferten Indien im FY2026 Raffinadekupfer, und wie hoch war jeweils der Anteil?
+383	Wie haben sich Indiens monatliche Kupferdraht-Importe aus den VAE nach Februar 2026 verändert?
+384	Ordne die indischen Unternehmen nach EBITDA-Marge im letzten Quartal.
+385	Wie hat sich Indiens Kupfer-Importrechnung nach Stufe von FY2019 bis FY2026 verändert?
+386	In welchen Monaten stieg der Kupferpreis in Rupien im Jahresvergleich am stärksten?
+387	Welche Stufe der Kupferimporte Indiens ist am stärksten konzentriert, und wie hat sich das seit FY2020 verändert?
+388	SQL-Konsole · eigene Abfrage ausführen
+389	Abfrage ausführen
+390	Schema anzeigen
+391	So funktioniert es
+392	z. B. Welche Länder lieferten Indien im FY2026 Raffinadekupfer?
+393	Was Kupfer |bewegt
+394	Kupfer-Nachrichten und geopolitische Intelligence
+395	Jedes Ereignis wird in Fakten (mit Quelle), berichtete Behauptungen und unsere eigene Analyse getrennt. Wir sagen nie, dass ein Ereignis den Preis bewegt hat, ohne Belege.
+396	Kupfer |verstehen
+397	Kupfer-Wissenszentrum
+398	Einfache Erklärungen zu allem auf dieser Plattform: was Kupfer ist, wie es hergestellt und gehandelt wird und was die Fachbegriffe bedeuten.
+399	Wie es |gebaut ist
+400	Daten und SQL
+401	Die Pipeline hinter jeder Zahl: herunterladen, Rohdaten speichern, in eine Sternschema-Datenbank bereinigen, testen, mit SQL analysieren, veröffentlichen. Automatisch aktualisiert per GitHub Actions.
+402	Sind die Daten aktuell |und korrekt?
+403	Daten · Datenqualität und Pipeline
+404	Jede Quelle, wie oft sie sich aktualisiert, wann zuletzt und ob die Qualitätsprüfungen bestanden wurden. Eine Plattform ist nur so gut wie ihre Daten.
+405	Andere |Metalle
+406	Weltweit · andere Metalle
+407	Die erweiterte Metalltafel: Basismetalle, Edelmetalle, Eisenerz und Öl, von 1960 bis November 2026. Klicken Sie auf eine Zeile für ihr Diagramm.
+408	Märkte
+409	Markt-Dashboard
+410	Der ganze Markt auf einem Bildschirm
+411	Preise an 4 Börsen, Umrechner, Verlauf
+412	Lagerbestände und was sie signalisieren
+413	Prognosen und Modelle
+414	Wohin die Preise gehen könnten, ehrlich geprüft
+415	Maschinelles Lernen, das Angebotsschocks erkennt
+416	Lieferkette
+417	Welthandelskarte und Länderprofile
+418	Größte Minen, Produktion und Ausfälle
+419	Die größten Kupferbergbaukonzerne
+420	Rupienpreis, Lieferanten, der VAE-Schock
+421	Lieferantenkonzentration
+422	Wie abhängig Indien von jedem Lieferanten ist
+423	3D-Globus der Lieferanten Indiens
+424	15 automatische Warnleuchten
+425	Börsennotierte indische Unternehmen und Margen
+426	Wie stark ein Kupferanstieg jedes Unternehmen trifft
+427	Ein Ereignis durch die ganze Kette verfolgen
+428	Margenplaner
+429	Was, wenn sich Kupfer oder die Rupie bewegt?
+430	Einblicke
+431	CopperChain fragen (KI)
+432	Frage stellen, Antwort mit Zahlen erhalten
+433	Nachrichten und Auswirkungen
+434	Tägliche Schlagzeilen und Auswirkungs-Tracker
+435	Marktrückblick 2026
+436	Das Jahr in sechs Grafiken, plus Kupferrechner
+437	Wissenszentrum
+438	Kupfer einfach erklärt
+439	Daten
+440	Wie die Daten gesammelt und geprüft werden
+441	Datenqualität und Pipeline
+442	Kupfer im Vergleich zu 10 anderen Metallen
+443	Suchen
+445	Menüs, Überschriften und Erklärungen sind übersetzt. Einige Datenhinweise, Nachrichten und Quellennamen bleiben auf Englisch.
+446	✦ KI fragen
+447	Globale Kupfer-Intelligence mit Tiefenanalyse zu Indien. Erstellt aus öffentlichen Daten von Weltbank, LME (über Westmetall), USGS, ICSG, UN Comtrade, Cochilco, der indischen Zentralbank und Unternehmensberichten.
+448	Start
+449	Tipp:
+450	Seiten wechseln ·
+451	suchen ·
+452	Start ·
+453	hell/dunkel
+454	Sprache
+455	Hell- oder Dunkelmodus wechseln
+456	Hell- / Dunkelmodus
+457	Menü
+458	Wird mit dem Welthandels-Download freigeschaltet
+459	Bereich, Land, Metall, Unternehmen oder Befehl eingeben…
+460	Nach oben
+461	Konzentrations-Score von 0 bis 10.000. Über 2.500 kontrollieren wenige Lieferanten den Großteil des Angebots – das ist riskant.
+462	Gewinn aus dem laufenden Geschäft, vor Zinsen, Steuern und buchhalterischen Abschreibungen.
+463	Wenn der Preis für spätere Lieferung höher ist als heute. Bedeutet meist, dass derzeit genug Metall da ist.
+464	Wenn der heutige Preis höher ist als der für spätere Lieferung. Bedeutet meist, dass Metall derzeit knapp ist.
+465	Tausende zufällige „Was wäre, wenn“-Verläufe durchrechnen, um die wahrscheinliche Spanne der Ergebnisse zu sehen.
+466	Modellwert: 0,5 entspricht einem Münzwurf, 1,0 ist perfekt.
+467	London Metal Exchange: der wichtigste Weltpreis für Kupfer.
+468	Die US-Terminbörse für Kupfer in New York.
+469	Shanghai Futures Exchange: Chinas Kupferpreis.
+470	Multi Commodity Exchange: Indiens Kupferpreis in Rupien.
+471	Internationale Kupferstudiengruppe: veröffentlicht die offizielle weltweite Angebots- und Nachfragebilanz.
+472	US Geological Survey: veröffentlicht Minenproduktion und Reserven jedes Landes.
+473	Raffinierte Kupferplatten mit 99,99 % Reinheit. Die an Börsen gehandelte Form.
+474	Zerkleinertes Erz mit etwa 25–30 % Kupfer, das an Hütten geliefert wird.
+475	Teilweise raffiniertes Kupfer (etwa 98–99 %) aus einer Hütte, vor der Endraffination.
+476	Halbfertiges Kupfer: Walzdraht, Draht, Rohr und Blech, bereit für Fabriken.
+477	Wie viel einer Kostensteigerung ein Unternehmen über höhere Preise an seine Kunden weitergeben kann.
+478	Verhüttungs- und Raffinationsgebühren: was Minen an Hütten zahlen. Niedrige Gebühren bedeuten, dass Konzentrat knapp ist.
+479	Wie ungewöhnlich eine Zahl im Vergleich zu ihrem normalen Bereich ist. Jenseits von ±3 ist selten.
+480	Im Vergleich zum Vorjahreszeitraum.
+481	Im Vergleich zum vorherigen Handelstag.
+482	Tausend Tonnen.
+483	Millionen Tonnen.
+484	Prozentpunkte: der einfache Abstand zwischen zwei Prozentwerten (von 10 % auf 12 % sind +2pp).
+485	Die Datenbank der Vereinten Nationen mit den Importen und Exporten jedes Landes.
+486	Ziehen zum Drehen · Turm oder Balken anklicken · über einen Balken fahren für seinen Namen
+487	Importstufe · Höhe = Wert FY26
+488	Unternehmensmarge · graue Box = heute
+489	Datenbank wird geladen…
+490	Offline beantwortet · eingebaute Abfrage
+491	Offline nicht verfügbar
+492	Wird gesucht…
+493	Denkt nach…
+494	Ergebnis der letzten Abfrage
+495	Nur lesen · SQLite · läuft in Ihrem Browser
+496	Routen auf dem Globus ansehen ›
+497	Unternehmensseite öffnen ›
+498	Marge heute
+499	In diesem Szenario
+500	Zum Öffnen klicken ›
+501	wenige Lieferanten
+502	gewisse Konzentration
+503	viele Lieferanten
+504	Der weltweite Kupfermarkt.
+505	Auf einem Bildschirm.
+506	Erz und Konzentrat
+507	Walzdraht, Draht und Halbzeug
+508	Schrott
+509	Raffinierte Kathode
+510	Anode und Blisterkupfer
+511	Vereinfachtes Modell; der Kupferanteil an den Kosten jedes Unternehmens ist geschätzt.
+512	Preise zum Schluss am 4. Dez. 2026 · nicht live
+513	Schluss 4. Dez. 2026 · nicht live
+514	Daten bis 4. Dez. 2026 · LME · Weltbank · USGS · ICSG · UN Comtrade · Unternehmensberichte
+515	Scrollen
+516	Weltweit
+517	Indien
+518	Kupfermarkt-Intelligence

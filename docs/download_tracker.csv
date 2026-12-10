@@ -1,0 +1,8 @@
+dataset,method,detail,status
+trade,auto: python src/fetch_comtrade.py,"0/18 flow x HS combos, 0 files",missing
+price_copper,auto: python src/fetch_prices.py,CMO-Historical-Data-Monthly.xlsx,missing
+price_fx,included (refresh: fetch_prices.py),646 months,done
+demand,seeded from ICA reports,data/seed/sector_demand_annual.csv,done (verify FY25)
+company,manual: BSE filings -> company_quarterly.csv,0 rows,missing
+sector_metrics,manual: MNRE / Vahan -> sector_metrics.csv,0 rows,missing
+datacentre,seeded from CBRE/JLL/Savills/Knight Frank,data/seed/dc_capacity.csv,done

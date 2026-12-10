@@ -1,0 +1,48 @@
+# Every Monday: downloads new/revised trade months (UN Comtrade) and World Bank prices,
+# rebuilds the database, runs the quality checks, refreshes the website data, retrains the
+# early-warning models and commits the result. "Test and deploy" then publishes the site.
+#
+# Needs one repository secret: COMTRADE_KEY (Settings → Secrets and variables → Actions).
+# Without it the slower free API is used.
+name: Monthly data refresh
+
+on:
+  schedule:
+    - cron: "23 5 * * 1"        # 10:53 IST every Monday
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Download World Bank prices and the rupee rate
+        run: python src/fetch_prices.py
+      - name: Download new and revised trade months (UN Comtrade)
+        env:
+          COMTRADE_KEY: ${{ secrets.COMTRADE_KEY }}
+        run: python src/fetch_comtrade.py --refresh-recent 6
+      - name: Archive raw downloads
+        run: python src/rawstore.py
+      - name: Rebuild the database + quality checks
+        run: python src/load_all.py
+      - name: Refresh website data (prices, suppliers, risk signals, schema)
+        run: python src/export_web_data.py
+      - name: Retrain early-warning models
+        run: python src/ml_models.py data/copperchain.db web/data/wb.json web/data/ml.json
+      - name: Tests
+        run: pytest -q
+      - name: Commit
+        run: |
+          git config user.name "copperchain-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data web docs
+          git diff --cached --quiet || git commit -m "data: monthly refresh $(date -u +%F)"
+          git push

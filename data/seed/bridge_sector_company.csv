@@ -1,0 +1,21 @@
+sector_id,company_id,weight,rationale
+8,1,1.0,Upstream miner supplies the whole chain; mapped to Total rather than a single end-use sector
+8,2,1.0,Only operating primary copper smelter in India (Dahej); serves all sectors. Loaded as standalone (India aluminium + copper), because consolidated is dominated by Novelis (overseas aluminium)
+1,3,0.5,"Largest wires & cables maker; house wires go to buildings, power cables to infrastructure"
+2,3,0.5,"Largest wires & cables maker; house wires go to buildings, power cables to infrastructure"
+2,4,0.6,KEI skews to EHV/HT cables and institutional (infrastructure) sales
+1,4,0.4,Retail house-wire share via dealer network
+1,5,0.5,Cables and switchgear go mainly into buildings
+3,5,0.5,"Large consumer appliances and fans portfolio (incl. Lloyd ACs)"
+1,6,0.8,Wires & cables are the bulk of revenue; mostly building wire
+3,6,0.2,Fans and lighting (FMEG) segment
+1,7,0.7,Electrical wires for buildings dominate
+2,7,0.3,Power and communication cables
+6,8,0.6,"Enamelled winding wire for motors, transformers and generators"
+3,8,0.2,Winding wire for appliance motors and compressors
+4,8,0.2,Winding wire for automotive and EV motors
+3,9,1.0,Room AC market leader; copper tubes and coils are the main copper input
+3,10,0.7,Room ACs and commercial refrigeration
+1,10,0.3,Electro-mechanical projects and commercial HVAC in buildings
+3,11,0.8,Contract manufacturer of ACs and AC components (heat exchangers)
+4,11,0.2,Railway and mobility subsystems

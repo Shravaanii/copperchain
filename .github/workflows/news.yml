@@ -1,0 +1,32 @@
+# Three times a day: fetches copper headlines (GDELT + Google News RSS), asks a free AI model to
+# classify and summarise them in its own words, and saves web/data/news.json.
+# Optional secret LLM_API_KEY (the same free Groq key as Ask AI). Without it, headlines are
+# published without summaries.
+name: Copper news
+
+on:
+  schedule:
+    - cron: "15 2,8,14 * * *"   # 07:45, 13:45, 19:45 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Fetch and summarise headlines
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: python scripts/news_pipeline.py
+      - name: Commit if changed
+        run: |
+          git config user.name "copperchain-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/data/news.json
+          git diff --cached --quiet || git commit -m "news: $(date -u +%F-%H%M)"
+          git push

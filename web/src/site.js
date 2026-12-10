@@ -1,0 +1,41 @@
+// ===================== SITE SHELL: logo, navigation, homepage links, footer =====================
+const LOGO_MARK=(s=30,id='lg')=>`<svg width="${s}" height="${s}" viewBox="0 0 32 32" aria-hidden="true" class="lgm"><defs><linearGradient id="${id}a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3a46c"/><stop offset=".5" stop-color="#c8662c"/><stop offset="1" stop-color="#7d3412"/></linearGradient><radialGradient id="${id}b" cx=".3" cy=".22" r=".75"><stop offset="0" stop-color="#ffe2c8" stop-opacity=".75"/><stop offset=".45" stop-color="#ffd2ad" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect x="1" y="1" width="30" height="30" rx="8" fill="url(#${id}a)"/><rect x="1" y="1" width="30" height="30" rx="8" fill="url(#${id}b)"/><rect x="1.5" y="1.5" width="29" height="29" rx="7.5" fill="none" stroke="#fff" stroke-opacity=".22"/><rect x="1" y="1" width="30" height="30" rx="8" fill="none" stroke="#3a1606" stroke-opacity=".35"/></svg>`;
+const LOGO=(id='lg')=>`<div class="logo" data-go="home">${LOGO_MARK(30,id)}<div class="wm"><b>CopperChain</b><small>Copper market intelligence</small></div></div>`;
+const DESC={overview:'The whole market on one screen',prices:'Prices on 4 exchanges, converter, history',stocks:'Warehouse stocks and what they signal',forecast:'Where prices could go, with honest tests',trade:'World trade map and country profiles',mining:'Biggest mines, output and disruptions',sd:'Is there enough copper?',majors:'The biggest copper miners',india:'Rupee price, suppliers, the UAE shock',conc:'How dependent India is on each supplier',expo:'How hard a copper rise hits each company',shock:'Trace one event through the chain',early:'Machine learning that spots supply shocks',ask:'Ask a question, get an answer with numbers',health:'Is the data fresh and correct?',supply:'3D globe of India\'s suppliers',risk:'15 automatic warning lights',companies:'Indian listed companies and margins',planner:'What if copper or the rupee moves?',news:'Daily headlines and impact tracker',learn:'Copper explained in plain words',review:'The year in six charts, plus a copper calculator',metals:'Copper next to 10 other metals',data:'How the data is collected and checked'};
+SECS.length=0;SECS.push(
+ ['Markets',[['overview','Market dashboard','home'],['prices','Prices & exchanges','desk'],['stocks','Inventories','stock'],['forecast','Forecasting & models','fc'],['early','Early-warning models','risk']]],
+ ['Supply chain',[['trade','Trade intelligence','trade'],['mining','Mining & production','mine'],['sd','Supply & demand','sd'],['majors','Copper companies','bld']]],
+ ['India',[['india','India desk','india'],['conc','Supplier concentration','risk'],['supply','Supply globe','globe'],['risk','Risk monitor','risk',5],['companies','Indian companies','co'],['expo','Exposure scores','co'],['shock','Shock simulator','plan'],['planner','Margin planner','plan']]],
+ ['Insights',[['ask','Ask CopperChain (AI)','fc'],['news','News & impact','news'],['review','2026 market review','fc'],['learn','Knowledge centre','learn']]],
+ ['Data',[['data','Data & SQL','data'],['health','Data health & pipeline','data'],['metals','Other metals','metals']]]);
+const ALL=()=>SECS.flatMap(g=>g[1]);
+const grpOf=id=>SECS.find(g=>g[1].some(x=>x[0]==id));
+// router wrapper: home + subnav + active states
+const _go2=go;go=function(id,a){const r={desk:'prices',events:'news'};id=r[id]||id;
+ if(id=='home'){if(!$('#S_home'))return;cur='home';$$('.sec').forEach(s=>s.classList.toggle('on',s.id=='S_home'));if(!MOD.home.ready){MOD.home.init($('#S_home'));MOD.home.ready=true}$('#main').scrollTop=0;try{history.replaceState(null,'','#home')}catch(e){}}
+ else _go2(id,a);
+ document.body.classList.toggle('isHome',id=='home');const g=grpOf(id);
+ $$('.nb').forEach(b=>b.classList.toggle('on',!!(g&&b.dataset.g==g[0])));$$('.nm a').forEach(x=>x.classList.toggle('on',x.dataset.go==id));
+ if(!$('#subnav'))return;$('#subnav').innerHTML=g?`<div class="sni"><span class="sng">${g[0]}</span>${g[1].map(([k,n])=>`<a data-go="${k}" class="${k==id?'on':''}">${n}</a>`).join('')}</div><div class="snr"><span class="dot" style="background:var(--grn)"></span>Prices to 4 Dec 2026 close · not live</div>`:'';
+ $('#mnav').classList.remove('open');closeMenus();
+ const lab=ALL().find(x=>x[0]==id);document.title=(id=='home'?'CopperChain · Global copper intelligence, with an India deep-dive':`${lab?lab[1]:id} · CopperChain`)};
+function closeMenus(){$$('.nd').forEach(d=>d.classList.remove('open'))}
+const _boot2=boot;boot=function(){const H0=(location.hash||'#home').slice(1);
+ // header markup
+ $('.top').innerHTML=`${LOGO('lgH')}<nav class="nav" id="nav">${SECS.map(([g,items])=>`<div class="nd"><button class="nb" data-g="${g}">${g}<svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="nm">${items.map(([id,n,ic,b])=>`<a data-go="${id}">${svg(ICON[ic],18)}<span><b>${n}${b?` <i class="bdg">${b}</i>`:''}</b><small>${DESC[id]||''}</small></span></a>`).join('')}</div></div>`).join('')}</nav>
+  <div class="search" id="openPal"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span class="st2">Search</span><span class="kbd mo">Ctrl K</span></div>
+  <b id="crumb" hidden></b><a class="hask" data-go="ask">✦ Ask AI</a><a class="hcta" href="mailto:shravanichavan308@gmail.com?subject=CopperChain%20briefing">Request a briefing</a><button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>`;
+ _boot2();
+ $('#side').remove();
+ $('#main').insertAdjacentHTML('afterbegin',`<section class="sec" id="S_home"></section>`);
+ $('#main').insertAdjacentHTML('afterbegin','<div id="subnav"></div>');
+ $('#main').insertAdjacentHTML('beforeend',`<footer class="sfoot2"><div class="fi">${LOGO('lgF')}<p>Global copper intelligence, with an India deep-dive. Built with public data from the World Bank, LME (via Westmetall), USGS, ICSG, UN Comtrade, Cochilco, RBI and company filings.</p></div>${SECS.map(([g,items])=>`<div class="fc"><h4>${g}</h4>${items.map(([id,n])=>`<a data-go="${id}">${n}</a>`).join('')}</div>`).join('')}<div class="fb"><span>© 2026 Shravani Chavan · CopperChain</span><span>Prices are end-of-day or monthly, never live. Nothing here is investment advice.</span></div></footer>`);
+ $('body').insertAdjacentHTML('beforeend',`<div id="mnav"><div class="mh">${LOGO('lgM')}<button class="burger x" id="mclose"><span></span><span></span></button></div><a class="mhome" data-go="home">Home</a>${SECS.map(([g,items])=>`<div class="mg"><h4>${g}</h4>${items.map(([id,n])=>`<a data-go="${id}">${n}</a>`).join('')}</div>`).join('')}</div><div id="toast"></div>`);
+ $$('.nb').forEach(b=>b.onclick=e=>{e.stopPropagation();const d=b.parentElement,o=d.classList.contains('open');closeMenus();if(!o)d.classList.add('open')});
+ $$('.nd').forEach(d=>{d.onmouseenter=()=>{if(matchMedia('(hover:hover)').matches){closeMenus();d.classList.add('open')}};d.onmouseleave=()=>d.classList.remove('open')});
+ document.addEventListener('click',e=>{if(!e.target.closest('.nd'))closeMenus();const a=e.target.closest('a[data-go],a[data-scroll]');if(a)e.preventDefault();const s=e.target.closest('[data-scroll]');if(s){const t=document.getElementById(s.dataset.scroll);t&&t.scrollIntoView({behavior:'smooth'})}},true);
+ $('#burger').onclick=()=>$('#mnav').classList.add('open');$('#mclose').onclick=()=>$('#mnav').classList.remove('open');
+ $('#openPal').onclick=()=>{$('#pal').classList.add('on');$('#pin').value='';$('#pin').focus();$('#pin').dispatchEvent(new Event('input'))};
+ PI.unshift({g:'Sections',t:'Home',k:'open',f:()=>go('home')});
+ go(H0=='home'||!MOD[H0]?'home':H0)};
+function homeExtra(el){el.querySelector('#exg').innerHTML=SECS.map(([g,items],i)=>`<div class="card exc"><div class="chn" style="color:var(--cu)">0${i+1}</div><div style="font-size:22px;font-weight:700;letter-spacing:-.02em;margin:10px 0 12px">${g}</div>${items.map(([id,n,ic])=>`<a data-go="${id}" class="exl">${n}<span>→</span></a>`).join('')}</div>`).join('')}

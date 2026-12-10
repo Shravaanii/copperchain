@@ -1,0 +1,10 @@
+hs_code,hs_group,description,chain_stage
+2603,2603,Copper ores and concentrates,ore_concentrate
+7402,7402,Unrefined copper; copper anodes for electrolytic refining,anode_blister
+7403,7403,"Refined copper and copper alloys, unwrought (cathodes, wire bars, billets)",refined
+7404,7404,Copper waste and scrap,scrap
+7407,7407,"Copper bars, rods and profiles",semi_fabricated
+7408,7408,Copper wire,semi_fabricated
+7409,7409,"Copper plates, sheets and strip, thickness > 0.15 mm",semi_fabricated
+7411,7411,Copper tubes and pipes,semi_fabricated
+7413,7413,"Stranded wire, cables, plaited bands and the like of copper, not electrically insulated",semi_fabricated
