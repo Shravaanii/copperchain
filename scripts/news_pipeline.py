@@ -9,7 +9,7 @@ Runs on GitHub Actions 3x a day:
 Only headline, source, link and our own summary are published (never article text).
 Env vars: LLM_API_KEY (free Groq key, optional), LLM_API_URL and LLM_MODEL (optional, any OpenAI-compatible API).
 """
-import json, os, re, sys, time, hashlib, datetime as dt
+import html, json, os, re, sys, time, hashlib, datetime as dt
 import urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
@@ -92,6 +92,10 @@ def summarise(items):
         x.update({k: m.get(k) for k in ("cat", "stage", "india", "importance", "sum")})
     return items
 
+def esc(s):
+    """Headlines come from outside sources: escape them so they show as text, never as page code."""
+    return html.escape(str(s), quote=True)
+
 def main():
     items = dedupe(gdelt() + gnews())
     if not items:
@@ -100,8 +104,9 @@ def main():
     items.sort(key=lambda x: (-(x.get("importance") or 0)))
     now = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30)))
     feed = {"updated": now.strftime("%-d %b %Y, %H:%M IST"), "mode": "Auto-updated 3× a day · AI summaries, check the original",
-            "items": [{"d": now.strftime("%-d %b %Y"), "cat": x.get("cat") or "Price", "t": x["t"], "src": x["src"], "url": x["url"],
-                       "sum": x.get("sum") or "", "stage": x.get("stage") or "", "go": LINKS.get(x.get("cat"), "news"),
+            "items": [{"d": now.strftime("%-d %b %Y"), "cat": esc(x.get("cat") or "Price"), "t": esc(x["t"]), "src": esc(x["src"]),
+                       "url": x["url"] if str(x["url"]).startswith(("https://", "http://")) else "#",
+                       "sum": esc(x.get("sum") or ""), "stage": esc(x.get("stage") or ""), "go": LINKS.get(x.get("cat"), "news"),
                        "india": 1 if x.get("india") else 0} for x in items[:24]]}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(feed, open(OUT, "w"), ensure_ascii=False, indent=1)
