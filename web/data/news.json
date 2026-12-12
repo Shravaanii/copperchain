@@ -1,5 +1,5 @@
 {
- "updated": "12 Dec 2026, 09:13 IST",
+ "updated": "12 Dec 2026, 15:09 IST",
  "mode": "Auto-updated 3× a day · AI summaries, check the original",
  "items": [
   {
@@ -38,6 +38,17 @@
   {
    "d": "12 Dec 2026",
    "cat": "Price",
+   "t": "Former Quebec Mine Yields High-Grade Zinc Gold Silver &amp; Copper",
+   "src": "Streetwise Reports",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMndleFRPUkdaLV9wSHE0NG1lMERkcFVHenJzUVNyMjlCV045MHJ5ZnhuUnBPQUNzTVNNQURydVlvNmNMbkUyamN6S1VBcjJaOEZEMFNNMmU5ek9HZmpwTkhzcy1SU0dMZkYxTWt3RWpNTVhSRHh1Q19FZDNCNTNNcjZVaW44ME9WbkVnUElBTWtnZ0g2NGRMZmRfVk9NOERNeXljUmY1MElFNnZ4eWRBZTROMUd1Mlh2cEpTbGlrTQ?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "12 Dec 2026",
+   "cat": "Price",
    "t": "BHP secures labour deal at Chile’s Spence copper mine",
    "src": "Mining.com",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnNYYlB4TXNIRVBYV2NHR1JNaFYzSzh6aGFfRVh5OVlrN3JZcmJiUDNSQ3JReE84OHFtMkxYNEFPNWlaNF8tNTkyb3kzLWVBUEZmRmFzNVF6S0VWVjhRZnpldi1NZkIwMWdhMVVQTWlXSUo5Mlh3S2p1engxc0RRdWNB?oc=5",
@@ -52,17 +63,6 @@
    "t": "5 Best-performing Copper Stocks on the TSX in 2026",
    "src": "Investing News Network",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRE9QOE82ZElJTnJVcWhZSkYtTWlNOXBTTDNYR0ZjT2NQQ0poWjRKbUZVZlU2OWZmaFVBRHQ3XzVqRkFGdkhNTW9kVVktTVVKUE1RUHNRc21PeFZmVnVSS1U2T1pqMEcwLXlsbi1QV0d4bGRHNXVfLUZFc3NXazdYSnZSbVMyblhGYXJwWWZ3VlZCUEN4cEt6cEJ6dUZHT0pBLURTbmZ2c3lNNU55cHc?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "12 Dec 2026",
-   "cat": "Price",
-   "t": "Chile regulator probes worker death at Glencore copper smelter",
-   "src": "Mining Weekly",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaEF2QVpXa3JkYVR1SlNtQTFSTHhNYWZ2M25CZ3VMVlAycHljcnlEN09mbjB5aG5BU0FGM09kS1lnSzlISUlCa09RZDJqZ0YwRkdqb21Hand6dXRRZW55eDZWT0d1Ukdzakw4VUVCQkFGek1COGZrQjNvRTcyaUZaMUdCVklDenhZaHJUZEVzdDZaYzVaazFPMlNSSmlKbndvZFdGb0tINTYtUEVkdklV?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
@@ -104,20 +104,9 @@
   {
    "d": "12 Dec 2026",
    "cat": "Price",
-   "t": "Vizsla Copper Corp. appoints Keith Bodnarchuk as President and CEO, and Peter Mercer as COO",
-   "src": "Global Mining Review",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZmlsV1RuQXRUa09Yby1zVlpmNEdEbTFfck5MZnlxMTNtMTJpY1NxUHRicG0zN1kySXY0VjZuWFFGUndZU3FBeGxpc3BMUTE3UzhuU0RWWmxQbWt4V0dJVEtrX2F1R0NhNlZGcnlQa3lJUGRRVXpjYS1aTjlCeXAzTlgxZDEyQzIxZFg0UXJqbzE0aE1vUkp0Rlg1TVUxRzU0TW9tMVFNenVxNHM2X2FieklBNHJJVU43WjhHVHhZM01UNUliYzg2M2w5SjZ3eW1QZ2o3ZzM3d2o?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "12 Dec 2026",
-   "cat": "Price",
-   "t": "Chile seeks Chinese partner to refine copper at home",
-   "src": "IntelliNews",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0ZnZ3hQbXgtbnFhNkpHV19VWTc0cU4zVnQ3aTZvQ1hiWmRqNzN0RWhQUzdnOXBrUmFVSTlXUV9JVVVfbGhJenJ3YmFYeTdLblBTR1pSUjRCUjAzejY3ckF0aWo3a3dMT3pZdWVYdWVpYXBpd3ZpbHNLd1VOTF90M2hLWUZ2OVE4?oc=5",
+   "t": "Chile regulator probes worker death at Glencore copper smelter",
+   "src": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZnZFMDRNQXNfS3gzdmN5TjlKMXBHOVZrVTBnU3A2U3Z6SzY2T3QyTnVrc3hGcWE3a1B1RlI3enBaWlVCdWswbDVnZnNsYjI2aHJMdkEzdzhKb0dkYndBME1JUVpDaXllcXNzbUFtaFBwME5kbEF1MWVXUGJ3YkxETXhzdVlad1NNbmpQWXlBRXZUM24t?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
@@ -140,28 +129,6 @@
    "t": "Glencore (LSE:GLEN) Pushes Copper Expansion, Is It Still Trading At A Discount?",
    "src": "Simply Wall St",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcWRWQjJOYy1TYkYzLVFJOVVaTnZLU2E0UXVzTXFRR0QwYVQ5ZlFhWmdMTkpYa05IRTNaZzY3cHRicWV5OC0zakVoVGJZV2hvVUd6OWROSkRDTVFaOUJPWlV4T0g5cVI2ay1ndk1iNzFiUE1BNi03Zkk0OFdNdFdfVkdJQXJHbkVlYzJkelliX0JVTHdmMWhWaDNWbi1senFiREpuejFfM0RFU2FqVG5DSzI5N0h1c1EtcWQ3WjR0MklRVUNMVmNYNmttcnrSAdIBQVVfeXFMTk5YbjJPTkpUNk0tQkI4NVlxQWsxcTBSa3pVMzAtQmN1RUpPVWx1eFFtV0I5MHRHYVVqX0FBTDV2T3dXY3BBd2tCTDBtd0V1M2dYNGZkc0JRN2JwWTI0cHdHWFBrbWtvNEZxUnM5Z0VJd0dGSGIyZzYyVGk1YXRkc3NwU09QZFhMUnIwYlpaMDBPT1VZa3JBaW9tUWRjNFc1T05KV1FUc002QlBfRmJfNHZ1ajN5VktaalhDMlNnR3dxVnlacUJoNEM1ZmtsbW5fNjBB?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "12 Dec 2026",
-   "cat": "Price",
-   "t": "Why Copper Slipped Toward $5.40 as Freeport-McMoRan (NYSE:FCX) Rebuilds Grasberg and Antofagasta (LSE:ANTO) Watches China",
-   "src": "kalkine.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbWI1dkpIVWxVY29mNVpZRmszNkE4bnRyR2VoZEJvMlUxTXNUVnV3bFJ0S2NSXzNLSzdjdnN1ak5pWWdROUhJM2JlS19BTHpQUU1mNTVDRUQ1Q19SaU16QWRFdjZfQlBRTFZBc1VfVXFQUFZWX3R4TkYtM3o3ZzhvdDZZSWdNQUFMNjFQa21ETkNYTDR4OVNLMVJKdnpKM2IzTVk3aGVSSWRuRWw2NThFcnRWaTM4aVFxZDM3YWVwYkM5NjQ0V3BRX3FTM1lzVldKck9pZWR0VVctSTZsalhwX3ktNkZmOHh0?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "12 Dec 2026",
-   "cat": "Price",
-   "t": "Recycled Copper Market to Reach US$ 55.6 Billion by 2036, Driven",
-   "src": "openPR.com",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTkEzN3NHQlp6TWZVN0RBREx1VmhFVnhZaHItYkw1c3pQUnpDaVBKblRWcGNJZEduelpmdWNyTUoxbUk3aWVOV05xaXYtUE82dUluVldKdE1vRWxwRE9BOXZ2MU56ZktTaHd3NVNheHhpN015NU1sYXV0VGpUd2l2VFMzQkJRbXd6MDRIcTBycWZzQWNHSlduanQyaG5nQUE?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
