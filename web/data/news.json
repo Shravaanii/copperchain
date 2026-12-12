@@ -1,20 +1,31 @@
 {
- "updated": "11 Dec 2026, 21:20 IST",
+ "updated": "12 Dec 2026, 09:13 IST",
  "mode": "Auto-updated 3× a day · AI summaries, check the original",
  "items": [
   {
-   "d": "11 Dec 2026",
+   "d": "12 Dec 2026",
    "cat": "Price",
-   "t": "US stock overhang tests copper’s tight market",
-   "src": "ing think",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWdVY0NrUVdzR2pxa082WnN4d0M0MmRnckRaM3d0TEJHNFhMU1hydm43dTVYMEo3SVNlUkwzVno2cHVuMDdCenJ6aTM4UmlxMDBtX0dscE10bGFfWF8zbjZPX244M3JqQVVidFRETDNLOHhNZ01UaVRDSF84R3RvTWV2ek1scmVTZDYtcW5EdE5HUzVhdFBpNjV4TEs0LXpXanZBd2JqOFJnUQ?oc=5",
+   "t": "U.S. in Talks to Build Third American Copper Smelter - National Association of Manufacturers",
+   "src": "National Association of Manufacturers - NAM",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sY3U3VER2LWkwZGFFYmRqR2JSdHE0YzFBaGlrYkZKc1FpS2pVdDdEZUh2TVBHa2RYS1NDWHdJVmhaUXFHV3pZWkRqb1c0TzlyUFNTMXJycXlfSFgyNFhGX0wyQzdDSHo1dktqU0tjZHZPN2pyYkhn?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
    "india": 0
   },
   {
-   "d": "11 Dec 2026",
+   "d": "12 Dec 2026",
+   "cat": "Price",
+   "t": "Copper concentrate TC rises sixth week as smelters cap bids",
+   "src": "Shanghai Metals Market",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWdMcFRqcGNyYVdvTUNxZERhaFRTQnVHZTFyZnE1Xy04MzJMRXI5R2hDM3hkNi11ZVctR1E5OE1ONUR2Z0VabFBtclgwazVXeGk0VzlFNnpFbVpCaXBxSlhqRGk2Sm9Wa3ZTR2xWX2lJQWFfUE93Y3hQVHY3alBFeHZNanF3NDZDaGRHT3BBRHByVXdqTVBaNzBUTGVUeG5GOV9yZWpSOVVheXpkU19aaTdQNVJMNkEyM1YzWjhiSlY0VHJIX2NVUFIzUDJvTWs?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "12 Dec 2026",
    "cat": "Price",
    "t": "Eldorado Gold announces commencement of Skouries Copper-Gold concentrate shipments to European smelter",
    "src": "Global Mining Review",
@@ -25,62 +36,7 @@
    "india": 0
   },
   {
-   "d": "11 Dec 2026",
-   "cat": "Price",
-   "t": "Copper output at Chile’s Escondida mine falls 16% in October",
-   "src": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZG1TdkpLVEFpdnZzcHdaVkRMQlVualI4dVFEMWwwdjI5dl9zWElNS3BwVk1BV2o5SU5iVjJWQXozWWc3ZEVQTnJ1YjE4ajhncGhpM1Y4VVNQTG1JLU1wSnh0cmJvcHQ4SUNZcEE2SkZlRHJVQWwtd214RnpkN080OG9PMURMZHZPRjRHNUZDRQ?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "11 Dec 2026",
-   "cat": "Price",
-   "t": "Urban Growth Keeps Copper Demand Rising Through a 2027 Surplus",
-   "src": "Crux Investor",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHFzMVdONFVNMDlONkdVRk1QNDFiSGgteWlTcFJ4cV9LcHFkRDBDOVIxV0tTMktONEY1eU1FYjBJWHBlZktKTDdkVzhQbTdkcUNQc1lZSG1fbnJsRGtzbUp0RUFOZXNyeElTSmVWYkxKSlpEQkVfa3Z5OTRBb0VzUllTTUI5dXAzd2I3bTZ1VlA0V3FBNDVtYjhicG0xZw?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "11 Dec 2026",
-   "cat": "Price",
-   "t": "There’s a greener way to close India’s copper gap",
-   "src": "The Indian Express",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeTRBYjVpQzMybVF5cjN1cVh1TFRUZ21GSXlUNDBIaHhTSVpJNVkxbFRwaFZ2aTA4bVF6aEhyRmMwMVhNOEJMNU1KVXV0aFhZb2k0T19oQnZIaldTWHI2VU9DMVREdEFacUlqblhUV1FOQ25udHRJQkZyd1M1ZGVhUHhhMWVQMEk5ZDdUVE5fTVljczVDanhtSThwbzdHMy1wY3UtUjRkQzh1Z9IBsAFBVV95cUxQTUVmNjJFc2FSZGpHb0ZBWnpUQi1yZVBwS2FLSVJuRnR5dVFzTUNZbDhhWC1QazN6RFlSaVVUM0ZHLWZ4Q3g3OVFHbGtBYnlCbWhOQklZN1dHa3ludWpHLVdndEZzOGZsdjZNcU04VEtKZzY3dk9fUVhIX2s4TS1OZ2EzWFZmQjhuMzlqQW1IelBIbGpsQVlMdWZIRGdxeUltYk16dGZYS2pzS0pMdmROOQ?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "11 Dec 2026",
-   "cat": "Price",
-   "t": "Chile regulator probes worker death at Glencore copper smelter",
-   "src": "Mining Weekly",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaEF2QVpXa3JkYVR1SlNtQTFSTHhNYWZ2M25CZ3VMVlAycHljcnlEN09mbjB5aG5BU0FGM09kS1lnSzlISUlCa09RZDJqZ0YwRkdqb21Hand6dXRRZW55eDZWT0d1Ukdzakw4VUVCQkFGek1COGZrQjNvRTcyaUZaMUdCVklDenhZaHJUZEVzdDZaYzVaazFPMlNSSmlKbndvZFdGb0tINTYtUEVkdklV?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "11 Dec 2026",
-   "cat": "Price",
-   "t": "Rio Tinto invests US$2.9 billion to extend life of Kennecott copper mine",
-   "src": "Global Mining Review",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTU42UDFDUXlLUjdOVEpaYnIxOEVJUlVlWTdtTGZDeW1YRFBBTmt1Z1hlYkhFSk5XSUdSMWRlZURCc0YxdDAtUlBkM0N1SGYxdV91b24yQ1NERElhU1ppSDF3YTdHZWNTTDZIekpOY1RIWXNyRFNTN3NiM2Jkb2c0b2ZEbjNpYnMtRTJSREFkYnFES0hoMnA1bUFyZGZ6c2UwTUFFbGJFNG5RWWhfcWcwcTlxNklYS1YwaW81cTdGQQ?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "11 Dec 2026",
+   "d": "12 Dec 2026",
    "cat": "Price",
    "t": "BHP secures labour deal at Chile’s Spence copper mine",
    "src": "Mining.com",
@@ -91,29 +47,51 @@
    "india": 0
   },
   {
-   "d": "11 Dec 2026",
+   "d": "12 Dec 2026",
    "cat": "Price",
-   "t": "Copper price gives up gains after Fed hikes rates",
-   "src": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvbENRQmlfanJvWmhvMWIwN2luR3otcjd0MkpFVjBUVlRHbzJaMWNmc0Y4QXl2X0cxcXFLcDJWeEpXX3ZfWkhLaV9xVkZqSERrT0N4dVJtc3M5a0FGczRLWEl0UTkxTUNSLThSeWkzQkw3Q1oyVHZaMl9wQ3oxQQ?oc=5",
+   "t": "5 Best-performing Copper Stocks on the TSX in 2026",
+   "src": "Investing News Network",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRE9QOE82ZElJTnJVcWhZSkYtTWlNOXBTTDNYR0ZjT2NQQ0poWjRKbUZVZlU2OWZmaFVBRHQ3XzVqRkFGdkhNTW9kVVktTVVKUE1RUHNRc21PeFZmVnVSS1U2T1pqMEcwLXlsbi1QV0d4bGRHNXVfLUZFc3NXazdYSnZSbVMyblhGYXJwWWZ3VlZCUEN4cEt6cEJ6dUZHT0pBLURTbmZ2c3lNNU55cHc?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
    "india": 0
   },
   {
-   "d": "11 Dec 2026",
+   "d": "12 Dec 2026",
    "cat": "Price",
-   "t": "Eldorado boosts McIlvenna Bay copper potential",
-   "src": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6SUliVlVqaVdIT1REVzVnRHBxYXFNN08ySldaeUNvaTBSZGFWYzJaNzlBX3JBTkRRLUduRC1UUTE2cUNZUlU5WHBGbmtwN3VBZzFtZElDMzRVb3podmc3c2lTd3NnZkNnaWpUSG1iUDRTaHpZenliOFF3?oc=5",
+   "t": "Chile regulator probes worker death at Glencore copper smelter",
+   "src": "Mining Weekly",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaEF2QVpXa3JkYVR1SlNtQTFSTHhNYWZ2M25CZ3VMVlAycHljcnlEN09mbjB5aG5BU0FGM09kS1lnSzlISUlCa09RZDJqZ0YwRkdqb21Hand6dXRRZW55eDZWT0d1Ukdzakw4VUVCQkFGek1COGZrQjNvRTcyaUZaMUdCVklDenhZaHJUZEVzdDZaYzVaazFPMlNSSmlKbndvZFdGb0tINTYtUEVkdklV?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
    "india": 0
   },
   {
-   "d": "11 Dec 2026",
+   "d": "12 Dec 2026",
+   "cat": "Price",
+   "t": "Urban Growth Keeps Copper Demand Rising Through a 2027 Surplus",
+   "src": "Crux Investor",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHFzMVdONFVNMDlONkdVRk1QNDFiSGgteWlTcFJ4cV9LcHFkRDBDOVIxV0tTMktONEY1eU1FYjBJWHBlZktKTDdkVzhQbTdkcUNQc1lZSG1fbnJsRGtzbUp0RUFOZXNyeElTSmVWYkxKSlpEQkVfa3Z5OTRBb0VzUllTTUI5dXAzd2I3bTZ1VlA0V3FBNDVtYjhicG0xZw?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "12 Dec 2026",
+   "cat": "Price",
+   "t": "Rio Tinto invests US$2.9 billion to extend life of Kennecott copper mine",
+   "src": "Global Mining Review",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTU42UDFDUXlLUjdOVEpaYnIxOEVJUlVlWTdtTGZDeW1YRFBBTmt1Z1hlYkhFSk5XSUdSMWRlZURCc0YxdDAtUlBkM0N1SGYxdV91b24yQ1NERElhU1ppSDF3YTdHZWNTTDZIekpOY1RIWXNyRFNTN3NiM2Jkb2c0b2ZEbjNpYnMtRTJSREFkYnFES0hoMnA1bUFyZGZ6c2UwTUFFbGJFNG5RWWhfcWcwcTlxNklYS1YwaW81cTdGQQ?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "12 Dec 2026",
    "cat": "Price",
    "t": "Supreme Court Dismisses Vedanta&#x27;s Special Leave Petitions, Upholds Closure of Thoothukudi Copper Smelter for Repeated Environmental Violations",
    "src": "TaxCorp AI",
@@ -124,18 +102,7 @@
    "india": 0
   },
   {
-   "d": "11 Dec 2026",
-   "cat": "Price",
-   "t": "Chile seeks Chinese partner to refine copper at home",
-   "src": "IntelliNews",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0ZnZ3hQbXgtbnFhNkpHV19VWTc0cU4zVnQ3aTZvQ1hiWmRqNzN0RWhQUzdnOXBrUmFVSTlXUV9JVVVfbGhJenJ3YmFYeTdLblBTR1pSUjRCUjAzejY3ckF0aWo3a3dMT3pZdWVYdWVpYXBpd3ZpbHNLd1VOTF90M2hLWUZ2OVE4?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "11 Dec 2026",
+   "d": "12 Dec 2026",
    "cat": "Price",
    "t": "Vizsla Copper Corp. appoints Keith Bodnarchuk as President and CEO, and Peter Mercer as COO",
    "src": "Global Mining Review",
@@ -146,18 +113,29 @@
    "india": 0
   },
   {
-   "d": "11 Dec 2026",
+   "d": "12 Dec 2026",
    "cat": "Price",
-   "t": "Copper Retreats After Fed&#x27;s Second 2026 Rate Hike; China Premiums Stay High - News and Statistics",
-   "src": "IndexBox",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTFrNEVWNm1iejhsQTVjbUpJY01rRHNBRklSTDlKVksxSnRudTZGeFJVRVF5OFJ5cWY2N3psNW9ySjlpcXM4T2hRajY3a2JESEtZZllVdWFVWEhCWlBRT3lnMWlYN19SUEhLR3lXYi1Mdzhwa1VtNWh0cTlhYi14UFlmY19tSjBtbm9vLUhyQ3BfNXhT?oc=5",
+   "t": "Chile seeks Chinese partner to refine copper at home",
+   "src": "IntelliNews",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0ZnZ3hQbXgtbnFhNkpHV19VWTc0cU4zVnQ3aTZvQ1hiWmRqNzN0RWhQUzdnOXBrUmFVSTlXUV9JVVVfbGhJenJ3YmFYeTdLblBTR1pSUjRCUjAzejY3ckF0aWo3a3dMT3pZdWVYdWVpYXBpd3ZpbHNLd1VOTF90M2hLWUZ2OVE4?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
    "india": 0
   },
   {
-   "d": "11 Dec 2026",
+   "d": "12 Dec 2026",
+   "cat": "Price",
+   "t": "Eldorado boosts McIlvenna Bay copper potential",
+   "src": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6SUliVlVqaVdIT1REVzVnRHBxYXFNN08ySldaeUNvaTBSZGFWYzJaNzlBX3JBTkRRLUduRC1UUTE2cUNZUlU5WHBGbmtwN3VBZzFtZElDMzRVb3podmc3c2lTd3NnZkNnaWpUSG1iUDRTaHpZenliOFF3?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "12 Dec 2026",
    "cat": "Price",
    "t": "Glencore (LSE:GLEN) Pushes Copper Expansion, Is It Still Trading At A Discount?",
    "src": "Simply Wall St",
@@ -168,7 +146,18 @@
    "india": 0
   },
   {
-   "d": "11 Dec 2026",
+   "d": "12 Dec 2026",
+   "cat": "Price",
+   "t": "Why Copper Slipped Toward $5.40 as Freeport-McMoRan (NYSE:FCX) Rebuilds Grasberg and Antofagasta (LSE:ANTO) Watches China",
+   "src": "kalkine.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbWI1dkpIVWxVY29mNVpZRmszNkE4bnRyR2VoZEJvMlUxTXNUVnV3bFJ0S2NSXzNLSzdjdnN1ak5pWWdROUhJM2JlS19BTHpQUU1mNTVDRUQ1Q19SaU16QWRFdjZfQlBRTFZBc1VfVXFQUFZWX3R4TkYtM3o3ZzhvdDZZSWdNQUFMNjFQa21ETkNYTDR4OVNLMVJKdnpKM2IzTVk3aGVSSWRuRWw2NThFcnRWaTM4aVFxZDM3YWVwYkM5NjQ0V3BRX3FTM1lzVldKck9pZWR0VVctSTZsalhwX3ktNkZmOHh0?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "12 Dec 2026",
    "cat": "Price",
    "t": "Recycled Copper Market to Reach US$ 55.6 Billion by 2036, Driven",
    "src": "openPR.com",
