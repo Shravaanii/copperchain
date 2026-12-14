@@ -1,0 +1,27 @@
+[schema] built copperchain.db; dim_date = 108 months
+[seed] dim_source: 19 rows
+[seed] dim_sector: 8 rows
+[seed] dim_product: 9 rows
+[seed] dim_company: 11 rows
+[seed] bridge_sector_company: 20 rows
+[seed] assumptions: 8 rows
+[seed] bridge_hs_sector: 40 rows
+[seed] dc_scenario: 3 rows
+[seed] fact_dc_capacity: 5 rows
+[seed] fact_sector_demand_annual: 23 rows (shares and YoY computed from kt)
+[trade] 39227 rows from 377 files | 189 partner countries | latest month 2026-08-01 | is_final=0 after month index 2025-08
+[trade]   skipped 29822: breakdown rows (mode/customs/partner2)
+[price] 81 months of copper price (2018-04-01 to 2024-12-01)
+[company] 143 company-quarters loaded
+[metrics] sector_metrics.csv is empty -> fill it (docs/DATA_GUIDE.md, Step 6)
+
+[QA] each check should return 0 rows
+  ok    Q1 negative trade values: 0 rows
+  ok    Q2 sector shares not ~100%: 0 rows
+  ok    Q3 months with no copper price (up to latest price month): 0 rows
+  ok    Q4 HS codes with no sector mapping: 0 rows
+  ok    Q5 EBITDA > revenue: 0 rows
+  ok    Q6 HS sector weights not summing to 1: 0 rows
+  ok    Q7 companies with no sector mapping: 0 rows
+  ok    Q8 partner sum differs from Comtrade World total by >2%: 0 rows
+  ok    Q9 trade months missing inside the loaded range (regular flows only): 0 rows
