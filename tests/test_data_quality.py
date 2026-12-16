@@ -39,3 +39,11 @@ def test_q8_partner_sum_matches_world_total(con):
 def test_q9_no_missing_trade_months(con):
     n = one(con, "select count(distinct month_date) from fact_trade_monthly where flow='import'")
     assert n == one(con, "select count(*) from dim_date where month_date <= (select max(month_date) from fact_trade_monthly)")
+
+def test_q10_prices_not_older_than_trade(con):
+    """Freshness: World Bank prices publish ~1 month after month-end, Comtrade ~3 months,
+    so the latest price month should never be older than the latest trade month.
+    Catches an old price file replacing a newer one (happened on 14 Dec 2026)."""
+    p = one(con, "select max(month_date) from fact_price_monthly")
+    t = one(con, "select max(month_date) from fact_trade_monthly")
+    assert p >= t, f"copper prices end {p} but trade data runs to {t}: was an old price file downloaded?"

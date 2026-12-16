@@ -34,7 +34,7 @@ RULES:
 MOD.ask={init(el){el.innerHTML=head('Insights · AI analyst','Ask','CopperChain','Ask a question in plain English. An AI agent writes SQL, runs it on the real CopperChain database inside your browser, and answers with the numbers, the query it used, a table and a chart.')+`
  <div class="card"><div style="display:flex;gap:10px"><input id="akQ" placeholder="e.g. Which countries supplied India's refined copper in FY2026?" style="flex:1;background:#060607;border:1px solid var(--line2);border-radius:12px;color:var(--ink);padding:14px 16px;font:15px Inter"><span class="btn" id="akGo" style="background:var(--cu);color:#140700;border-color:var(--cu);font-weight:600;padding:0 22px;display:flex;align-items:center">Ask →</span></div>
   <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:12px" id="akEx">${ASK_EX.map(q=>`<span class="btn" style="font-size:12px">${esc(q)}</span>`).join('')}</div>
-  <div class="note" id="akStat">Loading the database (36,909 trade rows, 18 tables, 18 views)…</div></div>
+  <div class="note" id="akStat">Loading the database (${(SQ.tabs.find(t=>t[0]=='fact_trade_monthly')||[0,0])[1].toLocaleString('en-US')} trade rows, 18 tables, 18 views)…</div></div>
  <div id="akOut"></div>
  <div class="card" style="margin-top:12px"><div class="ct"><h3>SQL console · run your own query</h3><div class="r"><span class="mu" style="font-size:11.5px">Read-only · SQLite · runs in your browser</span></div></div>
   <textarea id="akSQL" spellcheck="false" style="width:100%;height:110px;background:#060607;border:1px solid var(--line2);border-radius:10px;color:#ffd2ae;padding:12px;font:13px 'JetBrains Mono'">SELECT chain_stage, ROUND(value_usd_mn,1) AS import_usd_mn, ROUND(kilotonnes,1) AS kt

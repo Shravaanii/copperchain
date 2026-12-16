@@ -11,7 +11,7 @@
 [seed] fact_sector_demand_annual: 23 rows (shares and YoY computed from kt)
 [trade] 39227 rows from 377 files | 189 partner countries | latest month 2026-08-01 | is_final=0 after month index 2025-08
 [trade]   skipped 29822: breakdown rows (mode/customs/partner2)
-[price] 81 months of copper price (2018-04-01 to 2024-12-01)
+[price] 104 months of copper price (2018-04-01 to 2026-11-01)
 [company] 143 company-quarters loaded
 [metrics] sector_metrics.csv is empty -> fill it (docs/DATA_GUIDE.md, Step 6)
 
