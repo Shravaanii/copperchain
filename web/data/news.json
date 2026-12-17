@@ -1,5 +1,5 @@
 {
- "updated": "17 Dec 2026, 08:25 IST",
+ "updated": "17 Dec 2026, 14:31 IST",
  "mode": "Auto-updated 3× a day · AI summaries, check the original",
  "items": [
   {
@@ -27,6 +27,17 @@
   {
    "d": "17 Dec 2026",
    "cat": "Price",
+   "t": "China’s Shanghai exchange steps in again as fog prolongs copper squeeze",
+   "src": "IntelliNews",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTi1PeE5CSmd6TzRFTWV1Y041QjFNRndkYUYwM3poaTF3NDBvNUhwMzItUDM4a0tNM3ZZaXpENzA5M0ZjTXl0VE9WWkotQzJramluWlB6UG5sX3NzSUZQUXptamVBaGNlR2pSTEFFN2UtT3U0QW5oeFRReEtpLWoxcUF3eXJIYWFtdzhhZFQycUNCNElpME5UZ2hxeGhXbGM3?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "17 Dec 2026",
+   "cat": "Price",
    "t": "Southern Copper (SCCO) Faces Its Toughest Quarter Since 2022",
    "src": "Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlhGbFB4aGhWeVRGMFdNdTFKQTF3TkVIQ3FBTkRTaEIxdFRsRGU4aFBkM2ZQZldSS0JDWWp1alZHamJQall3alpnem9pNWxvbkpZeDI0VGZJN01aSXNiMnhrbWRnQkRPMU05M2hjemwtNTVnWXBwVktmU1Y3MERnajRiZEJKTGg0aTRDX1NiYVlwbGpqOWtvOEdEb1dtemllWUUwTzBZTjY?oc=5",
@@ -38,9 +49,9 @@
   {
    "d": "17 Dec 2026",
    "cat": "Price",
-   "t": "Copper smelter cuts in China expose global supply chain risks",
-   "src": "Mining.com.au",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0hTYWRjRnZxMUhpaElrOEtqR2IybHBWajFPMExGWG5kMDlLdVhYdGF6TlBhcGhWRDVrdnJFQ3haYXYyNVZlbkIwR0ZPLURzc3lqMkdIa1duV2tiYkp2NV9NWnN3QWNPbWUxRzlxVU9naUdQc1k4ZGR0TV95NjZrbDRNV3h4eXFhMEdRTA?oc=5",
+   "t": "Mitsubishi Materials and PPC push copper business transfer to April 2027",
+   "src": "Tokyo Brief",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHlzclJ6cldVd3FkenN5N01nRFE1b2gtcTNRZm5KV1Y1RzZzY29lSldVc3ZCckFMSk1Ic21WQm9YOTJoSTF2bGZMaTNrR054U3pXQ3RYcnZBNnpyXzZOeGJyMGtWMHZsUjhDLXB2R2dXYjBUYlJCT3hWOXdTTkhDWnZZVDhvbmtfYjFBdUlPb2Nub1JCTGNBOHdB?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
@@ -52,17 +63,6 @@
    "t": "7 Takeaways as Silver and Copper Credits Cut Tudor Gold&#x27;s Gold Cost to US$1,358",
    "src": "Crux Investor",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSk5QNjlId1JfMmdOUlI3azVfWlFHamotVVdhdVloRmxLUGlZLVBLc1Vqc1N4aGdBaVJvMDdSTWc2ZXo5c0FBVmVIX3djQ1FFb2F3aURBclN0UkpsSUpNNUIweWNrdjBUMF9FbjE4cjhQX1dNdjB1MmFhTjFNSnMzWjNRMVlBOVNYS0JvcEk0MFJwN3l2Qk5qY0JwM0Zzc3RkLWxjX2ZtQTVGNGF2ZEJ0NkJqYw?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "17 Dec 2026",
-   "cat": "Price",
-   "t": "Mitsubishi Materials and PPC push copper business transfer to April 2027",
-   "src": "Tokyo Brief",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHlzclJ6cldVd3FkenN5N01nRFE1b2gtcTNRZm5KV1Y1RzZzY29lSldVc3ZCckFMSk1Ic21WQm9YOTJoSTF2bGZMaTNrR054U3pXQ3RYcnZBNnpyXzZOeGJyMGtWMHZsUjhDLXB2R2dXYjBUYlJCT3hWOXdTTkhDWnZZVDhvbmtfYjFBdUlPb2Nub1JCTGNBOHdB?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
@@ -104,20 +104,9 @@
   {
    "d": "17 Dec 2026",
    "cat": "Price",
-   "t": "Copper falls to one-year low on AI spending doubts and Fed hikes",
-   "src": "The Edge Singapore",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXVQcnQ1TjA2enJRQzZqNXZRT1lfdi1lOGRGX0tDalJRQlNZQUcycU9FY0JMTWNaRXBDYXhpZVR3cl9zV2pFLVhqY0N5NFJFbEhHUjQwNi1IS09fT2stNTAzbnNnQ2l4VlVEUllGRWUxcGlsNlVDVGtVa2VYaDByR0VUX0w4ekdvYnBXWXAweHJXWktRSDY0OE1naHY5eTJoV3MtRUVwamtUbzdN?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "17 Dec 2026",
-   "cat": "Price",
-   "t": "LME Lens: Copper falls despite smelter closure plans",
-   "src": "Mining News Net",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlMwbVgwbXBrQ0tqaTNZUWJPNi1MZWVJZ1ZSeHJFOHpuRHNVdG1VeFc1dGZXQ1B3OEJuUlpKUTBISEl4cUxJRkhhR1llT0h2bVluWVJoZ3loNzlzczFDQ2pXNjZjSTZWaGEwU19VenFZSnZ0bnhyZkFoN3REUVN6SGNKY2dqcGxTMWlzUnZsWU5uRTRYMWp5eHdxNlVqRG9aTVVYb21iQWw?oc=5",
+   "t": "Can Royal Gold&#x27;s Recent Acquisition Expand Its Copper-Gold Exposure?",
+   "src": "NewsBreak: Local News &amp; Alerts",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTk5vVTNjYnZBLTV4TWM4Qnp1NEF0TE1oeUpoVVkyd1cyNVVVdlZTYTRDaFo2WTZWd3NPWXFWTUlMWlhkcEJrVVZXMGZTa2d3c2ktNjJ5RFozV0NDTzBXQlZJMWVVdWFNT04zMzJ2T1N5SkdYTUtZZGMxS3lnYkRmbndOX1lGTkdOT1Eyc29KaEF2YXZBN0ZwUW5PUlpqNHJxU2g1UUxOX3pBemZPeU9hcWh0M0F3S1VOMVYxUTlqU0NYRnRYM0tUNnAtQXQ2QVBmems3ZFU2OVIxLVU?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
@@ -129,17 +118,6 @@
    "t": "Southern Copper (NYSE:SCCO) - Stock Analysis",
    "src": "Simply Wall St",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLMmlnSDlaSlgtd05yTzRQVFlrV05BX0FSSkxJMUl6VGdxeWJCNnF1b1V1RnBfaEhlMXFyb25JTFVFZDBjTXZ0RTFRZ203Y3VxLVdLdHRhdGlZTWozLXk3V1FBUDFfYk0zYU9sSUxHMlU5b0pIbHc?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "17 Dec 2026",
-   "cat": "Price",
-   "t": "Can Royal Gold&#x27;s Recent Acquisition Expand Its Copper-Gold Exposure?",
-   "src": "NewsBreak: Local News &amp; Alerts",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTk5vVTNjYnZBLTV4TWM4Qnp1NEF0TE1oeUpoVVkyd1cyNVVVdlZTYTRDaFo2WTZWd3NPWXFWTUlMWlhkcEJrVVZXMGZTa2d3c2ktNjJ5RFozV0NDTzBXQlZJMWVVdWFNT04zMzJ2T1N5SkdYTUtZZGMxS3lnYkRmbndOX1lGTkdOT1Eyc29KaEF2YXZBN0ZwUW5PUlpqNHJxU2g1UUxOX3pBemZPeU9hcWh0M0F3S1VOMVYxUTlqU0NYRnRYM0tUNnAtQXQ2QVBmems3ZFU2OVIxLVU?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
@@ -170,17 +148,6 @@
   {
    "d": "17 Dec 2026",
    "cat": "Price",
-   "t": "How China’s Easing Copper Squeeze Is Testing Freeport-McMoRan (NYSE:FCX) and Antofagasta (LSE:ANTO)",
-   "src": "kalkine.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPenU5LUlCbm9qZzRacXNqLVVXSWV2VXB0N1NwbW8tNzVfYV8wQ2dKMDF2VDBDOFZWRkdLaEIwUkdnbEVIWExpVlZOeEFQa3c5dEZ6bEdCcHhUSmtKUEFyWVFJOU1VYzFlSURKREo0Q2dZT3dXUVlLeGFEODZCc3ludEVwd2JJOXBJeHFkY09YYm5wZmpPcW50c1gzM1JpZHFtaFA1OExkM2dqaFVOZjUwOEZfTmY2dUx5NmlFSXppblVGN3J6Xy0zVjJwUDU?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "17 Dec 2026",
-   "cat": "Price",
    "t": "Southern Copper Corporation (SCCO) stock price, news, quote and history",
    "src": "Yahoo Finance Australia",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jN2pjUFIzMWFxenJiNmloejByZFF1YnR0UnIzaDliQWROMWVxUXVOUU42Z2o4RjVWeU1NWjBIeXZYbHpoVG5VYmJCMmNBeXJ0T1E?oc=5",
@@ -192,31 +159,9 @@
   {
    "d": "17 Dec 2026",
    "cat": "Price",
-   "t": "India is reportedly reviewing applications from major producers for import duties on copper cathodes and wire, while a major Indian metals industry body opposes the proposed duties, sources say",
-   "src": "Newsquawk",
-   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOakFtOWFDU0EzNVZnUHAzTzY1Q0ZVZE1hNDVuaEZEai1IaW9BbmpmQ3dscXduUGw3RF9vbVFMbjBMVnZUUURGY3RNNmRKNGo0S01Eblp2d1Q1VEl2c1NxeFZVRlREck5xSWk2cDVSbThxQUdvN0E2enozWjdSN281X1djSEIzdGNKcUZYX1VrQVdzYi1qVHotamZRdnl2TThTSXJVLU5PTHRTQS13aXpvSW9XMFpKRVFOMGVPMzg0Nmd6OWVCbEJ1LUdxZFNpc3hGRkZGRWg5bWQ4WWJMR0VWR0lMblQ5cE5tWFZaZ0MyQ1hUaDVPOTEwU0t2NTFWVDYwNTZIcnFsd2xKdU5VV1d3ZnVXS3BNa2V6TUwwVVVjUEVnLWdjV1c3VlRGblFyMlVHZUlSNng2YW8ySDVTWlFTXzBEQmpzbXNtUTQw?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "17 Dec 2026",
-   "cat": "Price",
    "t": "DR Congo’s customs authority temporarily restricts exports by 45 copper producers, Bloomberg reports",
    "src": "Newsquawk",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0FrMm1WeGR2N3o0RW84UG1kUE44ckN2YzNVQkRZN1ZVMjNGM2lCY1RKcDJLNkk3bjRvMHQ3S0ZpZkozTGtadVU4WUZsMmtTSmYxaDByWmlvUmcxVDdFb0UzS0hZWkViR1JTLXRmVHhUYXdSN210X1VCZ25JQWctVjExMGp6S2duZEdVWEo0THlCYnlKMGExT2h1Q1Y4Y05ONzI2Wk54SUFCRmxYdUVHLS1ncjY4bS1Wb1VwTzZoSDIteUZKQ2wweVZHcXFNdEU?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "17 Dec 2026",
-   "cat": "Price",
-   "t": "Rio Tinto Maps Out Copper, Aluminium and Airport Expansion in Busy Week of Announcements",
-   "src": "AD HOC NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTU9Wak5xSTJxb1FEbUpIQWJTbWJjVlZ5V0E5X1VZRDdacWtNclVtWTVLVnh6bzF0XzRPUVJIRXc1Y21WS05JMWlMNlQ2VDRKY3hyemxRWlhIQy1QTFFlbDR3U200MGs0bWUyQ0wybW9YWWNHX0FSbFFpSS1qa2lScWR3YVVheWV3LVJDbnlXZHNpSlpsX0FJMnVfZXB3bklkQXoxcFJjYmotNlRpQXEtRlFCQmc3a0YtV0RlT1k0eElmenBUMm5ucHhrMDYyajZYeWdNSG9nbXZVdjVCMmJpZkxsUGs3NWRCTEQ5RWNYalA?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
