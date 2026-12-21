@@ -14,7 +14,7 @@ view v_scrap_fy (9 rows): fiscal_year:INTEGER, import_kt:ANY, import_usd_mn:ANY,
 view v_supplier_hhi (81 rows): fiscal_year:INTEGER, hs_group:TEXT, hhi:ANY
 view v_supplier_hhi_fy (45 rows): fiscal_year:INTEGER, chain_stage:TEXT, hhi:ANY, top_supplier:ANY, top_share_pct:ANY, top3_share_pct:ANY, supplier_countries:ANY
 view v_supplier_share_fy (2249 rows): fiscal_year:INTEGER, chain_stage:TEXT, country_name:TEXT, value_usd_mn:ANY, share_pct:ANY, supplier_rank:ANY
-view v_trade_inr (39227 rows): month_date:TEXT, hs_code:TEXT, country_id:INTEGER, flow:TEXT, value_usd_mn:REAL, usd_inr:REAL, value_inr_cr:ANY, is_final:INTEGER
+view v_trade_inr (41177 rows): month_date:TEXT, hs_code:TEXT, country_id:INTEGER, flow:TEXT, value_usd_mn:REAL, usd_inr:REAL, value_inr_cr:ANY, is_final:INTEGER
 view v_trade_months_fy (9 rows): fiscal_year:INTEGER, months_loaded:ANY
 table assumptions (8 rows): assumption_id:TEXT, description:TEXT, value_low:REAL, value_base:REAL, value_high:REAL, unit:TEXT, source_id:INTEGER, confidence:TEXT, affects:TEXT
 table bridge_hs_sector (40 rows): hs_code:TEXT, sector_id:INTEGER, weight:REAL, is_shared_use:INTEGER, rationale:TEXT, assumption_id:TEXT
@@ -31,6 +31,6 @@ table fact_dc_capacity (5 rows): as_of_date:TEXT, source_id:INTEGER, operational
 table fact_price_monthly (104 rows): month_date:TEXT, copper_usd_t:REAL, aluminium_usd_t:REAL, usd_inr:REAL, source_id:INTEGER
 table fact_sector_demand_annual (23 rows): fiscal_year:INTEGER, sector_id:INTEGER, demand_kt:REAL, share_pct:REAL, yoy_growth_pct:REAL, is_estimated:INTEGER, assumption_id:TEXT, source_id:INTEGER
 table fact_sector_metric (0 rows): sector_id:INTEGER, month_date:TEXT, metric:TEXT, value:REAL, unit:TEXT, source_id:INTEGER
-table fact_trade_monthly (39227 rows): month_date:TEXT, hs_code:TEXT, country_id:INTEGER, flow:TEXT, quantity:REAL, quantity_unit:TEXT, value_usd_mn:REAL, value_inr_cr:REAL, is_final:INTEGER, source_id:INTEGER
+table fact_trade_monthly (41177 rows): month_date:TEXT, hs_code:TEXT, country_id:INTEGER, flow:TEXT, quantity:REAL, quantity_unit:TEXT, value_usd_mn:REAL, value_inr_cr:REAL, is_final:INTEGER, source_id:INTEGER
 table finding_register (0 rows): finding_id:INTEGER, module:TEXT, statement:TEXT, tier:TEXT, confidence:TEXT, depends_on:TEXT
-table ref_trade_world_total (1570 rows): month_date:TEXT, hs_code:TEXT, flow:TEXT, world_value_usd_mn:REAL
+table ref_trade_world_total (1617 rows): month_date:TEXT, hs_code:TEXT, flow:TEXT, world_value_usd_mn:REAL
