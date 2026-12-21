@@ -1,9 +1,20 @@
 {
- "updated": "20 Dec 2026, 20:27 IST",
+ "updated": "21 Dec 2026, 14:44 IST",
  "mode": "Auto-updated 3× a day · AI summaries, check the original",
  "items": [
   {
-   "d": "20 Dec 2026",
+   "d": "21 Dec 2026",
+   "cat": "Price",
+   "t": "Nov copper scrap imports extend YoY growth, MoM decline narrows; arrivals from Thailand pull back notably [SMM Analysis]",
+   "src": "Shanghai Metals Market",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOV1BiUkZlT0pRVm9NeDhrc0xpcS1GVkZ1Sk4yMDhTWnZ5RVVUUFFHb3hMNFlsUWczTmxqM0lCUTBjdEJBcnB5eUVhRVB2dmlnQmp2SXp4NWJIRC1vb3J4dThFaS14cHdQdnhtb3pfWTY5YnhTZkN4a1FKS1M1Z2JNRjYzNmgyRThNMmY3QVNRS1EtbG9UcWlLeXY3ZllTUnZqMlRwb0FQb1JubUp0NTNicHhLTXFkVWc1cnl6ckVMbTg5QjZBcG54ZXlWZkplYXEtcjRMeXVMVUxEUmpUV2M0ZzVtME93Z1Zvd0lkXzBWaHZsWjhEdURJY3dVZ25WTzduckZtQXpRdVR3Undta085dm5TbFBKdElXd0hn?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "21 Dec 2026",
    "cat": "Price",
    "t": "How Long It Takes Copper To Get From An Arizona Mine To A Wire",
    "src": "WorldAtlas",
@@ -14,22 +25,33 @@
    "india": 0
   },
   {
-   "d": "20 Dec 2026",
+   "d": "21 Dec 2026",
    "cat": "Price",
-   "t": "Selkirk Copper Raises US$30M Without Pledging Minto as Restart Funding Builds",
-   "src": "Crux Investor",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1dwRHZfWUpFQXJTcTlRbGdYMzdrYTlnOEdIQTA5Sk11RDlHRndWM205cmNmRW9BTW5jM1VXekxRaTRVNnZBWm1RNUt6c2R6WUwyM2J1aTM0U1NBclJud3R3aTRwY3JfZjBrSVFHR05FOTRTVzR3UG9BbTllc3l3cEthcG5QZzY4NG9ubGllQThxVzZNQ2k0N2N4a1lNdkdwaWMyY2tDUDdHaG5lM1FBOWh3?oc=5",
+   "t": "Weekly Recap: Rio Tinto announces $12B initiatives and forecasts 2027 copper growth",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWnNNQ2kwZl92WDhFd3hIWUk1c0lOSTRyQlJNdHlGQTZHbHNSbktfMFpwaXlnXzRDQ2ZZaDNHQ3Q1Qk9DWTVwQURFempiekNQbGdpTGJJOXRJZTVhZkNTSVFmRVo4YTdpQ0dnaFlmVDIwT2k5UU9QdzJFNVEzUkZsMnRpbDVpXzROS1Rvb2pxU1JUSXRQRlRWWkZ6anlaWXgwWnQ4X0tDTGtLUlBIQzUzYnA2NFpRajRvLU1wUnQ4NWR3THRpOVJGT2dVckpOdjJSOHNFc1ZSeERLVVU?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
    "india": 0
   },
   {
-   "d": "20 Dec 2026",
+   "d": "21 Dec 2026",
    "cat": "Price",
-   "t": "Morning Copper Price Traded at US$5.47 /Pound (Friday, 18 December 2026)",
-   "src": "Databoks",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG9yMmJRdVlwXzU5cm5jcmEwQUFKa2tkRGNXdWxnZmc2WGt4eG5yckJjNHctWjV5SGZxQkZ2RXBYVEpDQTQ2U25xQU96eXRCUzFFdXhUelR6Tlg4aDhJM29zdnZDWjZ3NWFSU0VBazlaeFhVaEZhVmdCYXVpYjVLcWxMSnJ1UmhQd3Y0d3pmbU1FLVlMU0FEbGIzaFZhSXl0Nk9GTmFsZHRpNXdSbEphZk44MGFoQjBOVnJ4ekFwbUxNNGdpNENhWk1mclltLXB6?oc=5",
+   "t": "SMM expects copper scrap imports to continue moving sideways in December",
+   "src": "Shanghai Metals Market",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZzZHekw4YmNXeUp1bkxUMTdqem90T1NGYXdIRDYya1BLaHFsNXpPR2p6UVAtVXhvdG5xSU45eExhWTFScG1YelNNbWVvZHg5U2pCQlFZQ3FtOTFMOVBNWkpJdnFRMlo3UzZZUzZvSWZHak02b0hOaXZGc0pSUkdVWUxWQXNvcTR0a2JhNnBELUxxazRfYlQ1Zm1TV0J6N2pXaU9NVTMxR19hVXlEZHJjTlF1dm9mYTRIWVNVOXc1MlctUmwzOFkzWVp6TWR2VXhZY2tjMHN3RkxEU1ZXbmE2VQ?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "21 Dec 2026",
+   "cat": "Price",
+   "t": "BHP (ASX:BHP) Shares: What Lies Ahead After A Copper-Led Shift?",
+   "src": "Kalkine Media",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3hsVTl2NHF1RUtaVTB1bzdsZVMxRTY3S3hRSjhjYUJXZTFjR0VmZHVfZ0ZhQndHcVhJTWF4a3VkcjF1VEFqSHlfb0xLM0czVEUwSWJZblJycTE1dzl5ejByMFk5eUJLZEVoUjJEazU3Q0c3cnk0Y0s5NlJodnAzSjdSSF81VWF0MmtUVHRuc1BJVXNId0x0QWRJbEc4Z2E0VmdieVZTVzdvZHVPMktB?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
