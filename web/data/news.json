@@ -1,9 +1,20 @@
 {
- "updated": "21 Dec 2026, 20:32 IST",
+ "updated": "22 Dec 2026, 08:30 IST",
  "mode": "Auto-updated 3× a day · AI summaries, check the original",
  "items": [
   {
-   "d": "21 Dec 2026",
+   "d": "22 Dec 2026",
+   "cat": "Price",
+   "t": "Viscaria signs long-term copper offtake agreement with Boliden",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmdHVEE5LV9uUWVOOEs4bFJjblRwb21fb29jdS03UnVtOVA4SGliWnZ4a01CNkdjSmkxN1drZW4zUGhqdzlVMkdrV2xMdGhrcFBFeHRVV19aUzJ5VDBqVXg1enk0OEFJUW1lS1FaUTd6dkR1Tkd1cGNaUXQyT3hhRFMtVU5HRWdQN3k3ZURGbHdyczQ4aERxV2FSV1UxOVRqNmhzbjlEYzUtOXNiTWNZUkhtYlJubWR5aTFpOHhpaWFlNmtVM3BF?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "22 Dec 2026",
    "cat": "Price",
    "t": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
    "src": "Financial Times",
@@ -14,29 +25,62 @@
    "india": 0
   },
   {
-   "d": "21 Dec 2026",
+   "d": "22 Dec 2026",
    "cat": "Price",
-   "t": "Metals Weekly Roundup: Aluminium Slumps on Rising Supply, Copper Rebounds on Export Disruptions; Zinc and Tin Gain",
-   "src": "ChemAnalyst",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZFZJU1NQeDdqMk5SYU9LcWtRbXd0QTViQVBmV1d6a0ZmNzJyUFFJVW9Gc3FBSFZGbzF1Vjh3N1NONmVIc3k3TEpFcDR3N1c4SjZFSmV3Uk5VMjJxZGszTWpHajliTzBSdld3WGFOOUhJNnh5dW02RzZkUXpWSTVSbVgzMjRzUkpBcldtMVJqNTkwQks0TXNONFJ5ZVE2R0tnQk9ZeGxMMlRxek1FZmxUdTU4ZFo?oc=5",
+   "t": "Copper prices caught in tug of war between AI jitters and tight supply",
+   "src": "Nikkei Asia",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmRaN3RPaFZnb1lRNnRORTV6a3MxZjdIejNOS25fOEx3Mkg2ZHRZYjdLalV3V1k0Nno5X2hjX1M5Y1VGaTlhUVN6LXduOU9rQVpQcTc5WGlJS3ZXQ3ktNFdfZGtTWGRPTDY1MTdsVWl1b3gtb3lMMFo2Nm9vR1AyN2tBaGI3NEhWdkNoNF9qcHY2bDNjQ3M1NGVKQlo5eGhXX3p0M25oY2M0MmRRbjhydDJuZURiYXp2Vy05aDlISFA?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
    "india": 0
   },
   {
-   "d": "21 Dec 2026",
+   "d": "22 Dec 2026",
    "cat": "Price",
-   "t": "McEwen Copper: Rio Tinto Raises Its Stake to 35.4%",
-   "src": "StockTitan",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObzNPQVJkcWhzbThFY2J5V2pQam85ZVRwVDNoc3F5d1E2NjF2VUROSTFabmx6bTkzN2RkN3cwSWdBRVRVUnJhRHFWdXNaSmQzNUxzaGk2akhYc2kxbkVwaDZpZWVzSnpxdWd3UGZKbTU3eHZldGNjMFE3Sk1xbGc4SFpnMGg2dkV4ZE56dG1XR3dqX2RybW5TUkdCSjBfUlBMbG1UcVhn?oc=5",
+   "t": "Rio Tinto lifts McEwen Copper stake in $351.3 million deal",
+   "src": "Mining.com.au",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5cllkVG9tWkh6Qkd6Z0hXTi1JRFdaTFQ4T2d1eUVoaF85SlJOSEdMcVpDQllrNjV2b21RVGVvLWwwcW5hVWdlVjVuUUlRak9SZk1HVGYyMWNaUFRlMlRTVzhIeS11ekY2Z0E?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
    "india": 0
   },
   {
-   "d": "21 Dec 2026",
+   "d": "22 Dec 2026",
+   "cat": "Price",
+   "t": "Spotlight: Southern Copper, Grupo México’s Anchor Copper Supply",
+   "src": "Mexico Business News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWXExRUlYbS1vbHVfNXBxdzk0TXh4cHNjbnJnMGJfVW1fVEl0Skpfdkl3blJGMENrWE9fdlU5T2tTbDU2a0Yxc1JyTmI0TWpfSUVLNkFXbVdzQWNMTmJnSWw0VkNMdkpUaHNYbXgxbzFMc0ZnNjdyZHZvTWNXWFdBbkx3c0RsTThKcF9ScnhvQmNlMjVCU0R0OF9pQW9FcktlSVFickhhWDlnNU1sQUpicQ?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "22 Dec 2026",
+   "cat": "Price",
+   "t": "McEwen Copper: Rio Tinto Increases Interest to 35.4%",
+   "src": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMk5DSGJmRFNiVk04TUZmclRaNThjR0dhNHJYemx3dU1VLWUxMG9WWlJyQmszdmhVMEtaZEU3N2YwcWcwMk1SY2tONWpLUWxDVDZ3XzZDZWxwYTBSbFN0cnhJVmptZmFvN0R6QXlZWWVHbnFfeDg3NGJiYW1YRUsyME15NWw4MHFFQWx3b2w2QVlBX2QwWFM5T3pveG03U3FXX2trS2U2c0tKbTRGZWZfOG1qSDBuTkZqcktHeWFpZXhOOFkwajVSc3BJZk80MVcyN2c?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "22 Dec 2026",
+   "cat": "Price",
+   "t": "Anglo American shares slump after Chile copper mine ordered to shut over spill",
+   "src": "Yahoo Finance Singapore",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaWhfQ2k1cVd2YzB5bVk2YUJsajVMYl9tSGNmYkVqMlljaEdRU096YmRPT2hWbEVWMHlJOWcyVUlmUHc5TXhqUmZRZWZNZWJQNE5nUFdOS3ZYM2RmdmthNlpzV2VRb213ZTEwLXNHWnJaeG84WmFvNHNEWG1hOTE1eXRKS29ybWhka1E?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "22 Dec 2026",
    "cat": "Price",
    "t": "How Long It Takes Copper To Get From An Arizona Mine To A Wire",
    "src": "WorldAtlas",
@@ -47,7 +91,18 @@
    "india": 0
   },
   {
-   "d": "21 Dec 2026",
+   "d": "22 Dec 2026",
+   "cat": "Price",
+   "t": "Rio Tinto increases interest in McEwen Copper in $228M transaction",
+   "src": "TipRanks",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUW4tYVdHZGx1N05aLWthaW14dDBhbUZ2LWxPYzFKS2tlekxTQ0dIcEFwT0ZPclJNRnBfOE9vcXVBMVFQNmk5TEw0SXZEMlJsSnZzLW8ybkJqaEhyMm5FTkNsOVhwVWpSWDBXdko5a1lTdzdYOGFfNF9BUU9oSFJZc1dEQy0wNWdWRXVhTjJWblFfSDhmTVhSS1Y2QWtfMnlnd1otRVBGbnZEWjlHYVBfa0NVSHNRZw?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "22 Dec 2026",
    "cat": "Price",
    "t": "Low Inventories and Production Cuts Provided a Support, Fueling a Rebound in Copper Prices",
    "src": "Sunsirs",
@@ -58,18 +113,51 @@
    "india": 0
   },
   {
-   "d": "21 Dec 2026",
+   "d": "22 Dec 2026",
    "cat": "Price",
-   "t": "Adani&#x27;s big Chile push: Kutch Copper signs strategic deal with Codelco for major mining project",
-   "src": "Indiablooms",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYTNSSWk5clJfSFdfMGVCeTVuU2UzNmVoTThWZVZheGhxR2ZfMXpMeVNZajJoWElfR2lrTVZuMGEzQktIV2ZvQl9JVUZtUlBqYTJiX3EtZUcxTVNta3FnY3drbUR3UXNqTFplb0xaRUtTbnhuY2d4TlgxaE16T0xxdThDMV93T1ppdFVtTC10OG14cTkwV2swdDdBMUpxSFRiYTNyakZUR1VLVXdrUDh0dEgwVElSelo0cHNFbzREQ1U2TUZtZmczay14U0Z1QTI2LVpz?oc=5",
+   "t": "Metals Weekly Roundup: Aluminium Slumps on Rising Supply, Copper Rebounds on Export Disruptions; Zinc and Tin Gain",
+   "src": "ChemAnalyst",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZFZJU1NQeDdqMk5SYU9LcWtRbXd0QTViQVBmV1d6a0ZmNzJyUFFJVW9Gc3FBSFZGbzF1Vjh3N1NONmVIc3k3TEpFcDR3N1c4SjZFSmV3Uk5VMjJxZGszTWpHajliTzBSdld3WGFOOUhJNnh5dW02RzZkUXpWSTVSbVgzMjRzUkpBcldtMVJqNTkwQks0TXNONFJ5ZVE2R0tnQk9ZeGxMMlRxek1FZmxUdTU4ZFo?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
    "india": 0
   },
   {
-   "d": "21 Dec 2026",
+   "d": "22 Dec 2026",
+   "cat": "Price",
+   "t": "Industrial Metals: Tin Jumps to $42,000, Copper Above $12,000 – who will carry the metal market until Christmas?",
+   "src": "AktienCheck.de",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaF9ZRXluakZBd0tkQkd0S09MTk5rM0RLTWxhNUVZNFpBaUplR2lPSnRzblNDYlhsVlBWYWNPU1BkOGhpUF8xUmwzVEpGaGFyTmtqWUlJYjJnMGRlSGV0dHhsVVBTd1YwMlNaU3dwR1ppUmZGSnh6eTBHTmdEaXh4SC1zcWlDeThxbFRxLWtCR2tGWmZHc3lQNVdKYmtLS3pnc2RfUUFR?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "22 Dec 2026",
+   "cat": "Price",
+   "t": "Marginal tonne: metal nobody has claimed, copper",
+   "src": "Quantisnow",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazlXNDNrWWxYX1NsWGpvcVBBQ19OZ3FxbVIzWnVISUt5UEwwaFF4WFZBTmpUZWN3dENXR0dHR0dXajlxSWRjenVnQ3JxdkF3Sms3dmFWYTBicTVEWVg2MTlNZVBlMlhuVWp2YjhUUXlNbjczOXQxcXVIcGExTzh4c2JObWZPMmllQ0MtS0FnaXViQ1d2YVdCdUotMUh6MHVmVGpGSzMzVjlyQQ?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "22 Dec 2026",
+   "cat": "Price",
+   "t": "Rio Tinto Affiliate Buys $228 Million Stake in McEwen Copper, Raising Valuation to $1.25 Billion",
+   "src": "citybuzz -",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRFRHbmhwdVM4Sk9jTWdYcmZXQlMzSHEtUFRQV0FNZ3VTcTliMURwRjdQbTF4M2Zwb2hQSjhQdzJleFVsZnVhUDlsQTZsenlEb20wSEVOd3VMeVNaZFAyU2pHR2ZDT0pvSEtxWGJxOVotbVUzbGxnR2cwaWd6UWh1N0JVcmtDaGhSNUREeDdDNDJPUk9jQUhzb0dsdkpIU1NiTjd5OF9sZlZfMnVLRmFtbXktY2VqRjhWYTFveXhzTENNMmk2bE9j?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "22 Dec 2026",
    "cat": "Price",
    "t": "BHP (ASX:BHP) Shares: What Lies Ahead After A Copper-Led Shift?",
    "src": "Kalkine Media",
