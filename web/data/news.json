@@ -1,5 +1,5 @@
 {
- "updated": "29 Dec 2026, 14:37 IST",
+ "updated": "29 Dec 2026, 20:29 IST",
  "mode": "Auto-updated 3× a day · AI summaries, check the original",
  "items": [
   {
@@ -71,6 +71,17 @@
   {
    "d": "29 Dec 2026",
    "cat": "Price",
+   "t": "Korea Zinc develops composite copper foil for next-generation drone batteries",
+   "src": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CQVMzRXJmellUMXFxWVBuSWpsbWt3ZjQwcnVDajJGVm9pc1V2Y0M1U2hLNDh5QWVMZlJtTHhTNzhZLWlaLUgtVDVTZFQ2RGhvRjIwMG5XX3FheDBZaXVoM01ScXJESlNDM1ZKZkpmSEg?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "29 Dec 2026",
+   "cat": "Price",
    "t": "Korea Zinc Develops Composite Copper Foil for Industrial Drones",
    "src": "Seoul Economic Daily",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGcydDBQNzVBa21uZ2UyX2c4TFNhNlk0N2E2d3VjeHNrTDBMNWlZaHFNeFZ4MElxTnl3QWFpLWVMaXVYb0pQS0UtNTFHOERaQzkySWF2dGV3RXRoSjNQWTg4RFhWTkF4ZWRoZHRWd0pKaU45SG5QRy1pTmlzMmFBVGFHV1lyMHpVVWt3a2Z1SnpPeW5jM0g1amhaQzZoRGM0?oc=5",
@@ -82,9 +93,9 @@
   {
    "d": "29 Dec 2026",
    "cat": "Price",
-   "t": "Korea Zinc develops composite copper foil for next-generation drone batteries",
-   "src": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CQVMzRXJmellUMXFxWVBuSWpsbWt3ZjQwcnVDajJGVm9pc1V2Y0M1U2hLNDh5QWVMZlJtTHhTNzhZLWlaLUgtVDVTZFQ2RGhvRjIwMG5XX3FheDBZaXVoM01ScXJESlNDM1ZKZkpmSEg?oc=5",
+   "t": "Korea Zinc Develops Composite Copper Foil for Industrial Drone Batteries",
+   "src": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MSWE1bC1JMHVoMnBpREVSaXJaZk53aHByUXhvQ0k4TTBMa2tVeEczYm5mb0tlM2U5OEhZc1NfYmk4dFl1ZERHd2tCMkRGdU9aTWxv?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
