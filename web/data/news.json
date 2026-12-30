@@ -1,5 +1,5 @@
 {
- "updated": "30 Dec 2026, 14:30 IST",
+ "updated": "30 Dec 2026, 20:30 IST",
  "mode": "Auto-updated 3× a day · AI summaries, check the original",
  "items": [
   {
@@ -27,9 +27,9 @@
   {
    "d": "30 Dec 2026",
    "cat": "Price",
-   "t": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026",
-   "src": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TR3JiNnM1eHBVVUtQVkRuV2E1TmVBa0tINExTdmhaelJoOHJLUW9JN0pJcmlNVUVRUDhZNUNKQ0h2QUV0cEJLZWNVUm9hd0tZTjYxQlhCa1NqS01LS2ItN292Y3otX2xqWGV3M3ktVQ?oc=5",
+   "t": "2027 copper market outlook",
+   "src": "Kitco",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TYmhTaHltSFZtLUZHTlM4dEVKU1FUMFpjQU5ETHV3ZjRzV2NuZVpiaWxJY3EzaEZNSUJ5UlpzMWYwVDZiTVdkQ25URThMRVZFMWg5SUZQaHFFc3ozclF0N2VQdG9yRDlNczVJbVNUR2R2bjBoWmJHVWYyVFM?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
@@ -85,6 +85,17 @@
    "t": "Korea Zinc develops composite copper foil for drone batteries",
    "src": "Chosunbiz",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0JicGVtQlBPUm1TT3I3eXpFTm16UFpZTFJHcDhIVm45MXNjdi1nZnNjcy1YV2JCeE1aZjlqRUotaTVpLW5fMk9ZdWd1NlBXVzJwdmdjLUhDZlhLNUJYNVFuT3RwU2NLZl8ydkFVUmpmRGc5SnZnODdoVk13aDd2bEp30gGWAUFVX3lxTE1RN2d1a1VUMk5lWVhNXzBxNjRmVWhkUjEwZTdaeDlZMDVTNTZtaWdDSUhtdGNwcnVXWGpzcUt3dnlvNzdxcDdIZmpweWg3aVpXbzBNMXBGVXB0aVR2YVVVX25STW90emg3QnhrTFVsRHZsOHR3Z0hxaV9NMmhUbThvQlp6NjJzQWczQ2hRRUs1NVBwMHdOdw?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "30 Dec 2026",
+   "cat": "Price",
+   "t": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026",
+   "src": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TR3JiNnM1eHBVVUtQVkRuV2E1TmVBa0tINExTdmhaelJoOHJLUW9JN0pJcmlNVUVRUDhZNUNKQ0h2QUV0cEJLZWNVUm9hd0tZTjYxQlhCa1NqS01LS2ItN292Y3otX2xqWGV3M3ktVQ?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
@@ -151,17 +162,6 @@
    "t": "Korea Zinc Develops Composite Copper Foil for Industrial Drone Batteries",
    "src": "매일경제",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MSWE1bC1JMHVoMnBpREVSaXJaZk53aHByUXhvQ0k4TTBMa2tVeEczYm5mb0tlM2U5OEhZc1NfYmk4dFl1ZERHd2tCMkRGdU9aTWxv?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "30 Dec 2026",
-   "cat": "Price",
-   "t": "Freeport McMoRan (FCX) Gets A 2027 Copper Tariff Tailwind As US Stockpiles Top 1 Million Tons",
-   "src": "Simply Wall St",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObGc1OHdjQXdlekRsellldkVwdmJicEVGRWZwUmJzam9oZmE4MmRYTVZxbXNyV1psOWtyY2ZMajZ6R1JvbUVjckh6X0NHNDFqcU95ZGt4YVQ0VnEtT09nczhmN25XZTlkNWNmcC1sT19xbHFxSVlQQi1ac2RpaUM0c3kyQWtaRXhuYVU3R3RaZlRaNExkZk1jLW1kaEhxbGJsXzA3bHprTFZtT3FkRTZ6N2ZKZWh2TnBYazFWNTdtS1pTczNZbXZYZjZJcC1jUdIB0wFBVV95cUxOdTJGRWszVWdLQ3RTYmhjaWpDQl9ySDJmQnBQbG1yVG9aS3Q0UVRnS0RuRXNpYnpVMmptdWNrekhzZ3BHb1NUQWFIQ0d2MzJNXzkwMmRfVmkyZjJVWDF3cWhzYTg2OHNabUJsdUNzUTFxNFgyMU1lakxBV1pPdmVBbWo0RHFOSHc1cl9qbHFNNzY4c19KQWlwb1F2RXMtcTBCanZydWtaTGhDQld2ZkZCeWRRQWJOZXhadVM2d3JpMTRmamJYTDk2b2Rmc3pqMUtmQmpn?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
