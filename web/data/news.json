@@ -1,9 +1,20 @@
 {
- "updated": "30 Dec 2026, 20:30 IST",
+ "updated": "31 Dec 2026, 08:30 IST",
  "mode": "Auto-updated 3× a day · AI summaries, check the original",
  "items": [
   {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
+   "cat": "Price",
+   "t": "Codelco’s latest output drop puts reduced copper target in doubt",
+   "src": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTJyQ2s3b1ROdzlrM09RUEZkemZEWmVVTVhwQ2hMTjNHaG0ybXJfMEI4M2E0Y2IzOWFmTDRBVW1HY25sSDVOUEh4YmpIZlZjMGFSTzVrczdjMzdHRzQyU2NzTGZCSDJzbXE4dFd6cHEzTGpqc3JuUDlzbW43SkpkaTBxdEQzVTJoMHRwYy02T2lvWEdzeGc?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "31 Dec 2026",
    "cat": "Price",
    "t": "India’s copper rush to drive smelter expansion plans",
    "src": "The Economic Times",
@@ -14,18 +25,7 @@
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
-   "cat": "Price",
-   "t": "Hindalco Expands Birla Copper Capacity By 300,000 Tonnes Amid Surging Domestic Demand",
-   "src": "Sahi",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEtOMWIteFAwaTdHU216TEFINU5LMTRWcDJ4REIzRWc4Y1k0di1RcHprM1d3Q1U4amQ1WThuTnNPckJyUXBQZmtfbEtwVTRMWFFsTGR3dTIybzBJaFJsUnJkeFBxZjJTU2JadkthWnhGaHhjWVlrQ2g4VVA1bm5oWTFQWUxGWERmbTN2Sm9CZDZtTnBPVTBVWWpJcGdyRG9JdWdJWVEwUzZWZHBDeEJVZQ?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
    "cat": "Price",
    "t": "2027 copper market outlook",
    "src": "Kitco",
@@ -36,18 +36,29 @@
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
    "cat": "Price",
-   "t": "Antofagasta files $384 million Los Volcanes copper drill plan",
-   "src": "Mining.com.au",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON2xYUElpRlctQzZEcFdlYUlpbHRBM1NBcENJcC1ORURaenlZVVdNUTJQb2JERGdGcFptWW5ONm9FZzJod0h6R242bkxxbjFIVldUcFZnc29RZFFLRm5iX01UMENSWFhtNXdubGpBbnFTTXYxd1ZOLUhseW1pUlg1bjNJcWxQSVBndnM4?oc=5",
+   "t": "Anglo American sets up US$100-million fund for those affected by Chile copper mine discharges",
+   "src": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEc1Y0Z6c2VQMXdIY0xIU2swekR2Zy1LeW9Lekd5WjMwZTZua2NNUnBLZGJxLVNIbndKeU1FLVRQdUQ2bC14bzRtTDR6MWJMZTFhd2VROUhBdGh2bjdyX25tY0c1NkJOVmFCUlVLYWFlbGtlRVE2TkoyX0UtbTUtdnBWaWJvSkRoSTJWckM2U3JkY25FUTZEbnRTWDc5eGZ4Nk1FQ2hFMGQwVUlST21OZHNpUzdkbkU?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
+   "cat": "Price",
+   "t": "Hindalco Expands Birla Copper Capacity By 300,000 Tonnes Amid Surging Domestic Demand",
+   "src": "Sahi",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEtOMWIteFAwaTdHU216TEFINU5LMTRWcDJ4REIzRWc4Y1k0di1RcHprM1d3Q1U4amQ1WThuTnNPckJyUXBQZmtfbEtwVTRMWFFsTGR3dTIybzBJaFJsUnJkeFBxZjJTU2JadkthWnhGaHhjWVlrQ2g4VVA1bm5oWTFQWUxGWERmbTN2Sm9CZDZtTnBPVTBVWWpJcGdyRG9JdWdJWVEwUzZWZHBDeEJVZQ?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "31 Dec 2026",
    "cat": "Price",
    "t": "South Korea&#x27;s Korea Zinc Develops Lightweight Composite Copper Foil; Drone Test Flight Set for Next Month at Onsan Smelter",
    "src": "BigGo Finance",
@@ -58,18 +69,18 @@
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
    "cat": "Price",
-   "t": "Hindalco Planning Copper Projects in Gujarat",
-   "src": "Chemical Industry Digest",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxVDJRd0dqVzI0dDJaOW9DN1JJR0FiaFkxSE04RGFVZUVwdmRydWlHaVJ0dkZaOVlUbWk3S181dDNvRXA0WmlXa2JLZGw4ckJjTTBKUFFNNFdVU1g4eGJKY19LTGI2RUt4Y1pQU2hySFdFb3NfZ3pmWnRB?oc=5",
+   "t": "Antofagasta files $384 million Los Volcanes copper drill plan",
+   "src": "Mining.com.au",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON2xYUElpRlctQzZEcFdlYUlpbHRBM1NBcENJcC1ORURaenlZVVdNUTJQb2JERGdGcFptWW5ONm9FZzJod0h6R242bkxxbjFIVldUcFZnc29RZFFLRm5iX01UMENSWFhtNXdubGpBbnFTTXYxd1ZOLUhseW1pUlg1bjNJcWxQSVBndnM4?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
    "cat": "Price",
    "t": "Gold, silver, copper, aluminium, precious metals hit multi-year lows. What’s in store for 2027?",
    "src": "The Economic Times",
@@ -80,7 +91,18 @@
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
+   "cat": "Price",
+   "t": "Hindalco Planning Copper Projects in Gujarat",
+   "src": "Chemical Industry Digest",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxVDJRd0dqVzI0dDJaOW9DN1JJR0FiaFkxSE04RGFVZUVwdmRydWlHaVJ0dkZaOVlUbWk3S181dDNvRXA0WmlXa2JLZGw4ckJjTTBKUFFNNFdVU1g4eGJKY19LTGI2RUt4Y1pQU2hySFdFb3NfZ3pmWnRB?oc=5",
+   "sum": "",
+   "stage": "Price",
+   "go": "prices",
+   "india": 0
+  },
+  {
+   "d": "31 Dec 2026",
    "cat": "Price",
    "t": "Korea Zinc develops composite copper foil for drone batteries",
    "src": "Chosunbiz",
@@ -91,18 +113,7 @@
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
-   "cat": "Price",
-   "t": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026",
-   "src": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TR3JiNnM1eHBVVUtQVkRuV2E1TmVBa0tINExTdmhaelJoOHJLUW9JN0pJcmlNVUVRUDhZNUNKQ0h2QUV0cEJLZWNVUm9hd0tZTjYxQlhCa1NqS01LS2ItN292Y3otX2xqWGV3M3ktVQ?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
    "cat": "Price",
    "t": "Korea Zinc develops composite copper foil for drone batteries, plans test next month",
    "src": "헤럴드경제",
@@ -113,7 +124,7 @@
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
    "cat": "Price",
    "t": "Korea Zinc Develops Composite Copper Foil for Industrial Drones",
    "src": "Seoul Economic Daily",
@@ -124,18 +135,7 @@
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
-   "cat": "Price",
-   "t": "Korea Zinc develops composite copper foil for next-generation drone batteries",
-   "src": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CQVMzRXJmellUMXFxWVBuSWpsbWt3ZjQwcnVDajJGVm9pc1V2Y0M1U2hLNDh5QWVMZlJtTHhTNzhZLWlaLUgtVDVTZFQ2RGhvRjIwMG5XX3FheDBZaXVoM01ScXJESlNDM1ZKZkpmSEg?oc=5",
-   "sum": "",
-   "stage": "Price",
-   "go": "prices",
-   "india": 0
-  },
-  {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
    "cat": "Price",
    "t": "Korea Zinc Develops Composite Copper Foil, Expands Future Mobility Materials Business",
    "src": "아시아경제",
@@ -146,18 +146,18 @@
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
    "cat": "Price",
-   "t": "Reported Earlier, Franco-Nevada Enters Precious Metals Stream With Rio Tinto For Silver Produced From Rio&#x27;s Kennecott Copper Operation, Including The Bingham Canyon Mine, For An Upfront Deposit Of $2.75B",
-   "src": "scanx.trade",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUC1xSy1YNjJSWTZZdDNFa0pjeWlyUmR3cVhpUXRBX3dyZWhGVFNNWjQ0bkJNeDJNbVBibWdtbGw1SnZKUU5jWFVreE5XeVBQbmtrR3dFcFowRC10ZTJXTWpMZDVfbWJBZmE3TkRhS2Z6eUt4LWFGcEJ2ZmxMdVppWFVockZnZG0wcFVqU3BmR0JPSzZSNWNBOWh6U3FDN2kwazBGU0J6aVM0V3RVODg3MEQ4Qzdhdw?oc=5",
+   "t": "Korea Zinc develops composite copper foil for next-generation drone batteries",
+   "src": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CQVMzRXJmellUMXFxWVBuSWpsbWt3ZjQwcnVDajJGVm9pc1V2Y0M1U2hLNDh5QWVMZlJtTHhTNzhZLWlaLUgtVDVTZFQ2RGhvRjIwMG5XX3FheDBZaXVoM01ScXJESlNDM1ZKZkpmSEg?oc=5",
    "sum": "",
    "stage": "Price",
    "go": "prices",
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
    "cat": "Price",
    "t": "Korea Zinc Develops Composite Copper Foil for Industrial Drone Batteries",
    "src": "매일경제",
@@ -168,7 +168,7 @@
    "india": 0
   },
   {
-   "d": "30 Dec 2026",
+   "d": "31 Dec 2026",
    "cat": "Price",
    "t": "Boliden stock tied to copper agreement announced December 21, 2026",
    "src": "AD HOC NEWS",
